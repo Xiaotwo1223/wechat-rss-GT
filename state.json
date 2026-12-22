@@ -414,7 +414,470 @@
    "id": "gh_cfa55e5a51f6",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk4ODU2ODU5OA%3D%3D"
   },
-  "锂电派": {},
+  "锂想安全": {
+   "articles": [],
+   "checked_at": "2026-12-22T07:08:01+00:00",
+   "id": "gh_e3ca4b8e58ea",
+   "profile_url": "https://mp.weixin.qq.com/"
+  },
+  "锂电派": {
+   "articles": [
+    {
+     "account_name": "锂电派",
+     "id": "a92d2dd78849411f05977e38859a6a3e",
+     "key": "a92d2dd78849411f05977e38859a6a3e",
+     "published_at": "2026-12-21T14:06:58.000Z",
+     "text": "790Ah大电芯加持！二连浩特800MWh构网型“混合”储能电站一次通过“三充三放”",
+     "title": "极寒风沙之地的800MWh新样本：远景790Ah大电芯助力二连浩特储能电站并网",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=1&sn=a92d2dd78849411f05977e38859a6a3e"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "01a6947194e5fe6b3820f0d8ed80419e",
+     "key": "01a6947194e5fe6b3820f0d8ed80419e",
+     "published_at": "2026-12-21T14:06:58.000Z",
+     "text": "",
+     "title": "22页PPT，看懂固态电池产业链",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=2&sn=01a6947194e5fe6b3820f0d8ed80419e"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "97344cf9863e4929f1147869e42e4ce8",
+     "key": "97344cf9863e4929f1147869e42e4ce8",
+     "published_at": "2026-12-21T14:06:58.000Z",
+     "text": "",
+     "title": "保时捷旗下电池大厂，要被卖了！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=3&sn=97344cf9863e4929f1147869e42e4ce8"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "8b81ab01378fca7c51b4dfd28b8c9b04",
+     "key": "8b81ab01378fca7c51b4dfd28b8c9b04",
+     "published_at": "2026-12-21T14:06:58.000Z",
+     "text": "第四届全国能源电子产业创新大赛暨第五届先进储能技术创新挑战赛颁奖仪式在溧圆满收官",
+     "title": "第四届全国能源电子产业创新大赛暨第五届先进储能技术创新挑战赛颁奖仪式在溧圆满收官",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=4&sn=8b81ab01378fca7c51b4dfd28b8c9b04"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "17ddcb5d3807002bbdc397da3f30be51",
+     "key": "17ddcb5d3807002bbdc397da3f30be51",
+     "published_at": "2026-12-21T14:06:58.000Z",
+     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
+     "title": "比亚迪钠电开始供货了",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=5&sn=17ddcb5d3807002bbdc397da3f30be51"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "7b13d10f99aa4ad8072e05841a89ccc3",
+     "key": "7b13d10f99aa4ad8072e05841a89ccc3",
+     "published_at": "2026-12-21T14:06:58.000Z",
+     "text": "",
+     "title": "三年一场空，上市企业清仓储能",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=6&sn=7b13d10f99aa4ad8072e05841a89ccc3"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "cab29e9872d36beb1db5cef93f3ec254",
+     "key": "cab29e9872d36beb1db5cef93f3ec254",
+     "published_at": "2026-12-21T14:06:58.000Z",
+     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
+     "title": "锂电材料企业预计月底上市！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=7&sn=cab29e9872d36beb1db5cef93f3ec254"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "9ce98be649d8abf4651c3beae9f71267",
+     "key": "9ce98be649d8abf4651c3beae9f71267",
+     "published_at": "2026-12-20T06:12:02.000Z",
+     "text": "",
+     "title": "2.61 亿！宁德时代 250MWh 新型电池项目落地",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700708&idx=1&sn=9ce98be649d8abf4651c3beae9f71267"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "2826863ac63c8284a48fd531ba10de80",
+     "key": "2826863ac63c8284a48fd531ba10de80",
+     "published_at": "2026-12-20T06:12:02.000Z",
+     "text": "",
+     "title": "宁德时代锂电池前沿技术演化：2020 VS 2023 VS 2026",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700708&idx=2&sn=2826863ac63c8284a48fd531ba10de80"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "026aeb1e982188e5343ff77605917313",
+     "key": "026aeb1e982188e5343ff77605917313",
+     "published_at": "2026-12-20T06:12:02.000Z",
+     "text": "",
+     "title": "电池企业高管因财务造假被罚100万元！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700708&idx=3&sn=026aeb1e982188e5343ff77605917313"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "577a0ffd69a891b04c8b359625687110",
+     "key": "577a0ffd69a891b04c8b359625687110",
+     "published_at": "2026-12-20T06:12:02.000Z",
+     "text": "",
+     "title": "凌晨一点！装载 锂电池一大货车起火！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700708&idx=4&sn=577a0ffd69a891b04c8b359625687110"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "7f3126546121dc66847eed6fb2a14bfe",
+     "key": "7f3126546121dc66847eed6fb2a14bfe",
+     "published_at": "2026-12-20T06:12:02.000Z",
+     "text": "",
+     "title": "卫蓝新能源广州固态电池项目公示",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700708&idx=5&sn=7f3126546121dc66847eed6fb2a14bfe"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "01a5c58a18ab691556f1353a3852e3f5",
+     "key": "01a5c58a18ab691556f1353a3852e3f5",
+     "published_at": "2026-12-18T08:21:44.000Z",
+     "text": "",
+     "title": "宁德时代起诉美国国防部！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700692&idx=1&sn=01a5c58a18ab691556f1353a3852e3f5"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "a6f79574e05d32340fa18a95508735cb",
+     "key": "a6f79574e05d32340fa18a95508735cb",
+     "published_at": "2026-12-18T08:21:44.000Z",
+     "text": "",
+     "title": "锂电池快充技术设计要点！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700692&idx=2&sn=a6f79574e05d32340fa18a95508735cb"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "257d02812f91d308f026da84d317b2f7",
+     "key": "257d02812f91d308f026da84d317b2f7",
+     "published_at": "2026-12-18T08:21:44.000Z",
+     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
+     "title": "上市电池企业被证监会立案！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700692&idx=3&sn=257d02812f91d308f026da84d317b2f7"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "5d86574f022e55c1fc2fb8650ca90d76",
+     "key": "5d86574f022e55c1fc2fb8650ca90d76",
+     "published_at": "2026-12-18T08:21:44.000Z",
+     "text": "",
+     "title": "锂离子电池PACK技术全解析(含与磷酸铁锂适配要点)",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700692&idx=4&sn=5d86574f022e55c1fc2fb8650ca90d76"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "a2d2bcb5ba8b7e722d6d2520460cbf4c",
+     "key": "a2d2bcb5ba8b7e722d6d2520460cbf4c",
+     "published_at": "2026-12-18T08:21:44.000Z",
+     "text": "",
+     "title": "投资43亿！富士康拟参与波兰电动汽车合资项目",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700692&idx=5&sn=a2d2bcb5ba8b7e722d6d2520460cbf4c"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "c9b04d7f25bfd0421a462c87b60de676",
+     "key": "c9b04d7f25bfd0421a462c87b60de676",
+     "published_at": "2026-12-18T08:21:44.000Z",
+     "text": "",
+     "title": "一文梳理:动力电池&储能锂电池全产业链全景",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700692&idx=6&sn=c9b04d7f25bfd0421a462c87b60de676"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "465e6202c48e9a9b54c145b304616d05",
+     "key": "465e6202c48e9a9b54c145b304616d05",
+     "published_at": "2026-12-18T08:21:44.000Z",
+     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！近日，企查查信息显示，沈阳亿纬贸易有限公司正式成立。",
+     "title": "亿纬锂能在沈阳新设贸易公司，布局电池销售业务",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700692&idx=7&sn=465e6202c48e9a9b54c145b304616d05"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "3feb16e2dfda0c31d4943a0df4c5411b",
+     "key": "3feb16e2dfda0c31d4943a0df4c5411b",
+     "published_at": "2026-12-17T03:07:16.000Z",
+     "text": "",
+     "title": "突发！磷酸铁锂巨头仓库起火",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700662&idx=1&sn=3feb16e2dfda0c31d4943a0df4c5411b"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "f2db0bf1e50b64e5998cb3bebf6338a1",
+     "key": "f2db0bf1e50b64e5998cb3bebf6338a1",
+     "published_at": "2026-12-17T03:07:16.000Z",
+     "text": "",
+     "title": "电池制造工艺与装备创新",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700662&idx=2&sn=f2db0bf1e50b64e5998cb3bebf6338a1"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "329226a8de7781adca2f199176e637b7",
+     "key": "329226a8de7781adca2f199176e637b7",
+     "published_at": "2026-12-17T03:07:16.000Z",
+     "text": "",
+     "title": "索赔1.2亿！宁德时代起诉二手车商！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700662&idx=3&sn=329226a8de7781adca2f199176e637b7"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "9da38598c66c8c61e2b86a6ee80fe051",
+     "key": "9da38598c66c8c61e2b86a6ee80fe051",
+     "published_at": "2026-12-17T03:07:16.000Z",
+     "text": "",
+     "title": "碳化和石墨化有什么区别？?",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700662&idx=4&sn=9da38598c66c8c61e2b86a6ee80fe051"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "7cf359abbf39851326f556f3a4294081",
+     "key": "7cf359abbf39851326f556f3a4294081",
+     "published_at": "2026-12-17T03:07:16.000Z",
+     "text": "",
+     "title": "璞泰来猛砸105.8亿元扩产锂电隔膜，负极项目却一再拖延",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700662&idx=5&sn=7cf359abbf39851326f556f3a4294081"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "99a099e923fa575ee66d6686c75f4770",
+     "key": "99a099e923fa575ee66d6686c75f4770",
+     "published_at": "2026-12-17T03:07:16.000Z",
+     "text": "",
+     "title": "亿纬锂能亚洲总部正式揭牌",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700662&idx=6&sn=99a099e923fa575ee66d6686c75f4770"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "d9ab9650250b192664ed7cf8fb9f1783",
+     "key": "d9ab9650250b192664ed7cf8fb9f1783",
+     "published_at": "2026-12-16T10:05:21.000Z",
+     "text": "",
+     "title": "新国标充电宝卖到四百多元，涨价60元到100元",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700641&idx=1&sn=d9ab9650250b192664ed7cf8fb9f1783"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "ab218446c744d648f14e1589b32bbeed",
+     "key": "ab218446c744d648f14e1589b32bbeed",
+     "published_at": "2026-12-16T10:05:21.000Z",
+     "text": "",
+     "title": "充放电曲线的峰、肩、平台分别是什么反应？",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700641&idx=2&sn=ab218446c744d648f14e1589b32bbeed"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "7ca0e56273c3bf508620ef8c6ed9d9dd",
+     "key": "7ca0e56273c3bf508620ef8c6ed9d9dd",
+     "published_at": "2026-12-16T10:05:21.000Z",
+     "text": "",
+     "title": "狂赚645亿！宁德时代称霸电池利润榜",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700641&idx=3&sn=7ca0e56273c3bf508620ef8c6ed9d9dd"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "e2e737d90e499b66f8319202c2b91ced",
+     "key": "e2e737d90e499b66f8319202c2b91ced",
+     "published_at": "2026-12-16T10:05:21.000Z",
+     "text": "",
+     "title": "圆柱锂电电芯完整科普",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700641&idx=4&sn=e2e737d90e499b66f8319202c2b91ced"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "53a2fe19dbed81e80f37362420361840",
+     "key": "53a2fe19dbed81e80f37362420361840",
+     "published_at": "2026-12-16T10:05:21.000Z",
+     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
+     "title": "璞泰来，10万吨锂电负极项目再延期",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700641&idx=5&sn=53a2fe19dbed81e80f37362420361840"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "d5cc6d9c91b761b69de5b7c558c196fe",
+     "key": "d5cc6d9c91b761b69de5b7c558c196fe",
+     "published_at": "2026-12-16T10:05:21.000Z",
+     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
+     "title": "一文读懂三电系统：电池、电机、电控，新能源车的根基",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700641&idx=6&sn=d5cc6d9c91b761b69de5b7c558c196fe"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "848113647a0eaa3e6f1d830d25c7518d",
+     "key": "848113647a0eaa3e6f1d830d25c7518d",
+     "published_at": "2026-12-16T10:05:21.000Z",
+     "text": "",
+     "title": "超150亿，电池巨头拿下储能大订单",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700641&idx=7&sn=848113647a0eaa3e6f1d830d25c7518d"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "58bae4d4b3b6e3d43bafcd39a3b9b8c2",
+     "key": "58bae4d4b3b6e3d43bafcd39a3b9b8c2",
+     "published_at": "2026-12-15T03:53:49.000Z",
+     "text": "近日，位于柬埔寨—越南跨境电力联络线关键枢纽的150MW/300MWh储能项目，成功完成10项高难度电网级构网测试。",
+     "title": "分钟级黑启动！远景1天通过10项电网级构网测试",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700609&idx=1&sn=58bae4d4b3b6e3d43bafcd39a3b9b8c2"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "62cf480c1a9e504574be00792ea430dd",
+     "key": "62cf480c1a9e504574be00792ea430dd",
+     "published_at": "2026-12-15T03:53:49.000Z",
+     "text": "",
+     "title": "锂电绝缘耐电压（Hi-pot）测试参数对测试结果的影响！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700609&idx=2&sn=62cf480c1a9e504574be00792ea430dd"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "0ecf18654e6defa25bf680f442c92cc7",
+     "key": "0ecf18654e6defa25bf680f442c92cc7",
+     "published_at": "2026-12-15T03:53:49.000Z",
+     "text": "",
+     "title": "电池手册",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700609&idx=3&sn=0ecf18654e6defa25bf680f442c92cc7"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "ff9e4b76a3a6a8dc795acde679ea22f1",
+     "key": "ff9e4b76a3a6a8dc795acde679ea22f1",
+     "published_at": "2026-12-15T03:53:49.000Z",
+     "text": "",
+     "title": "总投资 1.2 亿！固态电解质项目落户张家港",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700609&idx=4&sn=ff9e4b76a3a6a8dc795acde679ea22f1"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "b2f4e0d8daec474974a6ffa8d406668e",
+     "key": "b2f4e0d8daec474974a6ffa8d406668e",
+     "published_at": "2026-12-15T03:53:49.000Z",
+     "text": "",
+     "title": "比亚迪和宁德时代钠电池接连落地！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700609&idx=5&sn=b2f4e0d8daec474974a6ffa8d406668e"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "ca3979b3ecd783a082e9c4753b418ef9",
+     "key": "ca3979b3ecd783a082e9c4753b418ef9",
+     "published_at": "2026-12-15T03:53:49.000Z",
+     "text": "",
+     "title": "蔚来EC6电池包磕了底，4毫米定生死",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700609&idx=6&sn=ca3979b3ecd783a082e9c4753b418ef9"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "7ad0bc26ee6e5506fda7727760fafe17",
+     "key": "7ad0bc26ee6e5506fda7727760fafe17",
+     "published_at": "2026-12-15T03:53:49.000Z",
+     "text": "",
+     "title": "龙蟠科技锁定磷酸铁长供：2027—2029 年每年采购不低于 6 万吨！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700609&idx=7&sn=7ad0bc26ee6e5506fda7727760fafe17"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "0a85e4ea15f3a77a62f34d127e84ab10",
+     "key": "0a85e4ea15f3a77a62f34d127e84ab10",
+     "published_at": "2026-12-14T03:01:29.000Z",
+     "text": "",
+     "title": "锂电池失效内外部成因、分析流程与常用表征测试技术丨锂电池失效分析全解",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700575&idx=2&sn=0a85e4ea15f3a77a62f34d127e84ab10"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "3dbaf8bbe0a0c671a2f58ab25b31682c",
+     "key": "3dbaf8bbe0a0c671a2f58ab25b31682c",
+     "published_at": "2026-12-14T03:01:29.000Z",
+     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
+     "title": "贾跃亭宣布放弃造车！法拉第未来12年烧了近40亿美元",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700575&idx=3&sn=3dbaf8bbe0a0c671a2f58ab25b31682c"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "aa6e5a62749695d40bc8919bb6fa1b73",
+     "key": "aa6e5a62749695d40bc8919bb6fa1b73",
+     "published_at": "2026-12-14T03:01:29.000Z",
+     "text": "",
+     "title": "宁德时代：控股股东拟无偿捐赠3亿元股份",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700575&idx=4&sn=aa6e5a62749695d40bc8919bb6fa1b73"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "c61add08bed7d839a88d499ef1c16823",
+     "key": "c61add08bed7d839a88d499ef1c16823",
+     "published_at": "2026-12-14T03:01:29.000Z",
+     "text": "",
+     "title": "Hi-pot测试",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700575&idx=5&sn=c61add08bed7d839a88d499ef1c16823"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "334b4429c2b39cb8e768cf0383dbd733",
+     "key": "334b4429c2b39cb8e768cf0383dbd733",
+     "published_at": "2026-12-14T03:01:29.000Z",
+     "text": "",
+     "title": "国轩高科入股大型造船厂！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700575&idx=6&sn=334b4429c2b39cb8e768cf0383dbd733"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "e9385cea0255a2007dd3db1de5bc196d",
+     "key": "e9385cea0255a2007dd3db1de5bc196d",
+     "published_at": "2026-12-13T13:37:26.000Z",
+     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
+     "title": "突发！美国对进口电池展开国家安全调查",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700557&idx=1&sn=e9385cea0255a2007dd3db1de5bc196d"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "4fad0eab0a922ace0b98f5d1b7b6dc66",
+     "key": "4fad0eab0a922ace0b98f5d1b7b6dc66",
+     "published_at": "2026-12-13T13:37:26.000Z",
+     "text": "",
+     "title": "锂离子电池工厂生产线建线分析（含技术方案、设备方案、平面布置）",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700557&idx=2&sn=4fad0eab0a922ace0b98f5d1b7b6dc66"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "2b714c14356203077b04c6711517d888",
+     "key": "2b714c14356203077b04c6711517d888",
+     "published_at": "2026-12-13T13:37:26.000Z",
+     "text": "",
+     "title": "3.12亿！锂电材料巨头重大收购！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700557&idx=3&sn=2b714c14356203077b04c6711517d888"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "95004281fd6bef54701f3154a30ad346",
+     "key": "95004281fd6bef54701f3154a30ad346",
+     "published_at": "2026-12-12T12:38:24.000Z",
+     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
+     "title": "知名车企官宣：自愿离职，可获奖励36万！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700538&idx=1&sn=95004281fd6bef54701f3154a30ad346"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "641513f3b2fff4a14686eab244cd94d2",
+     "key": "641513f3b2fff4a14686eab244cd94d2",
+     "published_at": "2026-12-12T12:38:24.000Z",
+     "text": "",
+     "title": "锂离子电池卷绕及性能缺陷和解决策略",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700538&idx=2&sn=641513f3b2fff4a14686eab244cd94d2"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "409852d8d310d2838bd8f721bb41d9b1",
+     "key": "409852d8d310d2838bd8f721bb41d9b1",
+     "published_at": "2026-12-12T12:38:24.000Z",
+     "text": "",
+     "title": "投资8亿元! 山西运城20万吨电池级磷酸铁项目环评公示！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700538&idx=3&sn=409852d8d310d2838bd8f721bb41d9b1"
+    }
+   ],
+   "checked_at": "2026-12-22T07:08:01+00:00",
+   "id": "gh_e125dfd9884b",
+   "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI4MTc4MzY2NA%3D%3D"
+  },
+  "锂电研发笔记": {},
   "锂电芯声": {
    "articles": [
     {
