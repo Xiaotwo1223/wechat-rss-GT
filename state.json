@@ -1,5 +1,121 @@
 {
  "accounts": {
+  "HUST-能源研究员2号": {},
+  "与锂时光": {
+   "articles": [
+    {
+     "account_name": "与锂时光",
+     "id": "8e96d7245b5882280c1c7f931ed9feb8",
+     "key": "8e96d7245b5882280c1c7f931ed9feb8",
+     "published_at": "2026-12-22T00:45:43.000Z",
+     "text": "",
+     "title": "锂电池辊压/分切/激光模切/热压工艺手册",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503285&idx=1&sn=8e96d7245b5882280c1c7f931ed9feb8"
+    },
+    {
+     "account_name": "与锂时光",
+     "id": "f76b76b3d9d6c330405d1920fcfebcac",
+     "key": "f76b76b3d9d6c330405d1920fcfebcac",
+     "published_at": "2026-12-22T00:45:43.000Z",
+     "text": "",
+     "title": "电池搅拌/涂布工艺手册",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503285&idx=2&sn=f76b76b3d9d6c330405d1920fcfebcac"
+    },
+    {
+     "account_name": "与锂时光",
+     "id": "578b9b5f4641e1b1f4970ef0d166c92d",
+     "key": "578b9b5f4641e1b1f4970ef0d166c92d",
+     "published_at": "2026-12-22T00:45:43.000Z",
+     "text": "",
+     "title": "EV工艺手册（NCM专项）",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503285&idx=3&sn=578b9b5f4641e1b1f4970ef0d166c92d"
+    },
+    {
+     "account_name": "与锂时光",
+     "id": "98df16459acf946335775d1ccf8d4aec",
+     "key": "98df16459acf946335775d1ccf8d4aec",
+     "published_at": "2026-12-21T00:39:49.000Z",
+     "text": "快充VS换电：动力电池未来究竟应该向哪个方向发展？",
+     "title": "快充VS换电：动力电池未来究竟应该向哪个方向发展？",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503283&idx=1&sn=98df16459acf946335775d1ccf8d4aec"
+    },
+    {
+     "account_name": "与锂时光",
+     "id": "d7a0a326e570f3ae85bbcd095be35cb6",
+     "key": "d7a0a326e570f3ae85bbcd095be35cb6",
+     "published_at": "2026-12-19T00:42:27.000Z",
+     "text": "",
+     "title": "电芯全工艺流程与管控",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503274&idx=1&sn=d7a0a326e570f3ae85bbcd095be35cb6"
+    },
+    {
+     "account_name": "与锂时光",
+     "id": "78ef2e5de892a123e532f7de0fe82e1e",
+     "key": "78ef2e5de892a123e532f7de0fe82e1e",
+     "published_at": "2026-12-18T00:42:50.000Z",
+     "text": "",
+     "title": "复合集流体：降本减重的下一代材料，还是良率与可靠性的难题？",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503273&idx=1&sn=78ef2e5de892a123e532f7de0fe82e1e"
+    },
+    {
+     "account_name": "与锂时光",
+     "id": "b17347fd9c53d3283a53150047021fb4",
+     "key": "b17347fd9c53d3283a53150047021fb4",
+     "published_at": "2026-12-17T01:42:17.000Z",
+     "text": "",
+     "title": "（344页合集）锂电池全工序工艺异常解决措施",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503264&idx=1&sn=b17347fd9c53d3283a53150047021fb4"
+    },
+    {
+     "account_name": "与锂时光",
+     "id": "170d488a8042b72bdd4974e672396d19",
+     "key": "170d488a8042b72bdd4974e672396d19",
+     "published_at": "2026-12-16T00:38:47.000Z",
+     "text": "",
+     "title": "磷酸锰铁锂（LMFP）：LFP的升级解药，还是又一场产能泡沫？",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503259&idx=1&sn=170d488a8042b72bdd4974e672396d19"
+    },
+    {
+     "account_name": "与锂时光",
+     "id": "ad72738a1c43dc6c138cd6555ea7df02",
+     "key": "ad72738a1c43dc6c138cd6555ea7df02",
+     "published_at": "2026-12-15T00:40:37.000Z",
+     "text": "",
+     "title": "HEV/PHEV-混动与插电式混动系统构型分析",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503246&idx=1&sn=ad72738a1c43dc6c138cd6555ea7df02"
+    },
+    {
+     "account_name": "与锂时光",
+     "id": "f516400a090b393f859e9b473b472185",
+     "key": "f516400a090b393f859e9b473b472185",
+     "published_at": "2026-12-14T00:40:11.000Z",
+     "text": "动力电池隔膜为什么越做越薄？",
+     "title": "动力电池隔膜为什么越做越薄？薄型化背后的安全与耐热博弈",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503202&idx=1&sn=f516400a090b393f859e9b473b472185"
+    },
+    {
+     "account_name": "与锂时光",
+     "id": "8f46eae1c02f5750e5cf355a5f0cf1e8",
+     "key": "8f46eae1c02f5750e5cf355a5f0cf1e8",
+     "published_at": "2026-12-11T00:40:27.000Z",
+     "text": "",
+     "title": "三电极电芯的13个作用，你都知道吗？",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503195&idx=1&sn=8f46eae1c02f5750e5cf355a5f0cf1e8"
+    },
+    {
+     "account_name": "与锂时光",
+     "id": "eae89acf92235c348bc4f9130c7d9cce",
+     "key": "eae89acf92235c348bc4f9130c7d9cce",
+     "published_at": "2026-12-10T04:59:42.000Z",
+     "text": "",
+     "title": "做锂电池的朋友，这个技术资料库值得收藏！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503187&idx=1&sn=eae89acf92235c348bc4f9130c7d9cce"
+    }
+   ],
+   "checked_at": "2026-12-22T06:24:11+00:00",
+   "id": "gh_9bb32cc85f35",
+   "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzkyMzYxOTY4Mg%3D%3D"
+  },
   "人民日报": {
    "articles": [
     {
@@ -95,6 +211,103 @@
    ],
    "checked_at": "2026-12-22T05:46:23+00:00",
    "id": "gh_363b924965e9"
+  },
+  "智锂魔方": {
+   "articles": [
+    {
+     "account_name": "智锂魔方",
+     "id": "24e928f32cc0b311c5cbf6dee8b51a93",
+     "key": "24e928f32cc0b311c5cbf6dee8b51a93",
+     "published_at": "2026-12-22T03:10:32.000Z",
+     "text": "华科黄云辉老师团队新作：MOF基聚合物电解质离子电导率达0.75mS/cm，高倍率下电池表现出长循环稳定性",
+     "title": "华科黄云辉老师团队新作：MOF基聚合物电解质离子电导率达0.75mS/cm，高倍率下电池表现出长循环稳定性",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503371&idx=1&sn=24e928f32cc0b311c5cbf6dee8b51a93"
+    },
+    {
+     "account_name": "智锂魔方",
+     "id": "9830b0f582b99b5af537d425b9e668fd",
+     "key": "9830b0f582b99b5af537d425b9e668fd",
+     "published_at": "2026-12-22T00:26:18.000Z",
+     "text": "多高校联合阐明锂离子电池高镍正极的失效机理与改性策略",
+     "title": "多高校联合阐明锂离子电池高镍正极的失效机理与改性策略",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503370&idx=1&sn=9830b0f582b99b5af537d425b9e668fd"
+    },
+    {
+     "account_name": "智锂魔方",
+     "id": "1dbd2b1514a50500f44872c7e6af2111",
+     "key": "1dbd2b1514a50500f44872c7e6af2111",
+     "published_at": "2026-12-21T07:58:44.000Z",
+     "text": "全电池揭秘双向串扰（正极过渡金属溶出至负极，负极SEI分解至正极）对性能的巨大影响",
+     "title": "全电池揭秘双向串扰（正极过渡金属溶出至负极，负极SEI分解至正极）对性能的巨大影响",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503369&idx=1&sn=1dbd2b1514a50500f44872c7e6af2111"
+    },
+    {
+     "account_name": "智锂魔方",
+     "id": "d4f9946f327dc1c2f6bddd88f54193a5",
+     "key": "d4f9946f327dc1c2f6bddd88f54193a5",
+     "published_at": "2026-12-21T03:20:31.000Z",
+     "text": "真正可实用化！复旦大学余学斌老师410Wh/kg软包全电池200圈循环容量保持还有89%",
+     "title": "真正可实用化！复旦大学余学斌老师410Wh/kg软包全电池200圈循环容量保持还有89%",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503317&idx=1&sn=d4f9946f327dc1c2f6bddd88f54193a5"
+    },
+    {
+     "account_name": "智锂魔方",
+     "id": "f08c06b5e4d52933e0cead0b72519688",
+     "key": "f08c06b5e4d52933e0cead0b72519688",
+     "published_at": "2026-12-21T00:58:41.000Z",
+     "text": "中国科大邓华夏老师详解：锂离子电池热失控机理、演变及监测策略",
+     "title": "中国科大邓华夏老师详解：锂离子电池热失控机理、演变及监测策略",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503271&idx=1&sn=f08c06b5e4d52933e0cead0b72519688"
+    },
+    {
+     "account_name": "智锂魔方",
+     "id": "0703549d16a9c47ef3a02296257ddbd4",
+     "key": "0703549d16a9c47ef3a02296257ddbd4",
+     "published_at": "2026-12-20T08:50:34.000Z",
+     "text": "液态电解质也能让电池绝对安全！中科大龚兴龙老师通过修饰可让其受冲击后固化提高安全性",
+     "title": "液态电解质也能让电池绝对安全！中科大龚兴龙老师通过修饰可让其受冲击后固化提高安全性",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503270&idx=1&sn=0703549d16a9c47ef3a02296257ddbd4"
+    },
+    {
+     "account_name": "智锂魔方",
+     "id": "7485a23f1c23b835e5929d6be4eb37b7",
+     "key": "7485a23f1c23b835e5929d6be4eb37b7",
+     "published_at": "2026-12-20T01:59:40.000Z",
+     "text": "5C循环1000次保持81%，上海交大林尚超老师通过梯度溶剂化实现电池快充长循环寿命",
+     "title": "5C循环1000次保持81%，上海交大林尚超老师通过梯度溶剂化实现电池快充长循环寿命",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503269&idx=1&sn=7485a23f1c23b835e5929d6be4eb37b7"
+    },
+    {
+     "account_name": "智锂魔方",
+     "id": "3e423d109fb56ede1e22b8893a542706",
+     "key": "3e423d109fb56ede1e22b8893a542706",
+     "published_at": "2026-12-19T03:35:12.000Z",
+     "text": "NCM811全固态电池可60℃稳定循环，成都理工胡安俊老师通过氟化环三硅氧烷介导实现",
+     "title": "NCM811全固态电池可60℃稳定循环，成都理工胡安俊老师通过氟化环三硅氧烷介导实现",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503246&idx=1&sn=3e423d109fb56ede1e22b8893a542706"
+    },
+    {
+     "account_name": "智锂魔方",
+     "id": "afe7a3e4f018cb346da8ee4dc95db664",
+     "key": "afe7a3e4f018cb346da8ee4dc95db664",
+     "published_at": "2026-12-19T01:01:16.000Z",
+     "text": "钴酸锂/三元全固态电池-50℃超低温下可循环！东方理工李晓娜&孙学良院士通过卤化物—聚阴离子非晶固态电解质实现",
+     "title": "钴酸锂/三元全固态电池-50℃超低温下可循环！东方理工李晓娜&孙学良院士通过卤化物—聚阴离子非晶固态电解质实现",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503178&idx=1&sn=afe7a3e4f018cb346da8ee4dc95db664"
+    },
+    {
+     "account_name": "智锂魔方",
+     "id": "47d843ebb070da06590d756ba3a69a43",
+     "key": "47d843ebb070da06590d756ba3a69a43",
+     "published_at": "2026-12-18T09:32:44.000Z",
+     "text": "钠电正极再突破！浙江大学姜银珠团队已将层状氧化物正极容量做到177mAh/g，达到磷酸铁锂水平",
+     "title": "钠电正极再突破！浙江大学姜银珠团队已将层状氧化物正极容量做到177mAh/g，达到磷酸铁锂水平",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503177&idx=1&sn=47d843ebb070da06590d756ba3a69a43"
+    }
+   ],
+   "checked_at": "2026-12-22T06:24:11+00:00",
+   "id": "gh_cfa55e5a51f6",
+   "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk4ODU2ODU5OA%3D%3D"
   }
  }
 }
