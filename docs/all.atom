@@ -942,6 +942,18 @@
     <atom:content type="html">&lt;p&gt;电池研发涉及电化学、传热、流体、力学等多种物理过程。&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
+    <atom:title>Linux常用目录相关命令使用总结</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879806&amp;idx=1&amp;sn=4297f4772105d7b2722417d42f04fde6</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879806&amp;idx=1&amp;sn=4297f4772105d7b2722417d42f04fde6" rel="alternate" />
+    <atom:updated>2024-02-13T05:17:36+00:00</atom:updated>
+    <atom:published>2024-02-13T05:17:36+00:00</atom:published>
+    <atom:author>
+      <atom:name>锂电研发笔记</atom:name>
+    </atom:author>
+    <atom:summary>​Linux操作系统中，与目录相关的常用命令cd pwd ls cp mkdir rmdir chmod chown chgrp mv scp使用总结。</atom:summary>
+    <atom:content type="html">&lt;p&gt;​Linux操作系统中，与目录相关的常用命令cd pwd ls cp mkdir rmdir chmod chown chgrp mv scp使用总结。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
     <atom:title>【中信建投电新】储能系列报告之一：需求的号角</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194190&amp;idx=1&amp;sn=e87b89dbe361a8cbc528acdbe8c3a7b5</atom:id>
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194190&amp;idx=1&amp;sn=e87b89dbe361a8cbc528acdbe8c3a7b5" rel="alternate" />
@@ -1070,5 +1082,17 @@
     </atom:author>
     <atom:summary>蔚来交付创新高，服务优质对高端新能源汽车有明显作用。高需求驱使光伏玻璃大涨价，扩张潮不解近期供给压力。</atom:summary>
     <atom:content type="html">&lt;p&gt;蔚来交付创新高，服务优质对高端新能源汽车有明显作用。高需求驱使光伏玻璃大涨价，扩张潮不解近期供给压力。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>GREP命令工具使用总结</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879802&amp;idx=1&amp;sn=6170e8fbb6394cc5c71e887e2e7fb2f7</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879802&amp;idx=1&amp;sn=6170e8fbb6394cc5c71e887e2e7fb2f7" rel="alternate" />
+    <atom:updated>2019-11-13T15:05:57+00:00</atom:updated>
+    <atom:published>2019-11-13T15:05:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>锂电研发笔记</atom:name>
+    </atom:author>
+    <atom:summary>GREP：Global search Regular Expression and Print out the line。是一种强大的文本搜索工具，它能使用特定模式匹配（包括正则表达式）搜索文本，并默认输出匹配行。</atom:summary>
+    <atom:content type="html">&lt;p&gt;GREP：Global search Regular Expression and Print out the line。是一种强大的文本搜索工具，它能使用特定模式匹配（包括正则表达式）搜索文本，并默认输出匹配行。&lt;/p&gt;</atom:content>
   </atom:entry>
 </atom:feed>

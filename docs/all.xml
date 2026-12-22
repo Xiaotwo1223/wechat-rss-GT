@@ -6,7 +6,7 @@
     <description>所有订阅公众号的最新文章</description>
     <language>zh-cn</language>
     <generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 07:08:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:13:41 +0000</lastBuildDate>
     <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/all.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>华科黄云辉老师团队新作：MOF基聚合物电解质离子电导率达0.75mS/cm，高倍率下电池表现出长循环稳定性</title>
@@ -665,6 +665,14 @@
       <description>&lt;p&gt;电池研发涉及电化学、传热、流体、力学等多种物理过程。&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Linux常用目录相关命令使用总结</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879806&amp;idx=1&amp;sn=4297f4772105d7b2722417d42f04fde6</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879806&amp;idx=1&amp;sn=4297f4772105d7b2722417d42f04fde6</guid>
+      <pubDate>Tue, 13 Feb 2024 05:17:36 +0000</pubDate>
+      <category>锂电研发笔记</category>
+      <description>&lt;p&gt;​Linux操作系统中，与目录相关的常用命令cd pwd ls cp mkdir rmdir chmod chown chgrp mv scp使用总结。&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>【中信建投电新】储能系列报告之一：需求的号角</title>
       <link>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194190&amp;idx=1&amp;sn=e87b89dbe361a8cbc528acdbe8c3a7b5</link>
       <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194190&amp;idx=1&amp;sn=e87b89dbe361a8cbc528acdbe8c3a7b5</guid>
@@ -751,6 +759,14 @@
       <pubDate>Mon, 07 Sep 2020 00:55:04 +0000</pubDate>
       <category>HUST-能源研究员2号</category>
       <description>&lt;p&gt;蔚来交付创新高，服务优质对高端新能源汽车有明显作用。高需求驱使光伏玻璃大涨价，扩张潮不解近期供给压力。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GREP命令工具使用总结</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879802&amp;idx=1&amp;sn=6170e8fbb6394cc5c71e887e2e7fb2f7</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879802&amp;idx=1&amp;sn=6170e8fbb6394cc5c71e887e2e7fb2f7</guid>
+      <pubDate>Wed, 13 Nov 2019 15:05:57 +0000</pubDate>
+      <category>锂电研发笔记</category>
+      <description>&lt;p&gt;GREP：Global search Regular Expression and Print out the line。是一种强大的文本搜索工具，它能使用特定模式匹配（包括正则表达式）搜索文本，并默认输出匹配行。&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

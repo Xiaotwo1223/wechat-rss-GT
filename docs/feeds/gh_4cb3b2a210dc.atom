@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
+  <atom:title>锂电研发笔记</atom:title>
+  <atom:id>urn:wechat-rss:gh_4cb3b2a210dc</atom:id>
+  <atom:updated>2024-02-13T05:17:36+00:00</atom:updated>
+  <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzIzNDExMjczMA%3D%3D" rel="alternate" />
+  <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_4cb3b2a210dc.atom" rel="self" />
+  <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>Linux常用目录相关命令使用总结</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879806&amp;idx=1&amp;sn=4297f4772105d7b2722417d42f04fde6</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879806&amp;idx=1&amp;sn=4297f4772105d7b2722417d42f04fde6" rel="alternate" />
+    <atom:updated>2024-02-13T05:17:36+00:00</atom:updated>
+    <atom:published>2024-02-13T05:17:36+00:00</atom:published>
+    <atom:author>
+      <atom:name>锂电研发笔记</atom:name>
+    </atom:author>
+    <atom:summary>​Linux操作系统中，与目录相关的常用命令cd pwd ls cp mkdir rmdir chmod chown chgrp mv scp使用总结。</atom:summary>
+    <atom:content type="html">&lt;p&gt;​Linux操作系统中，与目录相关的常用命令cd pwd ls cp mkdir rmdir chmod chown chgrp mv scp使用总结。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>GREP命令工具使用总结</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879802&amp;idx=1&amp;sn=6170e8fbb6394cc5c71e887e2e7fb2f7</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879802&amp;idx=1&amp;sn=6170e8fbb6394cc5c71e887e2e7fb2f7" rel="alternate" />
+    <atom:updated>2019-11-13T15:05:57+00:00</atom:updated>
+    <atom:published>2019-11-13T15:05:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>锂电研发笔记</atom:name>
+    </atom:author>
+    <atom:summary>GREP：Global search Regular Expression and Print out the line。是一种强大的文本搜索工具，它能使用特定模式匹配（包括正则表达式）搜索文本，并默认输出匹配行。</atom:summary>
+    <atom:content type="html">&lt;p&gt;GREP：Global search Regular Expression and Print out the line。是一种强大的文本搜索工具，它能使用特定模式匹配（包括正则表达式）搜索文本，并默认输出匹配行。&lt;/p&gt;</atom:content>
+  </atom:entry>
+</atom:feed>

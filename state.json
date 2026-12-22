@@ -414,6 +414,7 @@
    "id": "gh_cfa55e5a51f6",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk4ODU2ODU5OA%3D%3D"
   },
+  "连线新能源": {},
   "锂想安全": {
    "articles": [],
    "checked_at": "2026-12-22T07:08:01+00:00",
@@ -877,7 +878,31 @@
    "id": "gh_e125dfd9884b",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI4MTc4MzY2NA%3D%3D"
   },
-  "锂电研发笔记": {},
+  "锂电研发笔记": {
+   "articles": [
+    {
+     "account_name": "锂电研发笔记",
+     "id": "4297f4772105d7b2722417d42f04fde6",
+     "key": "4297f4772105d7b2722417d42f04fde6",
+     "published_at": "2024-02-13T05:17:36.000Z",
+     "text": "​Linux操作系统中，与目录相关的常用命令cd pwd ls cp mkdir rmdir chmod chown chgrp mv scp使用总结。",
+     "title": "Linux常用目录相关命令使用总结",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&mid=2647879806&idx=1&sn=4297f4772105d7b2722417d42f04fde6"
+    },
+    {
+     "account_name": "锂电研发笔记",
+     "id": "6170e8fbb6394cc5c71e887e2e7fb2f7",
+     "key": "6170e8fbb6394cc5c71e887e2e7fb2f7",
+     "published_at": "2019-11-13T15:05:57.000Z",
+     "text": "GREP：Global search Regular Expression and Print out the line。是一种强大的文本搜索工具，它能使用特定模式匹配（包括正则表达式）搜索文本，并默认输出匹配行。",
+     "title": "GREP命令工具使用总结",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&mid=2647879802&idx=1&sn=6170e8fbb6394cc5c71e887e2e7fb2f7"
+    }
+   ],
+   "checked_at": "2026-12-22T07:13:41+00:00",
+   "id": "gh_4cb3b2a210dc",
+   "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzIzNDExMjczMA%3D%3D"
+  },
   "锂电芯声": {
    "articles": [
     {
@@ -974,6 +999,12 @@
    "checked_at": "2026-12-22T06:43:41+00:00",
    "id": "gh_6b8dd3f7fb00",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk0ODc0NzMyMg%3D%3D"
+  },
+  "高工锂电": {
+   "articles": [],
+   "checked_at": "2026-12-22T07:13:41+00:00",
+   "id": "gh_168a9e9071b2",
+   "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MjM5ODAyMDY2MQ%3D%3D"
   }
  }
 }

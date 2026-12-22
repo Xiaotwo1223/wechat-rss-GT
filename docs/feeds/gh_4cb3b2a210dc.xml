@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>锂电研发笔记</title>
+    <link>https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzIzNDExMjczMA%3D%3D</link>
+    <description>公众号「锂电研发笔记」的最新文章</description>
+    <language>zh-cn</language>
+    <generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</generator>
+    <lastBuildDate>Tue, 22 Dec 2026 07:13:41 +0000</lastBuildDate>
+    <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_4cb3b2a210dc.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Linux常用目录相关命令使用总结</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879806&amp;idx=1&amp;sn=4297f4772105d7b2722417d42f04fde6</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879806&amp;idx=1&amp;sn=4297f4772105d7b2722417d42f04fde6</guid>
+      <pubDate>Tue, 13 Feb 2024 05:17:36 +0000</pubDate>
+      <category>锂电研发笔记</category>
+      <description>&lt;p&gt;​Linux操作系统中，与目录相关的常用命令cd pwd ls cp mkdir rmdir chmod chown chgrp mv scp使用总结。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GREP命令工具使用总结</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879802&amp;idx=1&amp;sn=6170e8fbb6394cc5c71e887e2e7fb2f7</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&amp;mid=2647879802&amp;idx=1&amp;sn=6170e8fbb6394cc5c71e887e2e7fb2f7</guid>
+      <pubDate>Wed, 13 Nov 2019 15:05:57 +0000</pubDate>
+      <category>锂电研发笔记</category>
+      <description>&lt;p&gt;GREP：Global search Regular Expression and Print out the line。是一种强大的文本搜索工具，它能使用特定模式匹配（包括正则表达式）搜索文本，并默认输出匹配行。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
