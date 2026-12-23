@@ -2,10 +2,58 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>维科网锂电</atom:title>
   <atom:id>urn:wechat-rss:gh_73b8415581a0</atom:id>
-  <atom:updated>2026-12-22T10:23:43+00:00</atom:updated>
+  <atom:updated>2026-12-23T10:20:18+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MjM5ODkyNzYxNw%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_73b8415581a0.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>亿纬锂能62工厂引入空中搬运，OHT设备对接切叠机工位</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248040&amp;idx=1&amp;sn=0672e93b3e07050f8fc29bcb5f28efb1</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248040&amp;idx=1&amp;sn=0672e93b3e07050f8fc29bcb5f28efb1" rel="alternate" />
+    <atom:updated>2026-12-23T10:20:18+00:00</atom:updated>
+    <atom:published>2026-12-23T10:20:18+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>单台 OHT 统筹服务三台切叠机的正负极上下料</atom:summary>
+    <atom:content type="html">&lt;p&gt;单台 OHT 统筹服务三台切叠机的正负极上下料&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>最高20亿元！千亿锂业龙头拟回购股份并注销</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248040&amp;idx=2&amp;sn=f8bbd49b193739dfad593263fe23782b</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248040&amp;idx=2&amp;sn=f8bbd49b193739dfad593263fe23782b" rel="alternate" />
+    <atom:updated>2026-12-23T10:20:18+00:00</atom:updated>
+    <atom:published>2026-12-23T10:20:18+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>将全部用于注销以减少注册资本。</atom:summary>
+    <atom:content type="html">&lt;p&gt;将全部用于注销以减少注册资本。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>33.6亿元！30万吨磷酸铁锂项目开建</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248040&amp;idx=3&amp;sn=129a1fbf3afb4b5caab1a459f43bdd84</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248040&amp;idx=3&amp;sn=129a1fbf3afb4b5caab1a459f43bdd84" rel="alternate" />
+    <atom:updated>2026-12-23T10:20:18+00:00</atom:updated>
+    <atom:published>2026-12-23T10:20:18+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>是中创新航又一次大手笔的正极材料产能布局。</atom:summary>
+    <atom:content type="html">&lt;p&gt;是中创新航又一次大手笔的正极材料产能布局。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>15亿！内蒙古8万吨负极材料项目即将投产</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248040&amp;idx=4&amp;sn=bb0dd32c7c27e1427202312659bc96ff</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248040&amp;idx=4&amp;sn=bb0dd32c7c27e1427202312659bc96ff" rel="alternate" />
+    <atom:updated>2026-12-23T10:20:18+00:00</atom:updated>
+    <atom:published>2026-12-23T10:20:18+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>两期项目总投资超48亿元，总产能38万吨</atom:summary>
+    <atom:content type="html">&lt;p&gt;两期项目总投资超48亿元，总产能38万吨&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>利好！英欧电池关税延期了</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248022&amp;idx=1&amp;sn=89a463adb0583a0deff50982e2648995</atom:id>

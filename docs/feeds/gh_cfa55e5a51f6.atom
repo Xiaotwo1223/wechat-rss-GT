@@ -2,10 +2,46 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>智锂魔方</atom:title>
   <atom:id>urn:wechat-rss:gh_cfa55e5a51f6</atom:id>
-  <atom:updated>2026-12-22T07:03:49+00:00</atom:updated>
+  <atom:updated>2026-12-23T06:01:34+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=Mzk4ODU2ODU5OA%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_cfa55e5a51f6.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>电池安全新思路！通过隔膜抑制锂枝晶和进行热响应，提升电池安全性能</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503456&amp;idx=1&amp;sn=e14d4cec0bd9fbcb69840d5a6a98b896</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503456&amp;idx=1&amp;sn=e14d4cec0bd9fbcb69840d5a6a98b896" rel="alternate" />
+    <atom:updated>2026-12-23T06:01:34+00:00</atom:updated>
+    <atom:published>2026-12-23T06:01:34+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>电池安全新思路！通过隔膜抑制锂枝晶和进行热响应，提升电池安全性能</atom:summary>
+    <atom:content type="html">&lt;p&gt;电池安全新思路！通过隔膜抑制锂枝晶和进行热响应，提升电池安全性能&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>山东大学徐立强老师设计的新添加剂，既可抑制枝晶，又能促硫转化，提升硫化物电池循环性能</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503446&amp;idx=1&amp;sn=c638bf94dc9b534531974300469acab2</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503446&amp;idx=1&amp;sn=c638bf94dc9b534531974300469acab2" rel="alternate" />
+    <atom:updated>2026-12-23T03:22:20+00:00</atom:updated>
+    <atom:published>2026-12-23T03:22:20+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>山东大学徐立强老师设计的新添加剂，既可抑制枝晶，又能促硫转化，提升硫化物电池循环性能</atom:summary>
+    <atom:content type="html">&lt;p&gt;山东大学徐立强老师设计的新添加剂，既可抑制枝晶，又能促硫转化，提升硫化物电池循环性能&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>哈工大李德平老师：用微米级单晶克服全固态电池的尺寸效应，富锂锰基正极可逆容量做到200mAh/g</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503427&amp;idx=1&amp;sn=0104c695a93299da933d76800225014a</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503427&amp;idx=1&amp;sn=0104c695a93299da933d76800225014a" rel="alternate" />
+    <atom:updated>2026-12-23T01:06:28+00:00</atom:updated>
+    <atom:published>2026-12-23T01:06:28+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>哈工大李德平老师：用微米级单晶克服全固态电池的尺寸效应，富锂锰基正极可逆容量做到200mAh/g</atom:summary>
+    <atom:content type="html">&lt;p&gt;哈工大李德平老师：用微米级单晶克服全固态电池的尺寸效应，富锂锰基正极可逆容量做到200mAh/g&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>中科大余彦老师已经把钠电正极可逆容量做的142mAh/g，接近磷铁！10C千次循环还有78%保持率</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503405&amp;idx=1&amp;sn=2b72e091e0e2e9496897fe212d5596d2</atom:id>
