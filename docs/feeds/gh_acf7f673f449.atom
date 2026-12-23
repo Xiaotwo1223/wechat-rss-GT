@@ -2,10 +2,82 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>电池工业网</atom:title>
   <atom:id>urn:wechat-rss:gh_acf7f673f449</atom:id>
-  <atom:updated>2026-12-21T08:50:42+00:00</atom:updated>
+  <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzU1MDg3NjY2Mw%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_acf7f673f449.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>“青山系”30万吨磷酸铁锂项目开工</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=1&amp;sn=27cc5ac486fd3667c7a318f3dd3e3c1e</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=1&amp;sn=27cc5ac486fd3667c7a318f3dd3e3c1e" rel="alternate" />
+    <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
+    <atom:published>2026-12-22T08:35:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>米淇仪器 | 邀您共赴第三届固态电池技术发展与产业链对接大会</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=2&amp;sn=dc323d8399582c52a885627255d173e7</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=2&amp;sn=dc323d8399582c52a885627255d173e7" rel="alternate" />
+    <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
+    <atom:published>2026-12-22T08:35:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>中建材陕西装备 | 邀您共赴第三届固态电池技术发展与产业链对接大会</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=3&amp;sn=b95e49730f917d2dd9a31d94d52aedbb</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=3&amp;sn=b95e49730f917d2dd9a31d94d52aedbb" rel="alternate" />
+    <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
+    <atom:published>2026-12-22T08:35:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>20万吨锂电材料项目落地贵州</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=4&amp;sn=49d4713b73e3c6422410bc904b59e5a2</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=4&amp;sn=49d4713b73e3c6422410bc904b59e5a2" rel="alternate" />
+    <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
+    <atom:published>2026-12-22T08:35:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>湖北20万吨钠电材料项目新进展</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=5&amp;sn=0f15b64b22df61b843f4700f1409c03a</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=5&amp;sn=0f15b64b22df61b843f4700f1409c03a" rel="alternate" />
+    <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
+    <atom:published>2026-12-22T08:35:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>宁德时代预付款！12.6亿锁单隔膜材料</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=6&amp;sn=054860b505739079328e54162d0104d7</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=6&amp;sn=054860b505739079328e54162d0104d7" rel="alternate" />
+    <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
+    <atom:published>2026-12-22T08:35:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>持股30%！宁德时代参与航空大厂重组</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569783&amp;idx=1&amp;sn=e05c92bc75d6dbfb56c4d5cbeec630f1</atom:id>

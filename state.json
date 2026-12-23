@@ -102,7 +102,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&mid=2650193818&idx=1&sn=7a061fc61a8a4cbba7b25cb9dfad7eae"
     }
    ],
-   "checked_at": "2026-12-22T06:40:52+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_5030481dc807",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzAwNTYxNTk3NQ%3D%3D"
   },
@@ -469,7 +469,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MzA2ODc4NA%3D%3D&mid=2653042180&idx=4&sn=1141e2863e7fc9cbedb680eb62297235"
     }
    ],
-   "checked_at": "2026-12-22T07:29:50+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_2559f854a053",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzA4MzA2ODc4NA%3D%3D"
   },
@@ -584,7 +584,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503187&idx=1&sn=eae89acf92235c348bc4f9130c7d9cce"
     }
    ],
-   "checked_at": "2026-12-22T06:24:11+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_9bb32cc85f35",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzkyMzYxOTY4Mg%3D%3D"
   },
@@ -726,7 +726,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODQ4MDg5Mw%3D%3D&mid=2247501345&idx=1&sn=c42eb9360233282a5aafd0d6f646c4b3"
     }
    ],
-   "checked_at": "2026-12-22T07:29:50+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_5f0655b6ddb9",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzU3ODQ4MDg5Mw%3D%3D"
   },
@@ -919,12 +919,21 @@
      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5Mzc1MDI1NA%3D%3D&mid=2247485402&idx=1&sn=dec2b4337f703305b5562ec724050b4b"
     }
    ],
-   "checked_at": "2026-12-22T07:27:54+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_1fdf7c93a29b",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5Mzc1MDI1NA%3D%3D"
   },
   "智锂魔方": {
    "articles": [
+    {
+     "account_name": "智锂魔方",
+     "id": "2b72e091e0e2e9496897fe212d5596d2",
+     "key": "2b72e091e0e2e9496897fe212d5596d2",
+     "published_at": "2026-12-22T07:03:49.000Z",
+     "text": "中科大余彦老师已经把钠电正极可逆容量做的142mAh/g，接近磷铁！10C千次循环还有78%保持率",
+     "title": "中科大余彦老师已经把钠电正极可逆容量做的142mAh/g，接近磷铁！10C千次循环还有78%保持率",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503405&idx=1&sn=2b72e091e0e2e9496897fe212d5596d2"
+    },
     {
      "account_name": "智锂魔方",
      "id": "24e928f32cc0b311c5cbf6dee8b51a93",
@@ -1016,7 +1025,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503177&idx=1&sn=47d843ebb070da06590d756ba3a69a43"
     }
    ],
-   "checked_at": "2026-12-22T06:24:11+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_cfa55e5a51f6",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk4ODU2ODU5OA%3D%3D"
   },
@@ -1181,7 +1190,7 @@
      "key": "99fcf758033a8e9de43b8e1c15bb20c9",
      "published_at": "2026-12-19T03:04:29.000Z",
      "text": "获取更多研究报告，请联系动力电池应用分会研究中心。",
-     "title": "津巴布韦锂精矿出口禁令进入“倒计时”，推动碳酸锂价格本周涨幅5.9%|太蓝新能源、小鹏高能量密度固态电池量产【价格周报12月14日-18日】",
+     "title": "津巴布韦锂精矿出口禁令进入“倒计时”，推动碳酸锂价格本周涨5.9%|太蓝新能源、小鹏高能量密度固态电池量产【价格周报12月14日-18日】",
      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&mid=2661855487&idx=2&sn=99fcf758033a8e9de43b8e1c15bb20c9"
     },
     {
@@ -1464,12 +1473,66 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&mid=2661855417&idx=6&sn=24ea4091cd7ef840808307e1fccc7f7c"
     }
    ],
-   "checked_at": "2026-12-22T07:29:50+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_f6dae38c552f",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzA3MzY0OTIzMQ%3D%3D"
   },
   "电池工业网": {
    "articles": [
+    {
+     "account_name": "电池工业网",
+     "id": "27cc5ac486fd3667c7a318f3dd3e3c1e",
+     "key": "27cc5ac486fd3667c7a318f3dd3e3c1e",
+     "published_at": "2026-12-22T08:35:57.000Z",
+     "text": "更多行业新闻请关注电池工业网。",
+     "title": "“青山系”30万吨磷酸铁锂项目开工",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569830&idx=1&sn=27cc5ac486fd3667c7a318f3dd3e3c1e"
+    },
+    {
+     "account_name": "电池工业网",
+     "id": "dc323d8399582c52a885627255d173e7",
+     "key": "dc323d8399582c52a885627255d173e7",
+     "published_at": "2026-12-22T08:35:57.000Z",
+     "text": "更多行业新闻请关注电池工业网。",
+     "title": "米淇仪器 | 邀您共赴第三届固态电池技术发展与产业链对接大会",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569830&idx=2&sn=dc323d8399582c52a885627255d173e7"
+    },
+    {
+     "account_name": "电池工业网",
+     "id": "b95e49730f917d2dd9a31d94d52aedbb",
+     "key": "b95e49730f917d2dd9a31d94d52aedbb",
+     "published_at": "2026-12-22T08:35:57.000Z",
+     "text": "更多行业新闻请关注电池工业网。",
+     "title": "中建材陕西装备 | 邀您共赴第三届固态电池技术发展与产业链对接大会",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569830&idx=3&sn=b95e49730f917d2dd9a31d94d52aedbb"
+    },
+    {
+     "account_name": "电池工业网",
+     "id": "49d4713b73e3c6422410bc904b59e5a2",
+     "key": "49d4713b73e3c6422410bc904b59e5a2",
+     "published_at": "2026-12-22T08:35:57.000Z",
+     "text": "更多行业新闻请关注电池工业网。",
+     "title": "20万吨锂电材料项目落地贵州",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569830&idx=4&sn=49d4713b73e3c6422410bc904b59e5a2"
+    },
+    {
+     "account_name": "电池工业网",
+     "id": "0f15b64b22df61b843f4700f1409c03a",
+     "key": "0f15b64b22df61b843f4700f1409c03a",
+     "published_at": "2026-12-22T08:35:57.000Z",
+     "text": "更多行业新闻请关注电池工业网。",
+     "title": "湖北20万吨钠电材料项目新进展",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569830&idx=5&sn=0f15b64b22df61b843f4700f1409c03a"
+    },
+    {
+     "account_name": "电池工业网",
+     "id": "054860b505739079328e54162d0104d7",
+     "key": "054860b505739079328e54162d0104d7",
+     "published_at": "2026-12-22T08:35:57.000Z",
+     "text": "更多行业新闻请关注电池工业网。",
+     "title": "宁德时代预付款！12.6亿锁单隔膜材料",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569830&idx=6&sn=054860b505739079328e54162d0104d7"
+    },
     {
      "account_name": "电池工业网",
      "id": "e05c92bc75d6dbfb56c4d5cbeec630f1",
@@ -1786,12 +1849,57 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569503&idx=1&sn=f563ef2b2c5dda2a2a001b9d4f35c66a"
     }
    ],
-   "checked_at": "2026-12-22T07:29:50+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_acf7f673f449",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzU1MDg3NjY2Mw%3D%3D"
   },
   "真锂研究": {
    "articles": [
+    {
+     "account_name": "真锂研究",
+     "id": "e6cbc47323809d50a0f6cf62fc1da84b",
+     "key": "e6cbc47323809d50a0f6cf62fc1da84b",
+     "published_at": "2026-12-22T09:40:49.000Z",
+     "text": "容量租金价格跳水，价格倒挂，补偿门槛过高",
+     "title": "从全国第一到集体亏损，巨亏超11亿！湖南33 座储能电站深陷亏损",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534571&idx=1&sn=e6cbc47323809d50a0f6cf62fc1da84b"
+    },
+    {
+     "account_name": "真锂研究",
+     "id": "e3c0f143b0f3a780bec23b48a78fc99b",
+     "key": "e3c0f143b0f3a780bec23b48a78fc99b",
+     "published_at": "2026-12-22T09:40:49.000Z",
+     "text": "倒计时开启，年报之后风险抬头",
+     "title": "9万元能持否？碳酸锂“年报行情”倒计时，只剩6个交易日！风险已经抬头",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534571&idx=2&sn=e3c0f143b0f3a780bec23b48a78fc99b"
+    },
+    {
+     "account_name": "真锂研究",
+     "id": "29eb49f52b29e5f3f61784a7668d881d",
+     "key": "29eb49f52b29e5f3f61784a7668d881d",
+     "published_at": "2026-12-22T09:40:49.000Z",
+     "text": "锂价5万以下！年底财报后或将快速下杀",
+     "title": "墨柯2027锂电6大预判（四）：锂价5万以下！年底财报后或将快速下杀",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534571&idx=3&sn=29eb49f52b29e5f3f61784a7668d881d"
+    },
+    {
+     "account_name": "真锂研究",
+     "id": "73f827e952b36d69aa5fe6860bd03691",
+     "key": "73f827e952b36d69aa5fe6860bd03691",
+     "published_at": "2026-12-22T09:40:49.000Z",
+     "text": "「真锂数链」即将上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据",
+     "title": "「真锂数链」上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534571&idx=4&sn=73f827e952b36d69aa5fe6860bd03691"
+    },
+    {
+     "account_name": "真锂研究",
+     "id": "6b93ba94ee522ab9e31f69dd052c55c7",
+     "key": "6b93ba94ee522ab9e31f69dd052c55c7",
+     "published_at": "2026-12-22T09:40:49.000Z",
+     "text": "固态电池进入“加速”阶段",
+     "title": "突破1000亿，固态电池加速上车！拒绝一知半解，5分钟搞懂核心信息",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534571&idx=5&sn=6b93ba94ee522ab9e31f69dd052c55c7"
+    },
     {
      "account_name": "真锂研究",
      "id": "b419c2f7ab8aed3b763161a785e6beb8",
@@ -2196,59 +2304,50 @@
      "text": "碰撞起火指标翻倍、电池身份证动态跟踪，双新规来袭",
      "title": "碰撞起火指标翻倍、电池身份证动态跟踪，双新规来袭，一文揭秘2027锂电变局",
      "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534397&idx=3&sn=3ada0d581c1abc2e9f6b590c0fed648d"
-    },
-    {
-     "account_name": "真锂研究",
-     "id": "8de5b2fe849cba0af4c0195186fee480",
-     "key": "8de5b2fe849cba0af4c0195186fee480",
-     "published_at": "2026-12-09T07:11:59.000Z",
-     "text": "汽车明年大整顿！质升价涨，单车带电量或下降",
-     "title": "墨柯2027锂电6大预判（五）：汽车明年大整顿！质升价涨，单车带电量或下降",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534397&idx=4&sn=8de5b2fe849cba0af4c0195186fee480"
-    },
-    {
-     "account_name": "真锂研究",
-     "id": "71e1169960b04a305c3f4958143e4278",
-     "key": "71e1169960b04a305c3f4958143e4278",
-     "published_at": "2026-12-09T07:11:59.000Z",
-     "text": "储能明年大洗牌，整合小散乱，订单为王时代到来",
-     "title": "墨柯2027锂电6大预判（六）：储能明年大洗牌，整合小散乱，订单为王时代到来",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534397&idx=5&sn=71e1169960b04a305c3f4958143e4278"
-    },
-    {
-     "account_name": "真锂研究",
-     "id": "fd8a01962a30fda837726b1b491f818e",
-     "key": "fd8a01962a30fda837726b1b491f818e",
-     "published_at": "2026-12-09T07:11:59.000Z",
-     "text": "「真锂数链」即将上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据",
-     "title": "「真锂数链」上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534397&idx=6&sn=fd8a01962a30fda837726b1b491f818e"
-    },
-    {
-     "account_name": "真锂研究",
-     "id": "7b1702b8e5d4dd228542eea8c936cb3c",
-     "key": "7b1702b8e5d4dd228542eea8c936cb3c",
-     "published_at": "2026-12-09T07:11:59.000Z",
-     "text": "固态电池进入“加速”阶段",
-     "title": "突破1000亿，固态电池加速上车！拒绝一知半解，5分钟搞懂核心信息",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534397&idx=7&sn=7b1702b8e5d4dd228542eea8c936cb3c"
-    },
-    {
-     "account_name": "真锂研究",
-     "id": "515fff724264f407567f0202b6525ae9",
-     "key": "515fff724264f407567f0202b6525ae9",
-     "published_at": "2026-12-08T07:01:39.000Z",
-     "text": "智利锂出口大幅走高，大量货源流向国内",
-     "title": "锂价反弹失败，智利锂盐出口大幅走高“刹不住”了！",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534373&idx=1&sn=515fff724264f407567f0202b6525ae9"
     }
    ],
-   "checked_at": "2026-12-22T07:29:50+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_61cfd6274c18",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzkwMTYxMzYwNg%3D%3D"
   },
   "维科网锂电": {
    "articles": [
+    {
+     "account_name": "维科网锂电",
+     "id": "89a463adb0583a0deff50982e2648995",
+     "key": "89a463adb0583a0deff50982e2648995",
+     "published_at": "2026-12-22T10:23:43.000Z",
+     "text": "有利于中国电池产业链出海布局。",
+     "title": "利好！英欧电池关税延期了",
+     "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&mid=2692248022&idx=1&sn=89a463adb0583a0deff50982e2648995"
+    },
+    {
+     "account_name": "维科网锂电",
+     "id": "a6ba044124fe10f73eb5094e70023331",
+     "key": "a6ba044124fe10f73eb5094e70023331",
+     "published_at": "2026-12-22T10:23:43.000Z",
+     "text": "总投资为1.3亿美元",
+     "title": "比亚迪联手海外车企，动力电池厂正式运营",
+     "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&mid=2692248022&idx=2&sn=a6ba044124fe10f73eb5094e70023331"
+    },
+    {
+     "account_name": "维科网锂电",
+     "id": "6e54bed600b16ee5e7d30eb466e8b13a",
+     "key": "6e54bed600b16ee5e7d30eb466e8b13a",
+     "published_at": "2026-12-22T10:23:43.000Z",
+     "text": "经营管理不善、债务危机和资金链断裂或是直接原因。",
+     "title": "又一锂电企业破产重整！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&mid=2692248022&idx=3&sn=6e54bed600b16ee5e7d30eb466e8b13a"
+    },
+    {
+     "account_name": "维科网锂电",
+     "id": "fd747587c00eb1ea6f936c6b26d0ecba",
+     "key": "fd747587c00eb1ea6f936c6b26d0ecba",
+     "published_at": "2026-12-22T10:23:43.000Z",
+     "text": "宁德时代再次以预付款方式锁定上游核心材料。",
+     "title": "宁德时代将预付12.6亿元！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&mid=2692248022&idx=4&sn=fd747587c00eb1ea6f936c6b26d0ecba"
+    },
     {
      "account_name": "维科网锂电",
      "id": "a63e9958778a3fe4ced419ff45955190",
@@ -2493,7 +2592,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&mid=2692247907&idx=3&sn=f8cb2085cd468ed00e884bb568ec5df7"
     }
    ],
-   "checked_at": "2026-12-22T07:29:50+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_73b8415581a0",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MjM5ODkyNzYxNw%3D%3D"
   },
@@ -2950,7 +3049,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247916446&idx=7&sn=aea879415ed35fee952ec4c904b168e0"
     }
    ],
-   "checked_at": "2026-12-22T07:29:50+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_93d65ed1df67",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzUzOTUzMDYxNw%3D%3D"
   },
@@ -3288,12 +3387,39 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&mid=2247500504&idx=1&sn=0c6719946776766e1bf053164c63044f"
     }
    ],
-   "checked_at": "2026-12-22T07:27:54+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_4bf004bb8cbd",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzU3MzMxNDI5Ng%3D%3D"
   },
   "起点锂电": {
    "articles": [
+    {
+     "account_name": "起点锂电",
+     "id": "ca872145bfdb2aeb43d898bd03841ba4",
+     "key": "ca872145bfdb2aeb43d898bd03841ba4",
+     "published_at": "2026-12-22T10:27:51.000Z",
+     "text": "",
+     "title": "SK On/三星SDI获大单！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802504&idx=1&sn=ca872145bfdb2aeb43d898bd03841ba4"
+    },
+    {
+     "account_name": "起点锂电",
+     "id": "7d1baa77d9831fa7d7ff07f41dfbc8f6",
+     "key": "7d1baa77d9831fa7d7ff07f41dfbc8f6",
+     "published_at": "2026-12-22T10:27:51.000Z",
+     "text": "",
+     "title": "宁德时代12.6亿锁单锂电材料",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802504&idx=2&sn=7d1baa77d9831fa7d7ff07f41dfbc8f6"
+    },
+    {
+     "account_name": "起点锂电",
+     "id": "7ed120b7af16cac171c033bf5bac51a5",
+     "key": "7ed120b7af16cac171c033bf5bac51a5",
+     "published_at": "2026-12-22T10:27:51.000Z",
+     "text": "2027年1月7-8日，深圳宝安登喜路国际酒店2楼国际厅",
+     "title": "赣锋/瑞昇/小鹏/瑞浦/蜂巢/欣旺达/诺达/利维能/蓝京/创明/丰元/川源/超业/中天和/东唐/孚悦/大族/金力/清研电子/唯特偶/亿鑫丰共聚深圳!",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802504&idx=3&sn=7ed120b7af16cac171c033bf5bac51a5"
+    },
     {
      "account_name": "起点锂电",
      "id": "8b1f599a76926ce7bb02724a4382a712",
@@ -3421,25 +3547,25 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802375&idx=1&sn=ff428bb291a840d153d4e5702de5c4e0"
     }
    ],
-   "checked_at": "2026-12-22T07:29:50+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_5c3a98100529",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI1MjEyODg2Mg%3D%3D"
   },
   "连线新能源": {
    "articles": [],
-   "checked_at": "2026-12-22T07:17:59+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_7e19e36aaf71",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI3NjkwMjM5OQ%3D%3D"
   },
   "锂想安全": {
    "articles": [],
-   "checked_at": "2026-12-22T07:08:01+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_e3ca4b8e58ea",
    "profile_url": "https://mp.weixin.qq.com/"
   },
   "锂电前沿": {
    "articles": [],
-   "checked_at": "2026-12-22T07:29:50+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_fd6c3c386a33",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzU4NDY3ODkzNA%3D%3D"
   },
@@ -3896,7 +4022,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700538&idx=3&sn=409852d8d310d2838bd8f721bb41d9b1"
     }
    ],
-   "checked_at": "2026-12-22T07:08:01+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_e125dfd9884b",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI4MTc4MzY2NA%3D%3D"
   },
@@ -3921,7 +4047,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&mid=2647879802&idx=1&sn=6170e8fbb6394cc5c71e887e2e7fb2f7"
     }
    ],
-   "checked_at": "2026-12-22T07:13:41+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_4cb3b2a210dc",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzIzNDExMjczMA%3D%3D"
   },
@@ -4018,13 +4144,13 @@
      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0ODc0NzMyMg%3D%3D&mid=2247492437&idx=1&sn=07b2f06d637208af588a0eb072b004fd"
     }
    ],
-   "checked_at": "2026-12-22T13:07:10+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_6b8dd3f7fb00",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk0ODc0NzMyMg%3D%3D"
   },
   "高工锂电": {
    "articles": [],
-   "checked_at": "2026-12-22T07:13:41+00:00",
+   "checked_at": "2026-12-23T00:47:31+00:00",
    "id": "gh_168a9e9071b2",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MjM5ODAyMDY2MQ%3D%3D"
   }

@@ -2,10 +2,22 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>智锂魔方</atom:title>
   <atom:id>urn:wechat-rss:gh_cfa55e5a51f6</atom:id>
-  <atom:updated>2026-12-22T03:10:32+00:00</atom:updated>
+  <atom:updated>2026-12-22T07:03:49+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=Mzk4ODU2ODU5OA%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_cfa55e5a51f6.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>中科大余彦老师已经把钠电正极可逆容量做的142mAh/g，接近磷铁！10C千次循环还有78%保持率</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503405&amp;idx=1&amp;sn=2b72e091e0e2e9496897fe212d5596d2</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503405&amp;idx=1&amp;sn=2b72e091e0e2e9496897fe212d5596d2" rel="alternate" />
+    <atom:updated>2026-12-22T07:03:49+00:00</atom:updated>
+    <atom:published>2026-12-22T07:03:49+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>中科大余彦老师已经把钠电正极可逆容量做的142mAh/g，接近磷铁！10C千次循环还有78%保持率</atom:summary>
+    <atom:content type="html">&lt;p&gt;中科大余彦老师已经把钠电正极可逆容量做的142mAh/g，接近磷铁！10C千次循环还有78%保持率&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>华科黄云辉老师团队新作：MOF基聚合物电解质离子电导率达0.75mS/cm，高倍率下电池表现出长循环稳定性</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503371&amp;idx=1&amp;sn=24e928f32cc0b311c5cbf6dee8b51a93</atom:id>

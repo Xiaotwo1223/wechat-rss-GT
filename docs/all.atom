@@ -2,10 +2,224 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>公众号合集</atom:title>
   <atom:id>urn:wechat-rss:all</atom:id>
-  <atom:updated>2026-12-22T07:28:40+00:00</atom:updated>
+  <atom:updated>2026-12-22T10:27:51+00:00</atom:updated>
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/all.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>SK On/三星SDI获大单！</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802504&amp;idx=1&amp;sn=ca872145bfdb2aeb43d898bd03841ba4</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802504&amp;idx=1&amp;sn=ca872145bfdb2aeb43d898bd03841ba4" rel="alternate" />
+    <atom:updated>2026-12-22T10:27:51+00:00</atom:updated>
+    <atom:published>2026-12-22T10:27:51+00:00</atom:published>
+    <atom:author>
+      <atom:name>起点锂电</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;amp;mid=2649802504&amp;amp;idx=1&amp;amp;sn=ca872145bfdb2aeb43d898bd03841ba4"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>宁德时代12.6亿锁单锂电材料</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802504&amp;idx=2&amp;sn=7d1baa77d9831fa7d7ff07f41dfbc8f6</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802504&amp;idx=2&amp;sn=7d1baa77d9831fa7d7ff07f41dfbc8f6" rel="alternate" />
+    <atom:updated>2026-12-22T10:27:51+00:00</atom:updated>
+    <atom:published>2026-12-22T10:27:51+00:00</atom:published>
+    <atom:author>
+      <atom:name>起点锂电</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;amp;mid=2649802504&amp;amp;idx=2&amp;amp;sn=7d1baa77d9831fa7d7ff07f41dfbc8f6"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>赣锋/瑞昇/小鹏/瑞浦/蜂巢/欣旺达/诺达/利维能/蓝京/创明/丰元/川源/超业/中天和/东唐/孚悦/大族/金力/清研电子/唯特偶/亿鑫丰共聚深圳!</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802504&amp;idx=3&amp;sn=7ed120b7af16cac171c033bf5bac51a5</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802504&amp;idx=3&amp;sn=7ed120b7af16cac171c033bf5bac51a5" rel="alternate" />
+    <atom:updated>2026-12-22T10:27:51+00:00</atom:updated>
+    <atom:published>2026-12-22T10:27:51+00:00</atom:published>
+    <atom:author>
+      <atom:name>起点锂电</atom:name>
+    </atom:author>
+    <atom:summary>2027年1月7-8日，深圳宝安登喜路国际酒店2楼国际厅</atom:summary>
+    <atom:content type="html">&lt;p&gt;2027年1月7-8日，深圳宝安登喜路国际酒店2楼国际厅&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>利好！英欧电池关税延期了</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248022&amp;idx=1&amp;sn=89a463adb0583a0deff50982e2648995</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248022&amp;idx=1&amp;sn=89a463adb0583a0deff50982e2648995" rel="alternate" />
+    <atom:updated>2026-12-22T10:23:43+00:00</atom:updated>
+    <atom:published>2026-12-22T10:23:43+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>有利于中国电池产业链出海布局。</atom:summary>
+    <atom:content type="html">&lt;p&gt;有利于中国电池产业链出海布局。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>比亚迪联手海外车企，动力电池厂正式运营</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248022&amp;idx=2&amp;sn=a6ba044124fe10f73eb5094e70023331</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248022&amp;idx=2&amp;sn=a6ba044124fe10f73eb5094e70023331" rel="alternate" />
+    <atom:updated>2026-12-22T10:23:43+00:00</atom:updated>
+    <atom:published>2026-12-22T10:23:43+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>总投资为1.3亿美元</atom:summary>
+    <atom:content type="html">&lt;p&gt;总投资为1.3亿美元&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>又一锂电企业破产重整！</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248022&amp;idx=3&amp;sn=6e54bed600b16ee5e7d30eb466e8b13a</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248022&amp;idx=3&amp;sn=6e54bed600b16ee5e7d30eb466e8b13a" rel="alternate" />
+    <atom:updated>2026-12-22T10:23:43+00:00</atom:updated>
+    <atom:published>2026-12-22T10:23:43+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>经营管理不善、债务危机和资金链断裂或是直接原因。</atom:summary>
+    <atom:content type="html">&lt;p&gt;经营管理不善、债务危机和资金链断裂或是直接原因。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>宁德时代将预付12.6亿元！</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248022&amp;idx=4&amp;sn=fd747587c00eb1ea6f936c6b26d0ecba</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248022&amp;idx=4&amp;sn=fd747587c00eb1ea6f936c6b26d0ecba" rel="alternate" />
+    <atom:updated>2026-12-22T10:23:43+00:00</atom:updated>
+    <atom:published>2026-12-22T10:23:43+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>宁德时代再次以预付款方式锁定上游核心材料。</atom:summary>
+    <atom:content type="html">&lt;p&gt;宁德时代再次以预付款方式锁定上游核心材料。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>从全国第一到集体亏损，巨亏超11亿！湖南33 座储能电站深陷亏损</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534571&amp;idx=1&amp;sn=e6cbc47323809d50a0f6cf62fc1da84b</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534571&amp;idx=1&amp;sn=e6cbc47323809d50a0f6cf62fc1da84b" rel="alternate" />
+    <atom:updated>2026-12-22T09:40:49+00:00</atom:updated>
+    <atom:published>2026-12-22T09:40:49+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>容量租金价格跳水，价格倒挂，补偿门槛过高</atom:summary>
+    <atom:content type="html">&lt;p&gt;容量租金价格跳水，价格倒挂，补偿门槛过高&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>9万元能持否？碳酸锂“年报行情”倒计时，只剩6个交易日！风险已经抬头</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534571&amp;idx=2&amp;sn=e3c0f143b0f3a780bec23b48a78fc99b</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534571&amp;idx=2&amp;sn=e3c0f143b0f3a780bec23b48a78fc99b" rel="alternate" />
+    <atom:updated>2026-12-22T09:40:49+00:00</atom:updated>
+    <atom:published>2026-12-22T09:40:49+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>倒计时开启，年报之后风险抬头</atom:summary>
+    <atom:content type="html">&lt;p&gt;倒计时开启，年报之后风险抬头&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>墨柯2027锂电6大预判（四）：锂价5万以下！年底财报后或将快速下杀</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534571&amp;idx=3&amp;sn=29eb49f52b29e5f3f61784a7668d881d</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534571&amp;idx=3&amp;sn=29eb49f52b29e5f3f61784a7668d881d" rel="alternate" />
+    <atom:updated>2026-12-22T09:40:49+00:00</atom:updated>
+    <atom:published>2026-12-22T09:40:49+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>锂价5万以下！年底财报后或将快速下杀</atom:summary>
+    <atom:content type="html">&lt;p&gt;锂价5万以下！年底财报后或将快速下杀&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>「真锂数链」上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534571&amp;idx=4&amp;sn=73f827e952b36d69aa5fe6860bd03691</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534571&amp;idx=4&amp;sn=73f827e952b36d69aa5fe6860bd03691" rel="alternate" />
+    <atom:updated>2026-12-22T09:40:49+00:00</atom:updated>
+    <atom:published>2026-12-22T09:40:49+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>「真锂数链」即将上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据</atom:summary>
+    <atom:content type="html">&lt;p&gt;「真锂数链」即将上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>突破1000亿，固态电池加速上车！拒绝一知半解，5分钟搞懂核心信息</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534571&amp;idx=5&amp;sn=6b93ba94ee522ab9e31f69dd052c55c7</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534571&amp;idx=5&amp;sn=6b93ba94ee522ab9e31f69dd052c55c7" rel="alternate" />
+    <atom:updated>2026-12-22T09:40:49+00:00</atom:updated>
+    <atom:published>2026-12-22T09:40:49+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>固态电池进入“加速”阶段</atom:summary>
+    <atom:content type="html">&lt;p&gt;固态电池进入“加速”阶段&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>“青山系”30万吨磷酸铁锂项目开工</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=1&amp;sn=27cc5ac486fd3667c7a318f3dd3e3c1e</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=1&amp;sn=27cc5ac486fd3667c7a318f3dd3e3c1e" rel="alternate" />
+    <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
+    <atom:published>2026-12-22T08:35:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>米淇仪器 | 邀您共赴第三届固态电池技术发展与产业链对接大会</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=2&amp;sn=dc323d8399582c52a885627255d173e7</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=2&amp;sn=dc323d8399582c52a885627255d173e7" rel="alternate" />
+    <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
+    <atom:published>2026-12-22T08:35:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>中建材陕西装备 | 邀您共赴第三届固态电池技术发展与产业链对接大会</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=3&amp;sn=b95e49730f917d2dd9a31d94d52aedbb</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=3&amp;sn=b95e49730f917d2dd9a31d94d52aedbb" rel="alternate" />
+    <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
+    <atom:published>2026-12-22T08:35:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>20万吨锂电材料项目落地贵州</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=4&amp;sn=49d4713b73e3c6422410bc904b59e5a2</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=4&amp;sn=49d4713b73e3c6422410bc904b59e5a2" rel="alternate" />
+    <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
+    <atom:published>2026-12-22T08:35:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>湖北20万吨钠电材料项目新进展</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=5&amp;sn=0f15b64b22df61b843f4700f1409c03a</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=5&amp;sn=0f15b64b22df61b843f4700f1409c03a" rel="alternate" />
+    <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
+    <atom:published>2026-12-22T08:35:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>宁德时代预付款！12.6亿锁单隔膜材料</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=6&amp;sn=054860b505739079328e54162d0104d7</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569830&amp;idx=6&amp;sn=054860b505739079328e54162d0104d7" rel="alternate" />
+    <atom:updated>2026-12-22T08:35:57+00:00</atom:updated>
+    <atom:published>2026-12-22T08:35:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>保时捷卖掉旗下电池工厂  明年2月完成交割</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802492&amp;idx=1&amp;sn=8b1f599a76926ce7bb02724a4382a712</atom:id>
@@ -88,6 +302,18 @@
     </atom:author>
     <atom:summary>能源学人，打造有影响力的能源科技服务平台！</atom:summary>
     <atom:content type="html">&lt;p&gt;能源学人，打造有影响力的能源科技服务平台！&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>中科大余彦老师已经把钠电正极可逆容量做的142mAh/g，接近磷铁！10C千次循环还有78%保持率</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503405&amp;idx=1&amp;sn=2b72e091e0e2e9496897fe212d5596d2</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503405&amp;idx=1&amp;sn=2b72e091e0e2e9496897fe212d5596d2" rel="alternate" />
+    <atom:updated>2026-12-22T07:03:49+00:00</atom:updated>
+    <atom:published>2026-12-22T07:03:49+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>中科大余彦老师已经把钠电正极可逆容量做的142mAh/g，接近磷铁！10C千次循环还有78%保持率</atom:summary>
+    <atom:content type="html">&lt;p&gt;中科大余彦老师已经把钠电正极可逆容量做的142mAh/g，接近磷铁！10C千次循环还有78%保持率&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
     <atom:title>融资、中标密集推进，钠电储能或迎起量窗口？</atom:title>
@@ -206,6 +432,18 @@
     <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzA4MzA2ODc4NA%3D%3D&amp;amp;mid=2653042550&amp;amp;idx=4&amp;amp;sn=c80d1d4007bcfe94c86873165d9c4d9c"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
+    <atom:title>华科黄云辉老师团队新作：MOF基聚合物电解质离子电导率达0.75mS/cm，高倍率下电池表现出长循环稳定性</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503371&amp;idx=1&amp;sn=24e928f32cc0b311c5cbf6dee8b51a93</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503371&amp;idx=1&amp;sn=24e928f32cc0b311c5cbf6dee8b51a93" rel="alternate" />
+    <atom:updated>2026-12-22T03:10:32+00:00</atom:updated>
+    <atom:published>2026-12-22T03:10:32+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>华科黄云辉老师团队新作：MOF基聚合物电解质离子电导率达0.75mS/cm，高倍率下电池表现出长循环稳定性</atom:summary>
+    <atom:content type="html">&lt;p&gt;华科黄云辉老师团队新作：MOF基聚合物电解质离子电导率达0.75mS/cm，高倍率下电池表现出长循环稳定性&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
     <atom:title>固芯能源实现400Wh/kg级固液电芯量产</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&amp;mid=2247500533&amp;idx=1&amp;sn=f7822a92057d7e2d24260205fd26795b</atom:id>
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&amp;mid=2247500533&amp;idx=1&amp;sn=f7822a92057d7e2d24260205fd26795b" rel="alternate" />
@@ -237,6 +475,51 @@
       <atom:name>起点锂电</atom:name>
     </atom:author>
     <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;amp;mid=2649802486&amp;amp;idx=1&amp;amp;sn=2e0ee35400c0cc39f17ff266e0178acd"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>锂电池辊压/分切/激光模切/热压工艺手册</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503285&amp;idx=1&amp;sn=8e96d7245b5882280c1c7f931ed9feb8</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503285&amp;idx=1&amp;sn=8e96d7245b5882280c1c7f931ed9feb8" rel="alternate" />
+    <atom:updated>2026-12-22T00:45:43+00:00</atom:updated>
+    <atom:published>2026-12-22T00:45:43+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503285&amp;amp;idx=1&amp;amp;sn=8e96d7245b5882280c1c7f931ed9feb8"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>电池搅拌/涂布工艺手册</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503285&amp;idx=2&amp;sn=f76b76b3d9d6c330405d1920fcfebcac</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503285&amp;idx=2&amp;sn=f76b76b3d9d6c330405d1920fcfebcac" rel="alternate" />
+    <atom:updated>2026-12-22T00:45:43+00:00</atom:updated>
+    <atom:published>2026-12-22T00:45:43+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503285&amp;amp;idx=2&amp;amp;sn=f76b76b3d9d6c330405d1920fcfebcac"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>EV工艺手册（NCM专项）</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503285&amp;idx=3&amp;sn=578b9b5f4641e1b1f4970ef0d166c92d</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503285&amp;idx=3&amp;sn=578b9b5f4641e1b1f4970ef0d166c92d" rel="alternate" />
+    <atom:updated>2026-12-22T00:45:43+00:00</atom:updated>
+    <atom:published>2026-12-22T00:45:43+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503285&amp;amp;idx=3&amp;amp;sn=578b9b5f4641e1b1f4970ef0d166c92d"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>多高校联合阐明锂离子电池高镍正极的失效机理与改性策略</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503370&amp;idx=1&amp;sn=9830b0f582b99b5af537d425b9e668fd</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503370&amp;idx=1&amp;sn=9830b0f582b99b5af537d425b9e668fd" rel="alternate" />
+    <atom:updated>2026-12-22T00:26:18+00:00</atom:updated>
+    <atom:published>2026-12-22T00:26:18+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>多高校联合阐明锂离子电池高镍正极的失效机理与改性策略</atom:summary>
+    <atom:content type="html">&lt;p&gt;多高校联合阐明锂离子电池高镍正极的失效机理与改性策略&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
     <atom:title>599页-锂电芯工艺手册&amp; 149页的锂电芯开发设计手册</atom:title>
@@ -506,6 +789,18 @@
     <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
+    <atom:title>全电池揭秘双向串扰（正极过渡金属溶出至负极，负极SEI分解至正极）对性能的巨大影响</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503369&amp;idx=1&amp;sn=1dbd2b1514a50500f44872c7e6af2111</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503369&amp;idx=1&amp;sn=1dbd2b1514a50500f44872c7e6af2111" rel="alternate" />
+    <atom:updated>2026-12-21T07:58:44+00:00</atom:updated>
+    <atom:published>2026-12-21T07:58:44+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>全电池揭秘双向串扰（正极过渡金属溶出至负极，负极SEI分解至正极）对性能的巨大影响</atom:summary>
+    <atom:content type="html">&lt;p&gt;全电池揭秘双向串扰（正极过渡金属溶出至负极，负极SEI分解至正极）对性能的巨大影响&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
     <atom:title>向储能倾斜，欣旺达动力14GWh电池项目公示</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802462&amp;idx=1&amp;sn=eedcf31892d9c6ac9f59081e9468460d</atom:id>
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802462&amp;idx=1&amp;sn=eedcf31892d9c6ac9f59081e9468460d" rel="alternate" />
@@ -757,6 +1052,18 @@
     <atom:content type="html">&lt;p&gt;起火部位被限定在其中一个电池储能箱内，事故未造成人员受伤。&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
+    <atom:title>真正可实用化！复旦大学余学斌老师410Wh/kg软包全电池200圈循环容量保持还有89%</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503317&amp;idx=1&amp;sn=d4f9946f327dc1c2f6bddd88f54193a5</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503317&amp;idx=1&amp;sn=d4f9946f327dc1c2f6bddd88f54193a5" rel="alternate" />
+    <atom:updated>2026-12-21T03:20:31+00:00</atom:updated>
+    <atom:published>2026-12-21T03:20:31+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>真正可实用化！复旦大学余学斌老师410Wh/kg软包全电池200圈循环容量保持还有89%</atom:summary>
+    <atom:content type="html">&lt;p&gt;真正可实用化！复旦大学余学斌老师410Wh/kg软包全电池200圈循环容量保持还有89%&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
     <atom:title>锂电九点半丨首列锂电池通用集装箱专列开行；全球碳酸锂营收TOP5企业发布；昆仑新材即将上市</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802398&amp;idx=1&amp;sn=09cbe4b6547c363bf2d2d8fd44649054</atom:id>
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802398&amp;idx=1&amp;sn=09cbe4b6547c363bf2d2d8fd44649054" rel="alternate" />
@@ -777,6 +1084,30 @@
       <atom:name>起点固态电池</atom:name>
     </atom:author>
     <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&amp;amp;mid=2247500527&amp;amp;idx=1&amp;amp;sn=79b0fcc96c1c9a1d7bd862af5c4c6b5f"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>中国科大邓华夏老师详解：锂离子电池热失控机理、演变及监测策略</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503271&amp;idx=1&amp;sn=f08c06b5e4d52933e0cead0b72519688</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503271&amp;idx=1&amp;sn=f08c06b5e4d52933e0cead0b72519688" rel="alternate" />
+    <atom:updated>2026-12-21T00:58:41+00:00</atom:updated>
+    <atom:published>2026-12-21T00:58:41+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>中国科大邓华夏老师详解：锂离子电池热失控机理、演变及监测策略</atom:summary>
+    <atom:content type="html">&lt;p&gt;中国科大邓华夏老师详解：锂离子电池热失控机理、演变及监测策略&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>快充VS换电：动力电池未来究竟应该向哪个方向发展？</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503283&amp;idx=1&amp;sn=98df16459acf946335775d1ccf8d4aec</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503283&amp;idx=1&amp;sn=98df16459acf946335775d1ccf8d4aec" rel="alternate" />
+    <atom:updated>2026-12-21T00:39:49+00:00</atom:updated>
+    <atom:published>2026-12-21T00:39:49+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:summary>快充VS换电：动力电池未来究竟应该向哪个方向发展？</atom:summary>
+    <atom:content type="html">&lt;p&gt;快充VS换电：动力电池未来究竟应该向哪个方向发展？&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
     <atom:title>宁德时代拟建全固态电池中试线；宁福40系大圆柱出货突破1亿支；150亿储能电池大单落地；亿纬亚洲总部揭牌；杉杉集团重整计划执行完毕</atom:title>
@@ -811,6 +1142,18 @@
     </atom:author>
     <atom:summary>2027年1月7-8日，深圳宝安登喜路国际酒店2楼国际厅</atom:summary>
     <atom:content type="html">&lt;p&gt;2027年1月7-8日，深圳宝安登喜路国际酒店2楼国际厅&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>液态电解质也能让电池绝对安全！中科大龚兴龙老师通过修饰可让其受冲击后固化提高安全性</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503270&amp;idx=1&amp;sn=0703549d16a9c47ef3a02296257ddbd4</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503270&amp;idx=1&amp;sn=0703549d16a9c47ef3a02296257ddbd4" rel="alternate" />
+    <atom:updated>2026-12-20T08:50:34+00:00</atom:updated>
+    <atom:published>2026-12-20T08:50:34+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>液态电解质也能让电池绝对安全！中科大龚兴龙老师通过修饰可让其受冲击后固化提高安全性</atom:summary>
+    <atom:content type="html">&lt;p&gt;液态电解质也能让电池绝对安全！中科大龚兴龙老师通过修饰可让其受冲击后固化提高安全性&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
     <atom:title>中南大学联合衢州东峰股份、奥冠电源Science子刊：大道至简，特种石墨诱导金属钠嵌入式生长，实现超高倍率长寿命无负极钠电池</atom:title>
@@ -950,6 +1293,18 @@
       <atom:name>锂电派</atom:name>
     </atom:author>
     <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&amp;amp;mid=2247700708&amp;amp;idx=5&amp;amp;sn=7f3126546121dc66847eed6fb2a14bfe"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>5C循环1000次保持81%，上海交大林尚超老师通过梯度溶剂化实现电池快充长循环寿命</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503269&amp;idx=1&amp;sn=7485a23f1c23b835e5929d6be4eb37b7</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503269&amp;idx=1&amp;sn=7485a23f1c23b835e5929d6be4eb37b7" rel="alternate" />
+    <atom:updated>2026-12-20T01:59:40+00:00</atom:updated>
+    <atom:published>2026-12-20T01:59:40+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>5C循环1000次保持81%，上海交大林尚超老师通过梯度溶剂化实现电池快充长循环寿命</atom:summary>
+    <atom:content type="html">&lt;p&gt;5C循环1000次保持81%，上海交大林尚超老师通过梯度溶剂化实现电池快充长循环寿命&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
     <atom:title>一周要闻 | 亿纬锂能/宁德时代/正力新能/瑞浦兰钧/当升科技/欣旺达/云山动力/华宝新能/国轩高科/利元亨/天齐锂业/龙蟠科技……发布新进展</atom:title>
@@ -1130,6 +1485,18 @@
     <atom:content type="html">&lt;p&gt;能源学人，打造有影响力的能源科技服务平台！&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
+    <atom:title>NCM811全固态电池可60℃稳定循环，成都理工胡安俊老师通过氟化环三硅氧烷介导实现</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503246&amp;idx=1&amp;sn=3e423d109fb56ede1e22b8893a542706</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503246&amp;idx=1&amp;sn=3e423d109fb56ede1e22b8893a542706" rel="alternate" />
+    <atom:updated>2026-12-19T03:35:12+00:00</atom:updated>
+    <atom:published>2026-12-19T03:35:12+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>NCM811全固态电池可60℃稳定循环，成都理工胡安俊老师通过氟化环三硅氧烷介导实现</atom:summary>
+    <atom:content type="html">&lt;p&gt;NCM811全固态电池可60℃稳定循环，成都理工胡安俊老师通过氟化环三硅氧烷介导实现&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
     <atom:title>超3万亿市场爆发，电池巨头密集出手</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855487&amp;idx=1&amp;sn=1a6ed75e822c4d520d99d588f5ac838e</atom:id>
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855487&amp;idx=1&amp;sn=1a6ed75e822c4d520d99d588f5ac838e" rel="alternate" />
@@ -1142,7 +1509,7 @@
     <atom:content type="html">&lt;p&gt;国内电池厂商正加速切入eVTOL赛道。&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
-    <atom:title>津巴布韦锂精矿出口禁令进入“倒计时”，推动碳酸锂价格本周涨幅5.9%|太蓝新能源、小鹏高能量密度固态电池量产【价格周报12月14日-18日】</atom:title>
+    <atom:title>津巴布韦锂精矿出口禁令进入“倒计时”，推动碳酸锂价格本周涨5.9%|太蓝新能源、小鹏高能量密度固态电池量产【价格周报12月14日-18日】</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855487&amp;idx=2&amp;sn=99fcf758033a8e9de43b8e1c15bb20c9</atom:id>
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855487&amp;idx=2&amp;sn=99fcf758033a8e9de43b8e1c15bb20c9" rel="alternate" />
     <atom:updated>2026-12-19T03:04:29+00:00</atom:updated>
@@ -1166,6 +1533,29 @@
     <atom:content type="html">&lt;p&gt;共同开拓非洲电动摩托车换电、储能、微电网、光储充等新能源赛道。&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
+    <atom:title>钴酸锂/三元全固态电池-50℃超低温下可循环！东方理工李晓娜&amp;孙学良院士通过卤化物—聚阴离子非晶固态电解质实现</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503178&amp;idx=1&amp;sn=afe7a3e4f018cb346da8ee4dc95db664</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503178&amp;idx=1&amp;sn=afe7a3e4f018cb346da8ee4dc95db664" rel="alternate" />
+    <atom:updated>2026-12-19T01:01:16+00:00</atom:updated>
+    <atom:published>2026-12-19T01:01:16+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>钴酸锂/三元全固态电池-50℃超低温下可循环！东方理工李晓娜&amp;孙学良院士通过卤化物—聚阴离子非晶固态电解质实现</atom:summary>
+    <atom:content type="html">&lt;p&gt;钴酸锂/三元全固态电池-50℃超低温下可循环！东方理工李晓娜&amp;amp;孙学良院士通过卤化物—聚阴离子非晶固态电解质实现&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>电芯全工艺流程与管控</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503274&amp;idx=1&amp;sn=d7a0a326e570f3ae85bbcd095be35cb6</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503274&amp;idx=1&amp;sn=d7a0a326e570f3ae85bbcd095be35cb6" rel="alternate" />
+    <atom:updated>2026-12-19T00:42:27+00:00</atom:updated>
+    <atom:published>2026-12-19T00:42:27+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503274&amp;amp;idx=1&amp;amp;sn=d7a0a326e570f3ae85bbcd095be35cb6"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
     <atom:title>保时捷旗下电池大厂，要被卖了！</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692247986&amp;idx=1&amp;sn=6bbb9abc15dbcb38ce26291c4b2ab072</atom:id>
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692247986&amp;idx=1&amp;sn=6bbb9abc15dbcb38ce26291c4b2ab072" rel="alternate" />
@@ -1187,6 +1577,18 @@
       <atom:name>维科网锂电</atom:name>
     </atom:author>
     <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;amp;mid=2692247986&amp;amp;idx=2&amp;amp;sn=4c53fb12d28cfc996e43978fcd64e9d5"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>钠电正极再突破！浙江大学姜银珠团队已将层状氧化物正极容量做到177mAh/g，达到磷酸铁锂水平</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503177&amp;idx=1&amp;sn=47d843ebb070da06590d756ba3a69a43</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503177&amp;idx=1&amp;sn=47d843ebb070da06590d756ba3a69a43" rel="alternate" />
+    <atom:updated>2026-12-18T09:32:44+00:00</atom:updated>
+    <atom:published>2026-12-18T09:32:44+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>钠电正极再突破！浙江大学姜银珠团队已将层状氧化物正极容量做到177mAh/g，达到磷酸铁锂水平</atom:summary>
+    <atom:content type="html">&lt;p&gt;钠电正极再突破！浙江大学姜银珠团队已将层状氧化物正极容量做到177mAh/g，达到磷酸铁锂水平&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
     <atom:title>贵州新增年产20万吨磷酸铁项目|亿纬锂能新签1GWh铁锂电芯合作|“锂王”6000万入股天奇金泰阁|宜昌新增年产9万吨磷酸铁项目</atom:title>
@@ -1668,6 +2070,17 @@
     <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&amp;amp;mid=2247500525&amp;amp;idx=1&amp;amp;sn=4f089aef9db8af47534a3915c393234b"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
+    <atom:title>复合集流体：降本减重的下一代材料，还是良率与可靠性的难题？</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503273&amp;idx=1&amp;sn=78ef2e5de892a123e532f7de0fe82e1e</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503273&amp;idx=1&amp;sn=78ef2e5de892a123e532f7de0fe82e1e" rel="alternate" />
+    <atom:updated>2026-12-18T00:42:50+00:00</atom:updated>
+    <atom:published>2026-12-18T00:42:50+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503273&amp;amp;idx=1&amp;amp;sn=78ef2e5de892a123e532f7de0fe82e1e"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
     <atom:title>李钰琦/许康/李巨/张强/李泓等重磅Nature Computational Science开发化学感知的电池基础模型！</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&amp;mid=2247916518&amp;idx=1&amp;sn=192ded88cab115374afc231d49a1af6b</atom:id>
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&amp;mid=2247916518&amp;idx=1&amp;sn=192ded88cab115374afc231d49a1af6b" rel="alternate" />
@@ -2099,6 +2512,17 @@
       <atom:name>起点固态电池</atom:name>
     </atom:author>
     <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&amp;amp;mid=2247500523&amp;amp;idx=1&amp;amp;sn=702d00f446bf78a10badc1417628b3e3"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>（344页合集）锂电池全工序工艺异常解决措施</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503264&amp;idx=1&amp;sn=b17347fd9c53d3283a53150047021fb4</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503264&amp;idx=1&amp;sn=b17347fd9c53d3283a53150047021fb4" rel="alternate" />
+    <atom:updated>2026-12-17T01:42:17+00:00</atom:updated>
+    <atom:published>2026-12-17T01:42:17+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503264&amp;amp;idx=1&amp;amp;sn=b17347fd9c53d3283a53150047021fb4"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
     <atom:title>新国标充电宝卖到四百多元，涨价60元到100元</atom:title>
@@ -2616,6 +3040,17 @@
     <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&amp;amp;mid=2247500515&amp;amp;idx=1&amp;amp;sn=70c08e4cb5b2ecdcd4d35829e8f3044c"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
+    <atom:title>磷酸锰铁锂（LMFP）：LFP的升级解药，还是又一场产能泡沫？</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503259&amp;idx=1&amp;sn=170d488a8042b72bdd4974e672396d19</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503259&amp;idx=1&amp;sn=170d488a8042b72bdd4974e672396d19" rel="alternate" />
+    <atom:updated>2026-12-16T00:38:47+00:00</atom:updated>
+    <atom:published>2026-12-16T00:38:47+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503259&amp;amp;idx=1&amp;amp;sn=170d488a8042b72bdd4974e672396d19"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
     <atom:title>出货量连续16年全球第一，锂电龙头买断合资大厂！</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692247938&amp;idx=1&amp;sn=46758ee5785af615132296f765e51650</atom:id>
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692247938&amp;idx=1&amp;sn=46758ee5785af615132296f765e51650" rel="alternate" />
@@ -2986,6 +3421,17 @@
       <atom:name>起点固态电池</atom:name>
     </atom:author>
     <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&amp;amp;mid=2247500513&amp;amp;idx=1&amp;amp;sn=c5bee79cbfdb80fc1611dd75a31e0d6e"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>HEV/PHEV-混动与插电式混动系统构型分析</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503246&amp;idx=1&amp;sn=ad72738a1c43dc6c138cd6555ea7df02</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503246&amp;idx=1&amp;sn=ad72738a1c43dc6c138cd6555ea7df02" rel="alternate" />
+    <atom:updated>2026-12-15T00:40:37+00:00</atom:updated>
+    <atom:published>2026-12-15T00:40:37+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503246&amp;amp;idx=1&amp;amp;sn=ad72738a1c43dc6c138cd6555ea7df02"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
     <atom:title>太蓝新能源潜江基地投产，开启超高比能固态电池规模化交付</atom:title>
@@ -3361,6 +3807,18 @@
     <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&amp;amp;mid=2247500504&amp;amp;idx=1&amp;amp;sn=0c6719946776766e1bf053164c63044f"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
+    <atom:title>动力电池隔膜为什么越做越薄？薄型化背后的安全与耐热博弈</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503202&amp;idx=1&amp;sn=f516400a090b393f859e9b473b472185</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503202&amp;idx=1&amp;sn=f516400a090b393f859e9b473b472185" rel="alternate" />
+    <atom:updated>2026-12-14T00:40:11+00:00</atom:updated>
+    <atom:published>2026-12-14T00:40:11+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:summary>动力电池隔膜为什么越做越薄？</atom:summary>
+    <atom:content type="html">&lt;p&gt;动力电池隔膜为什么越做越薄？&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
     <atom:title>突发！美国对进口电池展开国家安全调查</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&amp;mid=2247700557&amp;idx=1&amp;sn=e9385cea0255a2007dd3db1de5bc196d</atom:id>
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&amp;mid=2247700557&amp;idx=1&amp;sn=e9385cea0255a2007dd3db1de5bc196d" rel="alternate" />
@@ -3653,6 +4111,17 @@
     <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
+    <atom:title>三电极电芯的13个作用，你都知道吗？</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503195&amp;idx=1&amp;sn=8f46eae1c02f5750e5cf355a5f0cf1e8</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503195&amp;idx=1&amp;sn=8f46eae1c02f5750e5cf355a5f0cf1e8" rel="alternate" />
+    <atom:updated>2026-12-11T00:40:27+00:00</atom:updated>
+    <atom:published>2026-12-11T00:40:27+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503195&amp;amp;idx=1&amp;amp;sn=8f46eae1c02f5750e5cf355a5f0cf1e8"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
     <atom:title>受硫磺价格影响，2027年磷酸均价或靠近7200元/吨【SMM分析】</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzA4MzA2ODc4NA%3D%3D&amp;mid=2653042232&amp;idx=1&amp;sn=2477b80e80a41d6a59f5740d6051aecf</atom:id>
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MzA4MzA2ODc4NA%3D%3D&amp;mid=2653042232&amp;idx=1&amp;sn=2477b80e80a41d6a59f5740d6051aecf" rel="alternate" />
@@ -3757,6 +4226,17 @@
     <atom:content type="html">&lt;p&gt;固态电池进入“加速”阶段&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
+    <atom:title>做锂电池的朋友，这个技术资料库值得收藏！</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503187&amp;idx=1&amp;sn=eae89acf92235c348bc4f9130c7d9cce</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503187&amp;idx=1&amp;sn=eae89acf92235c348bc4f9130c7d9cce" rel="alternate" />
+    <atom:updated>2026-12-10T04:59:42+00:00</atom:updated>
+    <atom:published>2026-12-10T04:59:42+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503187&amp;amp;idx=1&amp;amp;sn=eae89acf92235c348bc4f9130c7d9cce"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
     <atom:title>预言兑现，锂电“洗牌”开始！贝特瑞3.1亿接盘福鞍负极，谁在离场？谁在收割红利</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534397&amp;idx=1&amp;sn=b27fb0c2349b08561c7e059f283b794e</atom:id>
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534397&amp;idx=1&amp;sn=b27fb0c2349b08561c7e059f283b794e" rel="alternate" />
@@ -3791,54 +4271,6 @@
     </atom:author>
     <atom:summary>碰撞起火指标翻倍、电池身份证动态跟踪，双新规来袭</atom:summary>
     <atom:content type="html">&lt;p&gt;碰撞起火指标翻倍、电池身份证动态跟踪，双新规来袭&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>墨柯2027锂电6大预判（五）：汽车明年大整顿！质升价涨，单车带电量或下降</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534397&amp;idx=4&amp;sn=8de5b2fe849cba0af4c0195186fee480</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534397&amp;idx=4&amp;sn=8de5b2fe849cba0af4c0195186fee480" rel="alternate" />
-    <atom:updated>2026-12-09T07:11:59+00:00</atom:updated>
-    <atom:published>2026-12-09T07:11:59+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>汽车明年大整顿！质升价涨，单车带电量或下降</atom:summary>
-    <atom:content type="html">&lt;p&gt;汽车明年大整顿！质升价涨，单车带电量或下降&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>墨柯2027锂电6大预判（六）：储能明年大洗牌，整合小散乱，订单为王时代到来</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534397&amp;idx=5&amp;sn=71e1169960b04a305c3f4958143e4278</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534397&amp;idx=5&amp;sn=71e1169960b04a305c3f4958143e4278" rel="alternate" />
-    <atom:updated>2026-12-09T07:11:59+00:00</atom:updated>
-    <atom:published>2026-12-09T07:11:59+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>储能明年大洗牌，整合小散乱，订单为王时代到来</atom:summary>
-    <atom:content type="html">&lt;p&gt;储能明年大洗牌，整合小散乱，订单为王时代到来&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>「真锂数链」上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534397&amp;idx=6&amp;sn=fd8a01962a30fda837726b1b491f818e</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534397&amp;idx=6&amp;sn=fd8a01962a30fda837726b1b491f818e" rel="alternate" />
-    <atom:updated>2026-12-09T07:11:59+00:00</atom:updated>
-    <atom:published>2026-12-09T07:11:59+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>「真锂数链」即将上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据</atom:summary>
-    <atom:content type="html">&lt;p&gt;「真锂数链」即将上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>突破1000亿，固态电池加速上车！拒绝一知半解，5分钟搞懂核心信息</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534397&amp;idx=7&amp;sn=7b1702b8e5d4dd228542eea8c936cb3c</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534397&amp;idx=7&amp;sn=7b1702b8e5d4dd228542eea8c936cb3c" rel="alternate" />
-    <atom:updated>2026-12-09T07:11:59+00:00</atom:updated>
-    <atom:published>2026-12-09T07:11:59+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>固态电池进入“加速”阶段</atom:summary>
-    <atom:content type="html">&lt;p&gt;固态电池进入“加速”阶段&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
     <atom:title>印尼硫磺恢复战前水平 高价硫磺"潮水退去"【SMM分析】</atom:title>
@@ -3895,18 +4327,6 @@
     </atom:author>
     <atom:summary>圆柱锂电池壳体极性差异原理：钢壳负极 vs 铝壳正极拆开一颗 18650 圆柱电芯，可以看到典型设计：电芯两端</atom:summary>
     <atom:content type="html">&lt;p&gt;圆柱锂电池壳体极性差异原理：钢壳负极 vs 铝壳正极拆开一颗 18650 圆柱电芯，可以看到典型设计：电芯两端&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>锂价反弹失败，智利锂盐出口大幅走高“刹不住”了！</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534373&amp;idx=1&amp;sn=515fff724264f407567f0202b6525ae9</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534373&amp;idx=1&amp;sn=515fff724264f407567f0202b6525ae9" rel="alternate" />
-    <atom:updated>2026-12-08T07:01:39+00:00</atom:updated>
-    <atom:published>2026-12-08T07:01:39+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>智利锂出口大幅走高，大量货源流向国内</atom:summary>
-    <atom:content type="html">&lt;p&gt;智利锂出口大幅走高，大量货源流向国内&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
     <atom:title>最后3个名额 ！《COMSOL电池多物理场仿真实战》开课倒计时</atom:title>
@@ -4213,6 +4633,136 @@
       <atom:name>晓风数据锂航</atom:name>
     </atom:author>
     <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=Mzg5Mzc1MDI1NA%3D%3D&amp;amp;mid=2247485402&amp;amp;idx=1&amp;amp;sn=dec2b4337f703305b5562ec724050b4b"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>【中信建投电新】储能系列报告之一：需求的号角</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194190&amp;idx=1&amp;sn=e87b89dbe361a8cbc528acdbe8c3a7b5</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194190&amp;idx=1&amp;sn=e87b89dbe361a8cbc528acdbe8c3a7b5" rel="alternate" />
+    <atom:updated>2021-02-09T10:57:36+00:00</atom:updated>
+    <atom:published>2021-02-09T10:57:36+00:00</atom:published>
+    <atom:author>
+      <atom:name>HUST-能源研究员2号</atom:name>
+    </atom:author>
+    <atom:summary>重要提示：通过本订阅号发布的观点和信息仅供中信建投证券股份有限公司（下称“中信建投”）客户中符合《证券期货投</atom:summary>
+    <atom:content type="html">&lt;p&gt;重要提示：通过本订阅号发布的观点和信息仅供中信建投证券股份有限公司（下称“中信建投”）客户中符合《证券期货投&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>【中信建投电新】宁德时代：扩产加码，龙头绝尘</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194142&amp;idx=1&amp;sn=de08de7ead99a2b59402f2cb9864e1ae</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194142&amp;idx=1&amp;sn=de08de7ead99a2b59402f2cb9864e1ae" rel="alternate" />
+    <atom:updated>2021-02-03T03:53:46+00:00</atom:updated>
+    <atom:published>2021-02-03T03:53:46+00:00</atom:published>
+    <atom:author>
+      <atom:name>HUST-能源研究员2号</atom:name>
+    </atom:author>
+    <atom:summary>重要提示：通过本订阅号发布的观点和信息仅供中信建投证券股份有限公司（下称“中信建投”）客户中符合《证券期货投</atom:summary>
+    <atom:content type="html">&lt;p&gt;重要提示：通过本订阅号发布的观点和信息仅供中信建投证券股份有限公司（下称“中信建投”）客户中符合《证券期货投&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>【中信建投电新】特斯拉：一惠倾城</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194131&amp;idx=1&amp;sn=a9708b501477df91c1c4392cc9d958c9</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194131&amp;idx=1&amp;sn=a9708b501477df91c1c4392cc9d958c9" rel="alternate" />
+    <atom:updated>2021-01-04T01:35:28+00:00</atom:updated>
+    <atom:published>2021-01-04T01:35:28+00:00</atom:published>
+    <atom:author>
+      <atom:name>HUST-能源研究员2号</atom:name>
+    </atom:author>
+    <atom:summary>重要提示：通过本订阅号发布的观点和信息仅供中信建投证券股份有限公司（下称“中信建投”）客户中符合《证券期货投</atom:summary>
+    <atom:content type="html">&lt;p&gt;重要提示：通过本订阅号发布的观点和信息仅供中信建投证券股份有限公司（下称“中信建投”）客户中符合《证券期货投&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>【中信建投电新】锂电中游：从百GWh到TWh，全面布局跨年行情</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194114&amp;idx=1&amp;sn=bada6b912a39d3632160e72d675820c0</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194114&amp;idx=1&amp;sn=bada6b912a39d3632160e72d675820c0" rel="alternate" />
+    <atom:updated>2021-01-03T15:04:19+00:00</atom:updated>
+    <atom:published>2021-01-03T15:04:19+00:00</atom:published>
+    <atom:author>
+      <atom:name>HUST-能源研究员2号</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;amp;mid=2650194114&amp;amp;idx=1&amp;amp;sn=bada6b912a39d3632160e72d675820c0"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>【中信建投电新 | 行业动态】电池科技前瞻系列报告之十五：热力学视角看负极析锂，兼挥别波澜壮阔的2020年</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194082&amp;idx=1&amp;sn=3560b6421567d9982873a5ac7656ec95</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194082&amp;idx=1&amp;sn=3560b6421567d9982873a5ac7656ec95" rel="alternate" />
+    <atom:updated>2020-12-30T13:33:59+00:00</atom:updated>
+    <atom:published>2020-12-30T13:33:59+00:00</atom:published>
+    <atom:author>
+      <atom:name>HUST-能源研究员2号</atom:name>
+    </atom:author>
+    <atom:summary>重要提示：通过本订阅号发布的观点和信息仅供中信建投证券股份有限公司（下称“中信建投”）客户中符合《证券期货投</atom:summary>
+    <atom:content type="html">&lt;p&gt;重要提示：通过本订阅号发布的观点和信息仅供中信建投证券股份有限公司（下称“中信建投”）客户中符合《证券期货投&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>【中信建投电新】宁德时代：多地扩产，坚定信念</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194082&amp;idx=2&amp;sn=5a43c0e40b05e8975d0f204008757de5</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194082&amp;idx=2&amp;sn=5a43c0e40b05e8975d0f204008757de5" rel="alternate" />
+    <atom:updated>2020-12-30T13:33:59+00:00</atom:updated>
+    <atom:published>2020-12-30T13:33:59+00:00</atom:published>
+    <atom:author>
+      <atom:name>HUST-能源研究员2号</atom:name>
+    </atom:author>
+    <atom:summary>事件宁德时代第二届董事会第二十五次会议决议多地扩产宁德时代12月29日晚间公告称，为进一步推进公司产能布局，</atom:summary>
+    <atom:content type="html">&lt;p&gt;事件宁德时代第二届董事会第二十五次会议决议多地扩产宁德时代12月29日晚间公告称，为进一步推进公司产能布局，&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>【建投电新】勇者之路——从电车需求看电池科技进步征程</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194070&amp;idx=1&amp;sn=e78f69702c695ac4f2a77839a146df8f</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194070&amp;idx=1&amp;sn=e78f69702c695ac4f2a77839a146df8f" rel="alternate" />
+    <atom:updated>2020-12-16T13:41:38+00:00</atom:updated>
+    <atom:published>2020-12-16T13:41:38+00:00</atom:published>
+    <atom:author>
+      <atom:name>HUST-能源研究员2号</atom:name>
+    </atom:author>
+    <atom:summary>重要提示：通过本订阅号发布的观点和信息仅供中信建投证券股份有限公司（下称“中信建投”）客户中符合《证券期货投</atom:summary>
+    <atom:content type="html">&lt;p&gt;重要提示：通过本订阅号发布的观点和信息仅供中信建投证券股份有限公司（下称“中信建投”）客户中符合《证券期货投&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>【建投电新】新能源汽车年度策略：高景气下的“一主两翼”投资机会</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194008&amp;idx=1&amp;sn=4c897cbc60743e5d0830620a92c55aa9</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650194008&amp;idx=1&amp;sn=4c897cbc60743e5d0830620a92c55aa9" rel="alternate" />
+    <atom:updated>2020-12-07T12:24:21+00:00</atom:updated>
+    <atom:published>2020-12-07T12:24:21+00:00</atom:published>
+    <atom:author>
+      <atom:name>HUST-能源研究员2号</atom:name>
+    </atom:author>
+    <atom:summary>2021年新能源汽车行业将重新迎来高增长，量的持续性超预期将是主旋律。动力电池产业链受行业高景气驱动，技术进步、规模整体扩张、部分细分环节量价齐升的势头有望持续。</atom:summary>
+    <atom:content type="html">&lt;p&gt;2021年新能源汽车行业将重新迎来高增长，量的持续性超预期将是主旋律。动力电池产业链受行业高景气驱动，技术进步、规模整体扩张、部分细分环节量价齐升的势头有望持续。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>【中信建投电新周观点】新能源车产业链资本热度不减，光伏价格企稳看好Q4需求</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650193905&amp;idx=1&amp;sn=ded34d352239945fbbff65d471dae586</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650193905&amp;idx=1&amp;sn=ded34d352239945fbbff65d471dae586" rel="alternate" />
+    <atom:updated>2020-09-21T17:29:43+00:00</atom:updated>
+    <atom:published>2020-09-21T17:29:43+00:00</atom:published>
+    <atom:author>
+      <atom:name>HUST-能源研究员2号</atom:name>
+    </atom:author>
+    <atom:summary>LG化学拟拆分动力电池业务，恒大汽车拟于科创板上市，新能源汽车产业链资本热度不减。</atom:summary>
+    <atom:content type="html">&lt;p&gt;LG化学拟拆分动力电池业务，恒大汽车拟于科创板上市，新能源汽车产业链资本热度不减。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>【建投电新杨藻】新形态下的新能源汽车投资方向五大展望</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650193890&amp;idx=1&amp;sn=869adae9ea2d41704eac78462866ba80</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650193890&amp;idx=1&amp;sn=869adae9ea2d41704eac78462866ba80" rel="alternate" />
+    <atom:updated>2020-09-17T06:59:29+00:00</atom:updated>
+    <atom:published>2020-09-17T06:59:29+00:00</atom:published>
+    <atom:author>
+      <atom:name>HUST-能源研究员2号</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;amp;mid=2650193890&amp;amp;idx=1&amp;amp;sn=869adae9ea2d41704eac78462866ba80"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>【中信建投电新周观点】蔚来八月交付量创新高，光玻提价反映需求高景气</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650193818&amp;idx=1&amp;sn=7a061fc61a8a4cbba7b25cb9dfad7eae</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&amp;mid=2650193818&amp;idx=1&amp;sn=7a061fc61a8a4cbba7b25cb9dfad7eae" rel="alternate" />
+    <atom:updated>2020-09-07T00:55:04+00:00</atom:updated>
+    <atom:published>2020-09-07T00:55:04+00:00</atom:published>
+    <atom:author>
+      <atom:name>HUST-能源研究员2号</atom:name>
+    </atom:author>
+    <atom:summary>蔚来交付创新高，服务优质对高端新能源汽车有明显作用。高需求驱使光伏玻璃大涨价，扩张潮不解近期供给压力。</atom:summary>
+    <atom:content type="html">&lt;p&gt;蔚来交付创新高，服务优质对高端新能源汽车有明显作用。高需求驱使光伏玻璃大涨价，扩张潮不解近期供给压力。&lt;/p&gt;</atom:content>
   </atom:entry>
   <atom:entry>
     <atom:title>GREP命令工具使用总结</atom:title>
