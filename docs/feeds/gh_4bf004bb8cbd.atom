@@ -2,10 +2,21 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>起点固态电池</atom:title>
   <atom:id>urn:wechat-rss:gh_4bf004bb8cbd</atom:id>
-  <atom:updated>2026-12-23T01:43:18+00:00</atom:updated>
+  <atom:updated>2026-12-24T01:55:39+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzU3MzMxNDI5Ng%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_4bf004bb8cbd.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>固态九点半丨丰田披露全固态电池最新研发进展；曼恩斯特向头部企业交付固态/固液电池涂布装备</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&amp;mid=2247500538&amp;idx=1&amp;sn=eb3cb4b1c60b2db3721d8f2e82dac5df</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&amp;mid=2247500538&amp;idx=1&amp;sn=eb3cb4b1c60b2db3721d8f2e82dac5df" rel="alternate" />
+    <atom:updated>2026-12-24T01:55:39+00:00</atom:updated>
+    <atom:published>2026-12-24T01:55:39+00:00</atom:published>
+    <atom:author>
+      <atom:name>起点固态电池</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&amp;amp;mid=2247500538&amp;amp;idx=1&amp;amp;sn=eb3cb4b1c60b2db3721d8f2e82dac5df"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>固态九点半丨天齐锂业50吨硫化锂中试项目完成；玖兴新能源2GWh固液电池项目土建工程环节完毕</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&amp;mid=2247500535&amp;idx=1&amp;sn=11b0fcfb9d1eef8dea3f73ca906e0999</atom:id>

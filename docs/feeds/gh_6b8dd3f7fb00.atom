@@ -2,10 +2,21 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>锂电芯声</atom:title>
   <atom:id>urn:wechat-rss:gh_6b8dd3f7fb00</atom:id>
-  <atom:updated>2026-12-23T09:08:28+00:00</atom:updated>
+  <atom:updated>2026-12-24T07:25:45+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=Mzk0ODc0NzMyMg%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_6b8dd3f7fb00.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>小米入股中创新航</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk0ODc0NzMyMg%3D%3D&amp;mid=2247492563&amp;idx=1&amp;sn=2e504dc91e86a74b62eef4b257a4e81d</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk0ODc0NzMyMg%3D%3D&amp;mid=2247492563&amp;idx=1&amp;sn=2e504dc91e86a74b62eef4b257a4e81d" rel="alternate" />
+    <atom:updated>2026-12-24T07:25:45+00:00</atom:updated>
+    <atom:published>2026-12-24T07:25:45+00:00</atom:published>
+    <atom:author>
+      <atom:name>锂电芯声</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=Mzk0ODc0NzMyMg%3D%3D&amp;amp;mid=2247492563&amp;amp;idx=1&amp;amp;sn=2e504dc91e86a74b62eef4b257a4e81d"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>蔚来签约宁德时代——大圆柱</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk0ODc0NzMyMg%3D%3D&amp;mid=2247492535&amp;idx=1&amp;sn=ae8936805fd09a61b462f10640d37dba</atom:id>

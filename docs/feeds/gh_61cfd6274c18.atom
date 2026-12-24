@@ -2,10 +2,58 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>真锂研究</atom:title>
   <atom:id>urn:wechat-rss:gh_61cfd6274c18</atom:id>
-  <atom:updated>2026-12-23T07:39:39+00:00</atom:updated>
+  <atom:updated>2026-12-24T06:04:51+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzkwMTYxMzYwNg%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_61cfd6274c18.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>检测程序出错，二审撤销停产令！恩捷匈牙利工厂何时复产？</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534611&amp;idx=1&amp;sn=fcd094d24177d4305c0cb6e6ccc11cd7</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534611&amp;idx=1&amp;sn=fcd094d24177d4305c0cb6e6ccc11cd7" rel="alternate" />
+    <atom:updated>2026-12-24T06:04:51+00:00</atom:updated>
+    <atom:published>2026-12-24T06:04:51+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>二审撤销停产令</atom:summary>
+    <atom:content type="html">&lt;p&gt;二审撤销停产令&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>爆单!同比翻倍，环增56%，2027电动重卡能否顶起半边天</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534611&amp;idx=2&amp;sn=3af9742dced641b225c463db40c92c24</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534611&amp;idx=2&amp;sn=3af9742dced641b225c463db40c92c24" rel="alternate" />
+    <atom:updated>2026-12-24T06:04:51+00:00</atom:updated>
+    <atom:published>2026-12-24T06:04:51+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>2027年电动重卡能否扛起半边天？</atom:summary>
+    <atom:content type="html">&lt;p&gt;2027年电动重卡能否扛起半边天？&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>这份报告撕开2027锂电底色：库存比40%，锂价跌到5万？数据怎来的，怎么算？</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534611&amp;idx=3&amp;sn=555ded91560cedfc7290af3c40b13117</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534611&amp;idx=3&amp;sn=555ded91560cedfc7290af3c40b13117" rel="alternate" />
+    <atom:updated>2026-12-24T06:04:51+00:00</atom:updated>
+    <atom:published>2026-12-24T06:04:51+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>锂价5万以下！年底财报后或将快速下杀</atom:summary>
+    <atom:content type="html">&lt;p&gt;锂价5万以下！年底财报后或将快速下杀&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>突破1000亿，固态电池加速上车！拒绝一知半解，5分钟搞懂核心信息</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534611&amp;idx=5&amp;sn=b8510fb3cd3cc926c33a1573aee50cff</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534611&amp;idx=5&amp;sn=b8510fb3cd3cc926c33a1573aee50cff" rel="alternate" />
+    <atom:updated>2026-12-24T06:04:51+00:00</atom:updated>
+    <atom:published>2026-12-24T06:04:51+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>固态电池进入“加速”阶段</atom:summary>
+    <atom:content type="html">&lt;p&gt;固态电池进入“加速”阶段&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>最冷一月来袭，锂电排产环比锐降15~30%，行业利润或将探底</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534591&amp;idx=1&amp;sn=ec0235ecdd030638bd766c2c29648695</atom:id>
@@ -557,53 +605,5 @@
     </atom:author>
     <atom:summary>「真锂数链」即将上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据</atom:summary>
     <atom:content type="html">&lt;p&gt;「真锂数链」即将上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>突破1000亿，固态电池加速上车！拒绝一知半解，5分钟搞懂核心信息</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534455&amp;idx=6&amp;sn=1fe8fb17028e193753449879f24827df</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534455&amp;idx=6&amp;sn=1fe8fb17028e193753449879f24827df" rel="alternate" />
-    <atom:updated>2026-12-11T06:47:22+00:00</atom:updated>
-    <atom:published>2026-12-11T06:47:22+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>固态电池进入“加速”阶段</atom:summary>
-    <atom:content type="html">&lt;p&gt;固态电池进入“加速”阶段&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>股价腰斩，中国锂电深陷“好孩子悖论”，如此“双标”为哪般？</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534423&amp;idx=1&amp;sn=31ed674869744c9f952d35b544078c46</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534423&amp;idx=1&amp;sn=31ed674869744c9f952d35b544078c46" rel="alternate" />
-    <atom:updated>2026-12-10T06:48:32+00:00</atom:updated>
-    <atom:published>2026-12-10T06:48:32+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>基本面还站着，股价却先“跪”了</atom:summary>
-    <atom:content type="html">&lt;p&gt;基本面还站着，股价却先“跪”了&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>国家队真金白银捧场，国轩高科备战2027，计划引入62.8亿战略投资！</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534423&amp;idx=2&amp;sn=33b8136a6d594ca6259e23eead063f2e</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534423&amp;idx=2&amp;sn=33b8136a6d594ca6259e23eead063f2e" rel="alternate" />
-    <atom:updated>2026-12-10T06:48:32+00:00</atom:updated>
-    <atom:published>2026-12-10T06:48:32+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>国家队真金白银捧场，国轩高科备战2027</atom:summary>
-    <atom:content type="html">&lt;p&gt;国家队真金白银捧场，国轩高科备战2027&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>这份报告撕开2027锂电底色：库存比40%，锂价跌到5万？数据怎来的，怎么算？</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534423&amp;idx=3&amp;sn=13d34664acc23720f8b53441a0aebc3b</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534423&amp;idx=3&amp;sn=13d34664acc23720f8b53441a0aebc3b" rel="alternate" />
-    <atom:updated>2026-12-10T06:48:32+00:00</atom:updated>
-    <atom:published>2026-12-10T06:48:32+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>锂价5万以下！年底财报后或将快速下杀</atom:summary>
-    <atom:content type="html">&lt;p&gt;锂价5万以下！年底财报后或将快速下杀&lt;/p&gt;</atom:content>
   </atom:entry>
 </atom:feed>
