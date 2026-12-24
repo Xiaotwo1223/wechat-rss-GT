@@ -2,10 +2,33 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>公众号合集</atom:title>
   <atom:id>urn:wechat-rss:all</atom:id>
-  <atom:updated>2026-12-23T10:35:20+00:00</atom:updated>
+  <atom:updated>2026-12-24T00:50:56+00:00</atom:updated>
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/all.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>图文深入解析方壳锂离子电池一致性差的工艺和机理分析</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503513&amp;idx=1&amp;sn=effaca7f4bc4d1a01c5e74e954b50bbe</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503513&amp;idx=1&amp;sn=effaca7f4bc4d1a01c5e74e954b50bbe" rel="alternate" />
+    <atom:updated>2026-12-24T00:50:56+00:00</atom:updated>
+    <atom:published>2026-12-24T00:50:56+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>我是锂科生，将持续为大家分享锂电相关的知识和信息。如果喜欢，还请顺手点个关注和转发，也可在下方留言讨论，不胜感激。</atom:summary>
+    <atom:content type="html">&lt;p&gt;我是锂科生，将持续为大家分享锂电相关的知识和信息。如果喜欢，还请顺手点个关注和转发，也可在下方留言讨论，不胜感激。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>95%以上低容的现象按照这个思路都能解决！</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503311&amp;idx=1&amp;sn=56c778ec248fbf6de5c74a66bbce476c</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503311&amp;idx=1&amp;sn=56c778ec248fbf6de5c74a66bbce476c" rel="alternate" />
+    <atom:updated>2026-12-24T00:46:03+00:00</atom:updated>
+    <atom:published>2026-12-24T00:46:03+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503311&amp;amp;idx=1&amp;amp;sn=56c778ec248fbf6de5c74a66bbce476c"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>在红海里凿一条窄路：铜陵孚悦科技的大圆柱铝壳突围样本</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802550&amp;idx=1&amp;sn=49bc53916ef35ee35709dce5f43ade19</atom:id>

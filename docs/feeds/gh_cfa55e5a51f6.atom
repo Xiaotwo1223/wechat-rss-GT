@@ -2,10 +2,22 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>智锂魔方</atom:title>
   <atom:id>urn:wechat-rss:gh_cfa55e5a51f6</atom:id>
-  <atom:updated>2026-12-23T06:01:34+00:00</atom:updated>
+  <atom:updated>2026-12-24T00:50:56+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=Mzk4ODU2ODU5OA%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_cfa55e5a51f6.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>图文深入解析方壳锂离子电池一致性差的工艺和机理分析</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503513&amp;idx=1&amp;sn=effaca7f4bc4d1a01c5e74e954b50bbe</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503513&amp;idx=1&amp;sn=effaca7f4bc4d1a01c5e74e954b50bbe" rel="alternate" />
+    <atom:updated>2026-12-24T00:50:56+00:00</atom:updated>
+    <atom:published>2026-12-24T00:50:56+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>我是锂科生，将持续为大家分享锂电相关的知识和信息。如果喜欢，还请顺手点个关注和转发，也可在下方留言讨论，不胜感激。</atom:summary>
+    <atom:content type="html">&lt;p&gt;我是锂科生，将持续为大家分享锂电相关的知识和信息。如果喜欢，还请顺手点个关注和转发，也可在下方留言讨论，不胜感激。&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>电池安全新思路！通过隔膜抑制锂枝晶和进行热响应，提升电池安全性能</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503456&amp;idx=1&amp;sn=e14d4cec0bd9fbcb69840d5a6a98b896</atom:id>
