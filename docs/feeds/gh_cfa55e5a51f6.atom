@@ -2,10 +2,46 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>智锂魔方</atom:title>
   <atom:id>urn:wechat-rss:gh_cfa55e5a51f6</atom:id>
-  <atom:updated>2026-12-25T00:58:10+00:00</atom:updated>
+  <atom:updated>2026-12-25T11:33:57+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=Mzk4ODU2ODU5OA%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_cfa55e5a51f6.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>南开大学张凯老师：通过局部超锂化纳米域让富锂锰基电池在高电压下循环衰减被按住</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503587&amp;idx=1&amp;sn=9d014911db75994df69ace9daef0271f</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503587&amp;idx=1&amp;sn=9d014911db75994df69ace9daef0271f" rel="alternate" />
+    <atom:updated>2026-12-25T11:33:57+00:00</atom:updated>
+    <atom:published>2026-12-25T11:33:57+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>南开大学张凯老师：通过局部超锂化纳米域让富锂锰基电池在高电压下循环衰减被按住</atom:summary>
+    <atom:content type="html">&lt;p&gt;南开大学张凯老师：通过局部超锂化纳米域让富锂锰基电池在高电压下循环衰减被按住&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>全固态钠电新进展！软包电池能量密度做到230Wh/kg，百次循环稳定</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503586&amp;idx=1&amp;sn=e6d4544bd4e865ac7e4b4e3e5329c89b</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503586&amp;idx=1&amp;sn=e6d4544bd4e865ac7e4b4e3e5329c89b" rel="alternate" />
+    <atom:updated>2026-12-25T06:10:21+00:00</atom:updated>
+    <atom:published>2026-12-25T06:10:21+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>全固态钠电新进展！软包电池能量密度做到230Wh/kg，百次循环稳定</atom:summary>
+    <atom:content type="html">&lt;p&gt;全固态钠电新进展！软包电池能量密度做到230Wh/kg，百次循环稳定&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>20C倍率7000次循环容量保持还有80%！四川大学武开鹏老师：通过Na/Fe 比调控取得了钠电正极的新进展</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503585&amp;idx=1&amp;sn=c9773b8c6c3f7878567f771c16cfd942</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503585&amp;idx=1&amp;sn=c9773b8c6c3f7878567f771c16cfd942" rel="alternate" />
+    <atom:updated>2026-12-25T03:57:54+00:00</atom:updated>
+    <atom:published>2026-12-25T03:57:54+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>20C倍率7000次循环容量保持还有80%！四川大学武开鹏老师：通过Na/Fe 比调控实现了钠电正极的新进展</atom:summary>
+    <atom:content type="html">&lt;p&gt;20C倍率7000次循环容量保持还有80%！四川大学武开鹏老师：通过Na/Fe 比调控实现了钠电正极的新进展&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>深大青年博导黄研斐老师：用阴离子固定抑制锂枝晶生长，提高界面稳定性和电池循环性能</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503584&amp;idx=1&amp;sn=145a9caf853ae38c0129a64fb4c692fd</atom:id>

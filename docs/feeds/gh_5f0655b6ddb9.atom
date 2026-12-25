@@ -2,10 +2,32 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>中国汽车动力电池产业创新联盟</atom:title>
   <atom:id>urn:wechat-rss:gh_5f0655b6ddb9</atom:id>
-  <atom:updated>2026-12-15T06:40:17+00:00</atom:updated>
+  <atom:updated>2026-12-25T06:04:39+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzU3ODQ4MDg5Mw%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_5f0655b6ddb9.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>关于征集 2027 年动力电池团体标准项目计划的通知</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU3ODQ4MDg5Mw%3D%3D&amp;mid=2247501927&amp;idx=1&amp;sn=5dd4def7c53707c4f53eeba5e1b4fe00</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU3ODQ4MDg5Mw%3D%3D&amp;mid=2247501927&amp;idx=1&amp;sn=5dd4def7c53707c4f53eeba5e1b4fe00" rel="alternate" />
+    <atom:updated>2026-12-25T06:04:39+00:00</atom:updated>
+    <atom:published>2026-12-25T06:04:39+00:00</atom:published>
+    <atom:author>
+      <atom:name>中国汽车动力电池产业创新联盟</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzU3ODQ4MDg5Mw%3D%3D&amp;amp;mid=2247501927&amp;amp;idx=1&amp;amp;sn=5dd4def7c53707c4f53eeba5e1b4fe00"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>热点丨2026年第44期 总第432期</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU3ODQ4MDg5Mw%3D%3D&amp;mid=2247501927&amp;idx=2&amp;sn=b96cf5f0715afbdb044e572fee841623</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU3ODQ4MDg5Mw%3D%3D&amp;mid=2247501927&amp;idx=2&amp;sn=b96cf5f0715afbdb044e572fee841623" rel="alternate" />
+    <atom:updated>2026-12-25T06:04:39+00:00</atom:updated>
+    <atom:published>2026-12-25T06:04:39+00:00</atom:published>
+    <atom:author>
+      <atom:name>中国汽车动力电池产业创新联盟</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzU3ODQ4MDg5Mw%3D%3D&amp;amp;mid=2247501927&amp;amp;idx=2&amp;amp;sn=b96cf5f0715afbdb044e572fee841623"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>数据发布丨2026年11月动力电池月度信息</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzU3ODQ4MDg5Mw%3D%3D&amp;mid=2247501922&amp;idx=1&amp;sn=225f0e009c135c9dc621437b86b8e847</atom:id>

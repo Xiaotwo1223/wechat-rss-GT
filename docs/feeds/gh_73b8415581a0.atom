@@ -2,10 +2,58 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>维科网锂电</atom:title>
   <atom:id>urn:wechat-rss:gh_73b8415581a0</atom:id>
-  <atom:updated>2026-12-24T10:03:32+00:00</atom:updated>
+  <atom:updated>2026-12-25T09:45:17+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MjM5ODkyNzYxNw%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_73b8415581a0.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>四大锂电项目官宣延期或终止！</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248086&amp;idx=1&amp;sn=cc14bff21b95ad7375b33f86faf65eff</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248086&amp;idx=1&amp;sn=cc14bff21b95ad7375b33f86faf65eff" rel="alternate" />
+    <atom:updated>2026-12-25T09:45:17+00:00</atom:updated>
+    <atom:published>2026-12-25T09:45:17+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>涉及负极、电解液、电池等环节。</atom:summary>
+    <atom:content type="html">&lt;p&gt;涉及负极、电解液、电池等环节。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>欧盟电池护照验证通道开放，中国锂电企业如何接住这道新考题？</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248086&amp;idx=2&amp;sn=8901d46872c7818943541f4c33f5c1fb</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248086&amp;idx=2&amp;sn=8901d46872c7818943541f4c33f5c1fb" rel="alternate" />
+    <atom:updated>2026-12-25T09:45:17+00:00</atom:updated>
+    <atom:published>2026-12-25T09:45:17+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>飞毛腿动力在欧盟测试环境完成电池护照注册，并顺利通过 DPP 申报全流程技术验证。</atom:summary>
+    <atom:content type="html">&lt;p&gt;飞毛腿动力在欧盟测试环境完成电池护照注册，并顺利通过 DPP 申报全流程技术验证。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>总投资31.6亿，又一锂电材料项目落地</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248086&amp;idx=3&amp;sn=6be8131adbd007c62b22b76314dbd3df</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248086&amp;idx=3&amp;sn=6be8131adbd007c62b22b76314dbd3df" rel="alternate" />
+    <atom:updated>2026-12-25T09:45:17+00:00</atom:updated>
+    <atom:published>2026-12-25T09:45:17+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>2027 年底将形成 100 万吨磷精矿生产能力。</atom:summary>
+    <atom:content type="html">&lt;p&gt;2027 年底将形成 100 万吨磷精矿生产能力。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>瑞浦兰钧斩获2.1GWh海外储能订单！</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248086&amp;idx=4&amp;sn=09bd10d6657da62d38e2fb57ff302db1</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248086&amp;idx=4&amp;sn=09bd10d6657da62d38e2fb57ff302db1" rel="alternate" />
+    <atom:updated>2026-12-25T09:45:17+00:00</atom:updated>
+    <atom:published>2026-12-25T09:45:17+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>海外储能市场持续突破</atom:summary>
+    <atom:content type="html">&lt;p&gt;海外储能市场持续突破&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>天能储能海外业务进一步突破</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248068&amp;idx=1&amp;sn=1106bab5c3dcd898562a79382624c5d8</atom:id>
