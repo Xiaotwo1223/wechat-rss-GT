@@ -2,10 +2,33 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>公众号合集</atom:title>
   <atom:id>urn:wechat-rss:all</atom:id>
-  <atom:updated>2026-12-24T10:28:45+00:00</atom:updated>
+  <atom:updated>2026-12-25T00:58:10+00:00</atom:updated>
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/all.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>深大青年博导黄研斐老师：用阴离子固定抑制锂枝晶生长，提高界面稳定性和电池循环性能</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503584&amp;idx=1&amp;sn=145a9caf853ae38c0129a64fb4c692fd</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503584&amp;idx=1&amp;sn=145a9caf853ae38c0129a64fb4c692fd" rel="alternate" />
+    <atom:updated>2026-12-25T00:58:10+00:00</atom:updated>
+    <atom:published>2026-12-25T00:58:10+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>深大青年博导黄研斐老师：用阴离子固定抑制锂枝晶生长，提高界面稳定性和电池循环性能</atom:summary>
+    <atom:content type="html">&lt;p&gt;深大青年博导黄研斐老师：用阴离子固定抑制锂枝晶生长，提高界面稳定性和电池循环性能&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>工艺工程师培训资料（工信部）</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503316&amp;idx=1&amp;sn=bfb19e7eb2e4d2de7b30da1ef1ca7adb</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503316&amp;idx=1&amp;sn=bfb19e7eb2e4d2de7b30da1ef1ca7adb" rel="alternate" />
+    <atom:updated>2026-12-25T00:41:43+00:00</atom:updated>
+    <atom:published>2026-12-25T00:41:43+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503316&amp;amp;idx=1&amp;amp;sn=bfb19e7eb2e4d2de7b30da1ef1ca7adb"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>小米入股中创新航的背后</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802600&amp;idx=1&amp;sn=48a13804023be85ee328f494bdeb489f</atom:id>

@@ -2,10 +2,21 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>与锂时光</atom:title>
   <atom:id>urn:wechat-rss:gh_9bb32cc85f35</atom:id>
-  <atom:updated>2026-12-24T00:46:03+00:00</atom:updated>
+  <atom:updated>2026-12-25T00:41:43+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzkyMzYxOTY4Mg%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_9bb32cc85f35.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>工艺工程师培训资料（工信部）</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503316&amp;idx=1&amp;sn=bfb19e7eb2e4d2de7b30da1ef1ca7adb</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503316&amp;idx=1&amp;sn=bfb19e7eb2e4d2de7b30da1ef1ca7adb" rel="alternate" />
+    <atom:updated>2026-12-25T00:41:43+00:00</atom:updated>
+    <atom:published>2026-12-25T00:41:43+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503316&amp;amp;idx=1&amp;amp;sn=bfb19e7eb2e4d2de7b30da1ef1ca7adb"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>95%以上低容的现象按照这个思路都能解决！</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503311&amp;idx=1&amp;sn=56c778ec248fbf6de5c74a66bbce476c</atom:id>
