@@ -102,7 +102,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&mid=2650193818&idx=1&sn=7a061fc61a8a4cbba7b25cb9dfad7eae"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_5030481dc807",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzAwNTYxNTk3NQ%3D%3D"
   },
@@ -559,7 +559,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MzA2ODc4NA%3D%3D&mid=2653042180&idx=2&sn=9a0a6ae96460432f7f55422445e79749"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_2559f854a053",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzA4MzA2ODc4NA%3D%3D"
   },
@@ -701,7 +701,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503187&idx=1&sn=eae89acf92235c348bc4f9130c7d9cce"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_9bb32cc85f35",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzkyMzYxOTY4Mg%3D%3D"
   },
@@ -861,7 +861,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODQ4MDg5Mw%3D%3D&mid=2247501345&idx=1&sn=c42eb9360233282a5aafd0d6f646c4b3"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_5f0655b6ddb9",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzU3ODQ4MDg5Mw%3D%3D"
   },
@@ -1054,12 +1054,21 @@
      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5Mzc1MDI1NA%3D%3D&mid=2247485402&idx=1&sn=dec2b4337f703305b5562ec724050b4b"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_1fdf7c93a29b",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5Mzc1MDI1NA%3D%3D"
   },
   "智锂魔方": {
    "articles": [
+    {
+     "account_name": "智锂魔方",
+     "id": "6bffa8abac5f901248d4aaea4e17dfea",
+     "key": "6bffa8abac5f901248d4aaea4e17dfea",
+     "published_at": "2026-12-26T00:53:24.000Z",
+     "text": "钴酸锂扛住4.6V应用！广工联合浙大开发的新型粘结剂让软包电池在高压下循环1000次还有79%保持率",
+     "title": "钴酸锂扛住4.6V应用！广工联合浙大开发的新型粘结剂让软包电池在高压下循环1000次还有79%保持率",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503588&idx=1&sn=6bffa8abac5f901248d4aaea4e17dfea"
+    },
     {
      "account_name": "智锂魔方",
      "id": "9d014911db75994df69ace9daef0271f",
@@ -1250,7 +1259,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503177&idx=1&sn=47d843ebb070da06590d756ba3a69a43"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_cfa55e5a51f6",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk4ODU2ODU5OA%3D%3D"
   },
@@ -1707,12 +1716,30 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&mid=2661855457&idx=4&sn=fcb975a7cf9e4a6155d15b21948c2dfc"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_f6dae38c552f",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzA3MzY0OTIzMQ%3D%3D"
   },
   "电池工业网": {
    "articles": [
+    {
+     "account_name": "电池工业网",
+     "id": "6f6274e3a0cdc178d710c77440c8b968",
+     "key": "6f6274e3a0cdc178d710c77440c8b968",
+     "published_at": "2026-12-25T09:15:35.000Z",
+     "text": "更多行业新闻请关注电池工业网。",
+     "title": "价值12亿元锂矿并购计划终止！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569985&idx=1&sn=6f6274e3a0cdc178d710c77440c8b968"
+    },
+    {
+     "account_name": "电池工业网",
+     "id": "0a03020a0055abb3b80b6cf521dae860",
+     "key": "0a03020a0055abb3b80b6cf521dae860",
+     "published_at": "2026-12-25T09:15:35.000Z",
+     "text": "更多行业新闻请关注电池工业网。",
+     "title": "31.6亿元！磷化工及电池材料项目落地四川",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569985&idx=2&sn=0a03020a0055abb3b80b6cf521dae860"
+    },
     {
      "account_name": "电池工业网",
      "id": "ec9cc5e4c4ecdbef8b0bdd974f94f6ae",
@@ -2144,27 +2171,9 @@
      "text": "更多行业新闻请关注电池工业网。",
      "title": "12月16日碳酸锂主力合约上涨4500元/吨！",
      "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569599&idx=4&sn=e69b4edceb295b2b27dbca0765a975e8"
-    },
-    {
-     "account_name": "电池工业网",
-     "id": "b81e6cdac4d2bf907f083e0dfa03dd52",
-     "key": "b81e6cdac4d2bf907f083e0dfa03dd52",
-     "published_at": "2026-12-16T08:20:14.000Z",
-     "text": "更多行业新闻请关注电池工业网。",
-     "title": "3亿元！湖南一电动飞行器电池项目投产",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569599&idx=5&sn=b81e6cdac4d2bf907f083e0dfa03dd52"
-    },
-    {
-     "account_name": "电池工业网",
-     "id": "db4fe16a07541e41dcc5cee72672d08c",
-     "key": "db4fe16a07541e41dcc5cee72672d08c",
-     "published_at": "2026-12-16T08:20:14.000Z",
-     "text": "更多行业新闻请关注电池工业网。",
-     "title": "10亿元锂电池产业链项目落地广东",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569599&idx=6&sn=db4fe16a07541e41dcc5cee72672d08c"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_acf7f673f449",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzU1MDg3NjY2Mw%3D%3D"
   },
@@ -2621,7 +2630,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534455&idx=5&sn=44782160cc5303e4909863fdf95b1bef"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_61cfd6274c18",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzkwMTYxMzYwNg%3D%3D"
   },
@@ -3024,7 +3033,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&mid=2692247907&idx=3&sn=f8cb2085cd468ed00e884bb568ec5df7"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_73b8415581a0",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MjM5ODkyNzYxNw%3D%3D"
   },
@@ -3481,7 +3490,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247916586&idx=2&sn=6e345c3643b1d63b4e864ee616f6784d"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_93d65ed1df67",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzUzOTUzMDYxNw%3D%3D"
   },
@@ -3846,7 +3855,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&mid=2247500504&idx=1&sn=0c6719946776766e1bf053164c63044f"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_4bf004bb8cbd",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzU3MzMxNDI5Ng%3D%3D"
   },
@@ -4195,25 +4204,25 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802375&idx=1&sn=ff428bb291a840d153d4e5702de5c4e0"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_5c3a98100529",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI1MjEyODg2Mg%3D%3D"
   },
   "连线新能源": {
    "articles": [],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_7e19e36aaf71",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI3NjkwMjM5OQ%3D%3D"
   },
   "锂想安全": {
    "articles": [],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_e3ca4b8e58ea",
    "profile_url": "https://mp.weixin.qq.com/"
   },
   "锂电前沿": {
    "articles": [],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_fd6c3c386a33",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzU4NDY3ODkzNA%3D%3D"
   },
@@ -4670,7 +4679,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700641&idx=3&sn=7ca0e56273c3bf508620ef8c6ed9d9dd"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_e125dfd9884b",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI4MTc4MzY2NA%3D%3D"
   },
@@ -4695,12 +4704,21 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&mid=2647879802&idx=1&sn=6170e8fbb6394cc5c71e887e2e7fb2f7"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_4cb3b2a210dc",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzIzNDExMjczMA%3D%3D"
   },
   "锂电芯声": {
    "articles": [
+    {
+     "account_name": "锂电芯声",
+     "id": "0e42c1c90df200b43cc7ac6f15130e5a",
+     "key": "0e42c1c90df200b43cc7ac6f15130e5a",
+     "published_at": "2026-12-25T07:01:41.000Z",
+     "text": "最新更新版本共计149页的锂电芯开发设计手册，前期领取过该电芯工艺手册的小伙伴及时联系领取更新版本啦。",
+     "title": "599页-锂电芯工艺手册& 149页的锂电芯开发设计手册",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk0ODc0NzMyMg%3D%3D&mid=2247492607&idx=1&sn=0e42c1c90df200b43cc7ac6f15130e5a"
+    },
     {
      "account_name": "锂电芯声",
      "id": "a7160e0ec0134a8206560b69bbb47e49",
@@ -4819,13 +4837,13 @@
      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0ODc0NzMyMg%3D%3D&mid=2247492437&idx=1&sn=07b2f06d637208af588a0eb072b004fd"
     }
    ],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_6b8dd3f7fb00",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk0ODc0NzMyMg%3D%3D"
   },
   "高工锂电": {
    "articles": [],
-   "checked_at": "2026-12-25T12:59:11+00:00",
+   "checked_at": "2026-12-26T01:10:23+00:00",
    "id": "gh_168a9e9071b2",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MjM5ODAyMDY2MQ%3D%3D"
   }
