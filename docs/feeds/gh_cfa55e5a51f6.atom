@@ -2,10 +2,22 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>智锂魔方</atom:title>
   <atom:id>urn:wechat-rss:gh_cfa55e5a51f6</atom:id>
-  <atom:updated>2026-12-26T00:53:24+00:00</atom:updated>
+  <atom:updated>2026-12-26T06:23:47+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=Mzk4ODU2ODU5OA%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_cfa55e5a51f6.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>香港中文大学联合北京大学将富锂正极可可容量提至305mAh/g，250圈循环保持率还有94%</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503589&amp;idx=1&amp;sn=041b1cec93f5723665ef539dcffe6399</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503589&amp;idx=1&amp;sn=041b1cec93f5723665ef539dcffe6399" rel="alternate" />
+    <atom:updated>2026-12-26T06:23:47+00:00</atom:updated>
+    <atom:published>2026-12-26T06:23:47+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>香港中文大学联合北京大学将富锂正极可可容量提至305mAh/g，250圈循环保持率还有94%</atom:summary>
+    <atom:content type="html">&lt;p&gt;香港中文大学联合北京大学将富锂正极可可容量提至305mAh/g，250圈循环保持率还有94%&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>钴酸锂扛住4.6V应用！广工联合浙大开发的新型粘结剂让软包电池在高压下循环1000次还有79%保持率</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503588&amp;idx=1&amp;sn=6bffa8abac5f901248d4aaea4e17dfea</atom:id>

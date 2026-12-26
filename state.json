@@ -102,7 +102,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&mid=2650193818&idx=1&sn=7a061fc61a8a4cbba7b25cb9dfad7eae"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_5030481dc807",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzAwNTYxNTk3NQ%3D%3D"
   },
@@ -559,7 +559,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MzA2ODc4NA%3D%3D&mid=2653042180&idx=2&sn=9a0a6ae96460432f7f55422445e79749"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_2559f854a053",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzA4MzA2ODc4NA%3D%3D"
   },
@@ -701,7 +701,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503187&idx=1&sn=eae89acf92235c348bc4f9130c7d9cce"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_9bb32cc85f35",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzkyMzYxOTY4Mg%3D%3D"
   },
@@ -861,7 +861,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODQ4MDg5Mw%3D%3D&mid=2247501345&idx=1&sn=c42eb9360233282a5aafd0d6f646c4b3"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_5f0655b6ddb9",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzU3ODQ4MDg5Mw%3D%3D"
   },
@@ -1054,12 +1054,21 @@
      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5Mzc1MDI1NA%3D%3D&mid=2247485402&idx=1&sn=dec2b4337f703305b5562ec724050b4b"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_1fdf7c93a29b",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5Mzc1MDI1NA%3D%3D"
   },
   "智锂魔方": {
    "articles": [
+    {
+     "account_name": "智锂魔方",
+     "id": "041b1cec93f5723665ef539dcffe6399",
+     "key": "041b1cec93f5723665ef539dcffe6399",
+     "published_at": "2026-12-26T06:23:47.000Z",
+     "text": "香港中文大学联合北京大学将富锂正极可可容量提至305mAh/g，250圈循环保持率还有94%",
+     "title": "香港中文大学联合北京大学将富锂正极可可容量提至305mAh/g，250圈循环保持率还有94%",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503589&idx=1&sn=041b1cec93f5723665ef539dcffe6399"
+    },
     {
      "account_name": "智锂魔方",
      "id": "6bffa8abac5f901248d4aaea4e17dfea",
@@ -1259,12 +1268,39 @@
      "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503177&idx=1&sn=47d843ebb070da06590d756ba3a69a43"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_cfa55e5a51f6",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk4ODU2ODU5OA%3D%3D"
   },
   "电池中国": {
    "articles": [
+    {
+     "account_name": "电池中国",
+     "id": "12b2f09073dc91c12f8e1f04b30ff9b2",
+     "key": "12b2f09073dc91c12f8e1f04b30ff9b2",
+     "published_at": "2026-12-26T03:05:14.000Z",
+     "text": "高压实磷酸铁锂，正成为影响未来产业格局与企业竞争地位的关键胜负手。",
+     "title": "电池巨头“打响”磷酸铁锂“新战事”",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&mid=2661855563&idx=1&sn=12b2f09073dc91c12f8e1f04b30ff9b2"
+    },
+    {
+     "account_name": "电池中国",
+     "id": "c071b69befcfb47a0e17cd752eb3654f",
+     "key": "c071b69befcfb47a0e17cd752eb3654f",
+     "published_at": "2026-12-26T03:05:14.000Z",
+     "text": "获取更多研究报告，请留言区联系动力电池应用分会研究中心。",
+     "title": "锂电材料价格区间震荡 | 固态电池进入“标准先行”阶段【价格周报】（12月21日-25日）",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&mid=2661855563&idx=2&sn=c071b69befcfb47a0e17cd752eb3654f"
+    },
+    {
+     "account_name": "电池中国",
+     "id": "0746954c0b7e665774db19242e7917db",
+     "key": "0746954c0b7e665774db19242e7917db",
+     "published_at": "2026-12-26T03:05:14.000Z",
+     "text": "该项目配备约1800台设备，建设专业化新能源电池检测中心，年检测约5000个电池产品，检测范围覆盖电芯、模组、电池包及配套零部件。",
+     "title": "投资约2亿元！这一新能源电池检测基地落户甘肃",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&mid=2661855563&idx=3&sn=0746954c0b7e665774db19242e7917db"
+    },
     {
      "account_name": "电池中国",
      "id": "867504e25c55634ead36467f8bb1f9ab",
@@ -1687,36 +1723,9 @@
      "text": "钠电产业化加速：GWh 产线投产、储能试点交付、港口 AGV 落地，2027 年有望进入规模化阶段。",
      "title": "年末这三件事，正在把钠电推向2027快车道",
      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&mid=2661855457&idx=1&sn=37584b14bdce3962cab880fcca263a1b"
-    },
-    {
-     "account_name": "电池中国",
-     "id": "6fd06665782e610bbf20a9f9f8d2bebd",
-     "key": "6fd06665782e610bbf20a9f9f8d2bebd",
-     "published_at": "2026-12-17T08:13:05.000Z",
-     "text": "该项目技术路线，高度指向硫化物全固态中试线。",
-     "title": "250MWh！宁德时代拟建全固态电池中试线",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&mid=2661855457&idx=2&sn=6fd06665782e610bbf20a9f9f8d2bebd"
-    },
-    {
-     "account_name": "电池中国",
-     "id": "150ae76b051723970d311f566ff67a92",
-     "key": "150ae76b051723970d311f566ff67a92",
-     "published_at": "2026-12-17T08:13:05.000Z",
-     "text": "常州当升建设年产2000吨的氧化物固态电解质生产线及配套公辅工程。",
-     "title": "2.15亿元！当升科技拟建设年产2000吨氧化物固态电解质产线",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&mid=2661855457&idx=3&sn=150ae76b051723970d311f566ff67a92"
-    },
-    {
-     "account_name": "电池中国",
-     "id": "fcb975a7cf9e4a6155d15b21948c2dfc",
-     "key": "fcb975a7cf9e4a6155d15b21948c2dfc",
-     "published_at": "2026-12-17T08:13:05.000Z",
-     "text": "江西南昌市生态环境局拟对南昌维科电池有限公司高性能钠离子储能电池攻关及规模化应用项目生态环境影响报告表作出批复决定。",
-     "title": "投资超6亿元！3GWh高性能钠离子电池项目拟落地江西",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&mid=2661855457&idx=4&sn=fcb975a7cf9e4a6155d15b21948c2dfc"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_f6dae38c552f",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzA3MzY0OTIzMQ%3D%3D"
   },
@@ -2173,7 +2182,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&mid=2247569599&idx=4&sn=e69b4edceb295b2b27dbca0765a975e8"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_acf7f673f449",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzU1MDg3NjY2Mw%3D%3D"
   },
@@ -2630,12 +2639,30 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&mid=2247534455&idx=5&sn=44782160cc5303e4909863fdf95b1bef"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_61cfd6274c18",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzkwMTYxMzYwNg%3D%3D"
   },
   "维科网锂电": {
    "articles": [
+    {
+     "account_name": "维科网锂电",
+     "id": "d575bb161f945110d55191488391dbc7",
+     "key": "d575bb161f945110d55191488391dbc7",
+     "published_at": "2026-12-26T05:12:19.000Z",
+     "text": "在美国本土生产电芯的关键里程碑。",
+     "title": "国轩高科美国首条LFP电芯产线正式通电调试！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&mid=2692248094&idx=1&sn=d575bb161f945110d55191488391dbc7"
+    },
+    {
+     "account_name": "维科网锂电",
+     "id": "5af5f50276c39bfcf0d421a7c8f30344",
+     "key": "5af5f50276c39bfcf0d421a7c8f30344",
+     "published_at": "2026-12-26T05:12:19.000Z",
+     "text": "由宁德时代（300750.SZ、03750.HK）100%持股。",
+     "title": "50亿！宁德时代又成立一家新公司",
+     "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&mid=2692248094&idx=2&sn=5af5f50276c39bfcf0d421a7c8f30344"
+    },
     {
      "account_name": "维科网锂电",
      "id": "cc14bff21b95ad7375b33f86faf65eff",
@@ -3033,12 +3060,75 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&mid=2692247907&idx=3&sn=f8cb2085cd468ed00e884bb568ec5df7"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_73b8415581a0",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MjM5ODkyNzYxNw%3D%3D"
   },
   "能源学人": {
    "articles": [
+    {
+     "account_name": "能源学人",
+     "id": "17c3dabac8840bb17fd6adc03bbcab57",
+     "key": "17c3dabac8840bb17fd6adc03bbcab57",
+     "published_at": "2026-12-26T07:04:38.000Z",
+     "text": "能源学人，打造有影响力的能源科技服务平台！",
+     "title": "别急着彻底去掉石墨！保留3.13 g“少石墨”，18650电芯比能量反超无负极7.5%",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247917119&idx=1&sn=17c3dabac8840bb17fd6adc03bbcab57"
+    },
+    {
+     "account_name": "能源学人",
+     "id": "8d45f7ff18b69d64f295d3f7c80a9120",
+     "key": "8d45f7ff18b69d64f295d3f7c80a9120",
+     "published_at": "2026-12-26T07:04:38.000Z",
+     "text": "能源学人，打造有影响力的能源科技服务平台！",
+     "title": "Manthiram团队Small：高镍正极选单晶、多晶还是混配？载量与压实密度改写答案！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247917119&idx=2&sn=8d45f7ff18b69d64f295d3f7c80a9120"
+    },
+    {
+     "account_name": "能源学人",
+     "id": "a71bafa90b38fa024185bdd8a1a170d9",
+     "key": "a71bafa90b38fa024185bdd8a1a170d9",
+     "published_at": "2026-12-26T07:04:38.000Z",
+     "text": "能源学人，打造有影响力的能源科技服务平台！",
+     "title": "中科大谈鹏NSR：从热力学-动力学解耦到数字驱动的高性能锂离子电池电极设计",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247917119&idx=3&sn=a71bafa90b38fa024185bdd8a1a170d9"
+    },
+    {
+     "account_name": "能源学人",
+     "id": "8c84efa9de73ee148e03fdf3b9cc3e9e",
+     "key": "8c84efa9de73ee148e03fdf3b9cc3e9e",
+     "published_at": "2026-12-26T07:04:38.000Z",
+     "text": "能源学人，打造有影响力的能源科技服务平台！",
+     "title": "北理工李雨/冯鑫/吴川/白莹：脱钠后硬碳层间重构促进快速储钠",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247917119&idx=4&sn=8c84efa9de73ee148e03fdf3b9cc3e9e"
+    },
+    {
+     "account_name": "能源学人",
+     "id": "cac19a113de8fad0019d4c456a687534",
+     "key": "cac19a113de8fad0019d4c456a687534",
+     "published_at": "2026-12-26T07:04:38.000Z",
+     "text": "能源学人，打造有影响力的能源科技服务平台！",
+     "title": "共价集成 MOF-聚丙烯酰胺选择透过性隔膜实现电解液自纯化与 Li⁺ 去溶剂化协同调控",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247917119&idx=5&sn=cac19a113de8fad0019d4c456a687534"
+    },
+    {
+     "account_name": "能源学人",
+     "id": "78fd76015bf095613e4445f7686bb0a2",
+     "key": "78fd76015bf095613e4445f7686bb0a2",
+     "published_at": "2026-12-26T07:04:38.000Z",
+     "text": "能源学人，打造有影响力的能源科技服务平台！",
+     "title": "海南大学邓意达团队联合清华大学何向明AFM：钠离子电池Na4Fe3(PO4)2P2O7正极电化学电压窗口的标准化",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247917119&idx=6&sn=78fd76015bf095613e4445f7686bb0a2"
+    },
+    {
+     "account_name": "能源学人",
+     "id": "6fbc0e650b3ed1a76f69d64231a0e8d8",
+     "key": "6fbc0e650b3ed1a76f69d64231a0e8d8",
+     "published_at": "2026-12-26T07:04:38.000Z",
+     "text": "能源学人，打造有影响力的能源科技服务平台！",
+     "title": "四川大学武开鹏AFM：调控钠铁比，富铁复合磷酸铁钠正极在20 C下循环7000次后容量保持率达80.6%",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247917119&idx=7&sn=6fbc0e650b3ed1a76f69d64231a0e8d8"
+    },
     {
      "account_name": "能源学人",
      "id": "37594bbd16fcf392a3df98883387d184",
@@ -3425,72 +3515,9 @@
      "text": "百欧林 EQCM-D 系列讲座，三场四讲。浙江大学范修林教授、同济大学赵晓莉副教授、北京理工大学黄永鑫副教授，与百...",
      "title": "EQCM-D 电化学界面研究专题系列讲座-三场四讲",
      "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247916651&idx=2&sn=1c9480a216aae0e4f416fe2aeedaec24"
-    },
-    {
-     "account_name": "能源学人",
-     "id": "84d4495218af49d8c6349d5a293ff8e0",
-     "key": "84d4495218af49d8c6349d5a293ff8e0",
-     "published_at": "2026-12-19T05:41:24.000Z",
-     "text": "能源学人，打造有影响力的能源科技服务平台！",
-     "title": "硫化物与卤化物全固态电池高温电化学性能与失效机制研究",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247916651&idx=3&sn=84d4495218af49d8c6349d5a293ff8e0"
-    },
-    {
-     "account_name": "能源学人",
-     "id": "a1d140b2ae2812685eb922c349f714b9",
-     "key": "a1d140b2ae2812685eb922c349f714b9",
-     "published_at": "2026-12-19T05:41:24.000Z",
-     "text": "能源学人，打造有影响力的能源科技服务平台！",
-     "title": "给电解液做减法：高价锂碘电池实现低自放电",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247916651&idx=4&sn=a1d140b2ae2812685eb922c349f714b9"
-    },
-    {
-     "account_name": "能源学人",
-     "id": "b848cd1c5302ffc952000f869beb6d7c",
-     "key": "b848cd1c5302ffc952000f869beb6d7c",
-     "published_at": "2026-12-19T05:41:24.000Z",
-     "text": "能源学人，打造有影响力的能源科技服务平台！",
-     "title": "缺陷与界面协同调控：构筑高稳定性富氮介孔碳钠离子电池负极材料",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247916651&idx=5&sn=b848cd1c5302ffc952000f869beb6d7c"
-    },
-    {
-     "account_name": "能源学人",
-     "id": "6bf73ca8a59cadd6f50419db52e4dda7",
-     "key": "6bf73ca8a59cadd6f50419db52e4dda7",
-     "published_at": "2026-12-19T05:41:24.000Z",
-     "text": "能源学人，打造有影响力的能源科技服务平台！",
-     "title": "阴离子受体为何诱导氟代溶剂脱氟，强配位阴离子如何抑制这一过程？",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247916651&idx=6&sn=6bf73ca8a59cadd6f50419db52e4dda7"
-    },
-    {
-     "account_name": "能源学人",
-     "id": "b5ed7b3aa85d30ce73f69debf17efc2a",
-     "key": "b5ed7b3aa85d30ce73f69debf17efc2a",
-     "published_at": "2026-12-19T05:41:24.000Z",
-     "text": "能源学人，打造有影响力的能源科技服务平台！",
-     "title": "贵州大学黄俊课题组AEM：单原子增强凝胶电解质原子级调控锌离子迁移动力学用于高效锌负极",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247916651&idx=7&sn=b5ed7b3aa85d30ce73f69debf17efc2a"
-    },
-    {
-     "account_name": "能源学人",
-     "id": "a61168467519468b5e6207906bac8ed8",
-     "key": "a61168467519468b5e6207906bac8ed8",
-     "published_at": "2026-12-18T06:58:12.000Z",
-     "text": "",
-     "title": "突破！首创流体锂离子电池，最新Watt不换材料、不改电解液，4C快充寿命照样翻三倍！",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247916586&idx=1&sn=a61168467519468b5e6207906bac8ed8"
-    },
-    {
-     "account_name": "能源学人",
-     "id": "6e345c3643b1d63b4e864ee616f6784d",
-     "key": "6e345c3643b1d63b4e864ee616f6784d",
-     "published_at": "2026-12-18T06:58:12.000Z",
-     "text": "随着科研评价体系不断发展，研究机构正逐步突破对期刊影响因子的单一依赖，转向更加全面、多元的研究影响力评价。加强科研传播能力、关注成果的学术与社会价值，正成为研究人员创造并提升科研影响力的重要途径。",
-     "title": "影响力不止于衡量，更在于创造",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzUzOTUzMDYxNw%3D%3D&mid=2247916586&idx=2&sn=6e345c3643b1d63b4e864ee616f6784d"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_93d65ed1df67",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzUzOTUzMDYxNw%3D%3D"
   },
@@ -3855,12 +3882,48 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzU3MzMxNDI5Ng%3D%3D&mid=2247500504&idx=1&sn=0c6719946776766e1bf053164c63044f"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_4bf004bb8cbd",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzU3MzMxNDI5Ng%3D%3D"
   },
   "起点锂电": {
    "articles": [
+    {
+     "account_name": "起点锂电",
+     "id": "ad3865da47f0bd7d964a3aa7059923de",
+     "key": "ad3865da47f0bd7d964a3aa7059923de",
+     "published_at": "2026-12-26T10:48:57.000Z",
+     "text": "",
+     "title": "国轩北美工厂投产在即！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802643&idx=1&sn=ad3865da47f0bd7d964a3aa7059923de"
+    },
+    {
+     "account_name": "起点锂电",
+     "id": "62fa2a11bc74270cd03cd40603b06a9a",
+     "key": "62fa2a11bc74270cd03cd40603b06a9a",
+     "published_at": "2026-12-26T10:48:57.000Z",
+     "text": "",
+     "title": "产品批量交付节奏加快，楚能新能源海外订单持续兑现",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802643&idx=2&sn=62fa2a11bc74270cd03cd40603b06a9a"
+    },
+    {
+     "account_name": "起点锂电",
+     "id": "e72180b6f665acfcc5a58a52f1167461",
+     "key": "e72180b6f665acfcc5a58a52f1167461",
+     "published_at": "2026-12-26T10:48:57.000Z",
+     "text": "",
+     "title": "金牌赞助丨海裕百特重点支持2026第十一届起点锂电年会，2027年1月7-8日深圳举办！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802643&idx=3&sn=e72180b6f665acfcc5a58a52f1167461"
+    },
+    {
+     "account_name": "起点锂电",
+     "id": "247de4c14699f8be2b93fa1ec3c807b2",
+     "key": "247de4c14699f8be2b93fa1ec3c807b2",
+     "published_at": "2026-12-26T10:48:57.000Z",
+     "text": "2027年1月7-8日，深圳宝安登喜路国际酒店2楼国际厅",
+     "title": "邀请函：2026第十一届起点锂电年会暨锂电金鼎奖颁奖典礼，2027年1月7-8日深圳启幕！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802643&idx=4&sn=247de4c14699f8be2b93fa1ec3c807b2"
+    },
     {
      "account_name": "起点锂电",
      "id": "5f9f4a16023e626c86d8972487afb6c5",
@@ -3896,6 +3959,24 @@
      "text": "2027年1月7-8日，深圳宝安登喜路国际酒店2楼国际厅",
      "title": "邀请函：2026第十一届起点锂电年会暨锂电金鼎奖颁奖典礼，2027年1月7-8日深圳启幕！",
      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802635&idx=4&sn=faa071b1489d1f9b17609ef8eab8c6fc"
+    },
+    {
+     "account_name": "起点锂电",
+     "id": "faf4fbecda997cb099a4136f8f28d287",
+     "key": "faf4fbecda997cb099a4136f8f28d287",
+     "published_at": "2026-12-25T09:16:37.000Z",
+     "text": "",
+     "title": "广东质检院技术专家邹泽鑫将出席2026起点锂电年会并发表主题演讲：《“电动摩托车和电动轻便摩托车用锂离子电池安全要求”标准解读》",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802634&idx=1&sn=faf4fbecda997cb099a4136f8f28d287"
+    },
+    {
+     "account_name": "起点锂电",
+     "id": "a482754c01b28b6f71a7c44bf48326bb",
+     "key": "a482754c01b28b6f71a7c44bf48326bb",
+     "published_at": "2026-12-25T03:38:21.000Z",
+     "text": "",
+     "title": "2026前三季度全球碳酸锂企业营收TOP5排行榜！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802612&idx=1&sn=a482754c01b28b6f71a7c44bf48326bb"
     },
     {
      "account_name": "起点锂电",
@@ -4204,25 +4285,25 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&mid=2649802375&idx=1&sn=ff428bb291a840d153d4e5702de5c4e0"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_5c3a98100529",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI1MjEyODg2Mg%3D%3D"
   },
   "连线新能源": {
    "articles": [],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_7e19e36aaf71",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI3NjkwMjM5OQ%3D%3D"
   },
   "锂想安全": {
    "articles": [],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_e3ca4b8e58ea",
    "profile_url": "https://mp.weixin.qq.com/"
   },
   "锂电前沿": {
    "articles": [],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_fd6c3c386a33",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzU4NDY3ODkzNA%3D%3D"
   },
@@ -4679,7 +4760,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700641&idx=3&sn=7ca0e56273c3bf508620ef8c6ed9d9dd"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_e125dfd9884b",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI4MTc4MzY2NA%3D%3D"
   },
@@ -4704,12 +4785,21 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDExMjczMA%3D%3D&mid=2647879802&idx=1&sn=6170e8fbb6394cc5c71e887e2e7fb2f7"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_4cb3b2a210dc",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzIzNDExMjczMA%3D%3D"
   },
   "锂电芯声": {
    "articles": [
+    {
+     "account_name": "锂电芯声",
+     "id": "4cc739f5fef014d2b9c5105beeb7da5a",
+     "key": "4cc739f5fef014d2b9c5105beeb7da5a",
+     "published_at": "2026-12-25T07:03:32.000Z",
+     "text": "匀浆把粉体、粘结剂、导电剂调配成稳定浆料，而涂布，就是将浆料转化为合格极片的核心工序。",
+     "title": "涂布工艺知识",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk0ODc0NzMyMg%3D%3D&mid=2247492608&idx=1&sn=4cc739f5fef014d2b9c5105beeb7da5a"
+    },
     {
      "account_name": "锂电芯声",
      "id": "0e42c1c90df200b43cc7ac6f15130e5a",
@@ -4837,13 +4927,13 @@
      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0ODc0NzMyMg%3D%3D&mid=2247492437&idx=1&sn=07b2f06d637208af588a0eb072b004fd"
     }
    ],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_6b8dd3f7fb00",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk0ODc0NzMyMg%3D%3D"
   },
   "高工锂电": {
    "articles": [],
-   "checked_at": "2026-12-26T01:10:23+00:00",
+   "checked_at": "2026-12-26T12:56:27+00:00",
    "id": "gh_168a9e9071b2",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MjM5ODAyMDY2MQ%3D%3D"
   }
