@@ -2,10 +2,46 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>电池中国</atom:title>
   <atom:id>urn:wechat-rss:gh_f6dae38c552f</atom:id>
-  <atom:updated>2026-12-26T03:05:14+00:00</atom:updated>
+  <atom:updated>2026-12-27T02:24:02+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzA3MzY0OTIzMQ%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_f6dae38c552f.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>一周要闻 | 亿纬锂能/欣旺达/宁德时代/瑞浦兰钧/曼恩斯特/华友钴业/璞泰来/海亮材料/永太科技/昆仑新材/派能科技/紫金矿业……发布新动态</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855568&amp;idx=1&amp;sn=d73d3a088b228f215911ce59279ae05b</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855568&amp;idx=1&amp;sn=d73d3a088b228f215911ce59279ae05b" rel="alternate" />
+    <atom:updated>2026-12-27T02:24:02+00:00</atom:updated>
+    <atom:published>2026-12-27T02:24:02+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池中国</atom:name>
+    </atom:author>
+    <atom:summary>电池行业一周要闻汇总！</atom:summary>
+    <atom:content type="html">&lt;p&gt;电池行业一周要闻汇总！&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>四川年产6万吨锂电池材料循环利用项目环评公示</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855568&amp;idx=2&amp;sn=678fac07e80570673a075ef73aba4e18</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855568&amp;idx=2&amp;sn=678fac07e80570673a075ef73aba4e18" rel="alternate" />
+    <atom:updated>2026-12-27T02:24:02+00:00</atom:updated>
+    <atom:published>2026-12-27T02:24:02+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池中国</atom:name>
+    </atom:author>
+    <atom:summary>一期建设预锂化磷酸铁生产厂房，包含2条预锂化磷酸铁生产线。</atom:summary>
+    <atom:content type="html">&lt;p&gt;一期建设预锂化磷酸铁生产厂房，包含2条预锂化磷酸铁生产线。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>丰田全固态电池冲刺装车</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855568&amp;idx=3&amp;sn=fe3c14c9132cc99b1c6b3068f10a05ff</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855568&amp;idx=3&amp;sn=fe3c14c9132cc99b1c6b3068f10a05ff" rel="alternate" />
+    <atom:updated>2026-12-27T02:24:02+00:00</atom:updated>
+    <atom:published>2026-12-27T02:24:02+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池中国</atom:name>
+    </atom:author>
+    <atom:summary>其目标是在2027年至2028年间实现首次商业化装车。</atom:summary>
+    <atom:content type="html">&lt;p&gt;其目标是在2027年至2028年间实现首次商业化装车。&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>电池巨头“打响”磷酸铁锂“新战事”</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855563&amp;idx=1&amp;sn=12b2f09073dc91c12f8e1f04b30ff9b2</atom:id>
@@ -569,41 +605,5 @@
     </atom:author>
     <atom:summary>瑞浦兰钧与阪和兴业签署 1GWh 储能产品销售协议，合作从战略携手走向商业落地，正式落地日本储能市场。</atom:summary>
     <atom:content type="html">&lt;p&gt;瑞浦兰钧与阪和兴业签署 1GWh 储能产品销售协议，合作从战略携手走向商业落地，正式落地日本储能市场。&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>总投资约7.34亿元！河南年产6万吨涂碳箔项目二期投产</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855478&amp;idx=5&amp;sn=8fecb95fde61270081c858821f869ab8</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855478&amp;idx=5&amp;sn=8fecb95fde61270081c858821f869ab8" rel="alternate" />
-    <atom:updated>2026-12-18T08:46:41+00:00</atom:updated>
-    <atom:published>2026-12-18T08:46:41+00:00</atom:published>
-    <atom:author>
-      <atom:name>电池中国</atom:name>
-    </atom:author>
-    <atom:summary>二期产线贯通爬坡后，将提升涂碳箔供给能力，支撑动力电池、储能客户订单交付。</atom:summary>
-    <atom:content type="html">&lt;p&gt;二期产线贯通爬坡后，将提升涂碳箔供给能力，支撑动力电池、储能客户订单交付。&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>总投资1.8亿元！山东泰安年产1万吨钠电负极材料项目获批</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855478&amp;idx=6&amp;sn=e54b1f01cddaf56b7d65926997b02d2d</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855478&amp;idx=6&amp;sn=e54b1f01cddaf56b7d65926997b02d2d" rel="alternate" />
-    <atom:updated>2026-12-18T08:46:41+00:00</atom:updated>
-    <atom:published>2026-12-18T08:46:41+00:00</atom:published>
-    <atom:author>
-      <atom:name>电池中国</atom:name>
-    </atom:author>
-    <atom:summary>项目建成后年生产钠离子电池负极材料1万吨。</atom:summary>
-    <atom:content type="html">&lt;p&gt;项目建成后年生产钠离子电池负极材料1万吨。&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>年末这三件事，正在把钠电推向2027快车道</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855457&amp;idx=1&amp;sn=37584b14bdce3962cab880fcca263a1b</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855457&amp;idx=1&amp;sn=37584b14bdce3962cab880fcca263a1b" rel="alternate" />
-    <atom:updated>2026-12-17T08:13:05+00:00</atom:updated>
-    <atom:published>2026-12-17T08:13:05+00:00</atom:published>
-    <atom:author>
-      <atom:name>电池中国</atom:name>
-    </atom:author>
-    <atom:summary>钠电产业化加速：GWh 产线投产、储能试点交付、港口 AGV 落地，2027 年有望进入规模化阶段。</atom:summary>
-    <atom:content type="html">&lt;p&gt;钠电产业化加速：GWh 产线投产、储能试点交付、港口 AGV 落地，2027 年有望进入规模化阶段。&lt;/p&gt;</atom:content>
   </atom:entry>
 </atom:feed>
