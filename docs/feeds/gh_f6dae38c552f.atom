@@ -2,10 +2,22 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>电池中国</atom:title>
   <atom:id>urn:wechat-rss:gh_f6dae38c552f</atom:id>
-  <atom:updated>2026-12-27T02:24:02+00:00</atom:updated>
+  <atom:updated>2026-12-27T14:20:52+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzA3MzY0OTIzMQ%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_f6dae38c552f.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>全固态电池迎来商业化时刻，当升科技全面布局卡位千亿市场</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855573&amp;idx=1&amp;sn=328709f9450d40bcd37e5d67cbeb1d0d</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855573&amp;idx=1&amp;sn=328709f9450d40bcd37e5d67cbeb1d0d" rel="alternate" />
+    <atom:updated>2026-12-27T14:20:52+00:00</atom:updated>
+    <atom:published>2026-12-27T14:20:52+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池中国</atom:name>
+    </atom:author>
+    <atom:summary>当升科技已建立起涵盖正极材料、电解质等完整固态电池材料体系，预计随着固态电池普及度提升，其也将迎来历史性的发展机遇。</atom:summary>
+    <atom:content type="html">&lt;p&gt;当升科技已建立起涵盖正极材料、电解质等完整固态电池材料体系，预计随着固态电池普及度提升，其也将迎来历史性的发展机遇。&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>一周要闻 | 亿纬锂能/欣旺达/宁德时代/瑞浦兰钧/曼恩斯特/华友钴业/璞泰来/海亮材料/永太科技/昆仑新材/派能科技/紫金矿业……发布新动态</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855568&amp;idx=1&amp;sn=d73d3a088b228f215911ce59279ae05b</atom:id>
@@ -593,17 +605,5 @@
     </atom:author>
     <atom:summary>北欧市场取得突破！利元亨斩获芬兰高端模组 PACK 交钥匙装备订单，柔性产线可兼容 3 类电池包，直面欧盟电池条例等多重合规壁垒。</atom:summary>
     <atom:content type="html">&lt;p&gt;北欧市场取得突破！利元亨斩获芬兰高端模组 PACK 交钥匙装备订单，柔性产线可兼容 3 类电池包，直面欧盟电池条例等多重合规壁垒。&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>1GWh订单落地！瑞浦兰钧储能业务实现日本市场商业突破</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855478&amp;idx=4&amp;sn=3a712f2a917d4148d1828e7a0103d5c4</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzA3MzY0OTIzMQ%3D%3D&amp;mid=2661855478&amp;idx=4&amp;sn=3a712f2a917d4148d1828e7a0103d5c4" rel="alternate" />
-    <atom:updated>2026-12-18T08:46:41+00:00</atom:updated>
-    <atom:published>2026-12-18T08:46:41+00:00</atom:published>
-    <atom:author>
-      <atom:name>电池中国</atom:name>
-    </atom:author>
-    <atom:summary>瑞浦兰钧与阪和兴业签署 1GWh 储能产品销售协议，合作从战略携手走向商业落地，正式落地日本储能市场。</atom:summary>
-    <atom:content type="html">&lt;p&gt;瑞浦兰钧与阪和兴业签署 1GWh 储能产品销售协议，合作从战略携手走向商业落地，正式落地日本储能市场。&lt;/p&gt;</atom:content>
   </atom:entry>
 </atom:feed>
