@@ -2,10 +2,70 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>真锂研究</atom:title>
   <atom:id>urn:wechat-rss:gh_61cfd6274c18</atom:id>
-  <atom:updated>2026-12-24T06:04:51+00:00</atom:updated>
+  <atom:updated>2026-12-28T06:04:22+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzkwMTYxMzYwNg%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_61cfd6274c18.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>一年三迁！永太科技20万吨项目终止，高负债下转向存量改造？</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534638&amp;idx=1&amp;sn=e69b9c57a3eb9f37fba43a4233f818a8</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534638&amp;idx=1&amp;sn=e69b9c57a3eb9f37fba43a4233f818a8" rel="alternate" />
+    <atom:updated>2026-12-28T06:04:22+00:00</atom:updated>
+    <atom:published>2026-12-28T06:04:22+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>两次搁置，退守存量技改</atom:summary>
+    <atom:content type="html">&lt;p&gt;两次搁置，退守存量技改&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>锂电池纳入产能调控清单！减产、出清……是否会再度重演？</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534638&amp;idx=2&amp;sn=1adced5f7eae9a294a5cd9047dc542d3</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534638&amp;idx=2&amp;sn=1adced5f7eae9a294a5cd9047dc542d3" rel="alternate" />
+    <atom:updated>2026-12-28T06:04:22+00:00</atom:updated>
+    <atom:published>2026-12-28T06:04:22+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>2027年电动重卡能否扛起半边天？</atom:summary>
+    <atom:content type="html">&lt;p&gt;2027年电动重卡能否扛起半边天？&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>这份报告撕开2027锂电底色：库存比40%，锂价跌到5万？数据怎来的，怎么算？</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534638&amp;idx=3&amp;sn=918e9aa4e3af3ecaa2ce2a87cd35674c</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534638&amp;idx=3&amp;sn=918e9aa4e3af3ecaa2ce2a87cd35674c" rel="alternate" />
+    <atom:updated>2026-12-28T06:04:22+00:00</atom:updated>
+    <atom:published>2026-12-28T06:04:22+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>锂价5万以下！年底财报后或将快速下杀</atom:summary>
+    <atom:content type="html">&lt;p&gt;锂价5万以下！年底财报后或将快速下杀&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>「真锂数链」上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534638&amp;idx=4&amp;sn=901276abfd5729f0d493285d5a2d4ee4</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534638&amp;idx=4&amp;sn=901276abfd5729f0d493285d5a2d4ee4" rel="alternate" />
+    <atom:updated>2026-12-28T06:04:22+00:00</atom:updated>
+    <atom:published>2026-12-28T06:04:22+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>「真锂数链」即将上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据</atom:summary>
+    <atom:content type="html">&lt;p&gt;「真锂数链」即将上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>突破1000亿，固态电池加速上车！拒绝一知半解，5分钟搞懂核心信息</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534638&amp;idx=5&amp;sn=b6ef4a42ab6c3a9c8dd199cff3ddf2a1</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534638&amp;idx=5&amp;sn=b6ef4a42ab6c3a9c8dd199cff3ddf2a1" rel="alternate" />
+    <atom:updated>2026-12-28T06:04:22+00:00</atom:updated>
+    <atom:published>2026-12-28T06:04:22+00:00</atom:published>
+    <atom:author>
+      <atom:name>真锂研究</atom:name>
+    </atom:author>
+    <atom:summary>固态电池进入“加速”阶段</atom:summary>
+    <atom:content type="html">&lt;p&gt;固态电池进入“加速”阶段&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>检测程序出错，二审撤销停产令！恩捷匈牙利工厂何时复产？</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534611&amp;idx=1&amp;sn=fcd094d24177d4305c0cb6e6ccc11cd7</atom:id>
@@ -545,65 +605,5 @@
     </atom:author>
     <atom:summary>固态电池进入“加速”阶段</atom:summary>
     <atom:content type="html">&lt;p&gt;固态电池进入“加速”阶段&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>巨头“交锋”钠电储能，宁德时代、比亚迪…2027钠电走出独立行情？</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534455&amp;idx=1&amp;sn=936f951343c3581bf51c65d1bcbefdcd</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534455&amp;idx=1&amp;sn=936f951343c3581bf51c65d1bcbefdcd" rel="alternate" />
-    <atom:updated>2026-12-11T06:47:22+00:00</atom:updated>
-    <atom:published>2026-12-11T06:47:22+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>宁德时代、比亚迪…卡位钠电三年窗口期</atom:summary>
-    <atom:content type="html">&lt;p&gt;宁德时代、比亚迪…卡位钠电三年窗口期&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>“2027年中国（黄冈）高功能薄膜行业科技创新大会暨高功能薄膜展示会”即将召开！</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534455&amp;idx=2&amp;sn=0e8306dffdbb1b0ce08895f6451cf4bc</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534455&amp;idx=2&amp;sn=0e8306dffdbb1b0ce08895f6451cf4bc" rel="alternate" />
-    <atom:updated>2026-12-11T06:47:22+00:00</atom:updated>
-    <atom:published>2026-12-11T06:47:22+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>近百家已确认参会！3月17~19日 “2027年中国（黄冈）高功能薄膜行业科技创新大会暨高功能薄膜展示会”</atom:summary>
-    <atom:content type="html">&lt;p&gt;近百家已确认参会！3月17~19日  “2027年中国（黄冈）高功能薄膜行业科技创新大会暨高功能薄膜展示会”&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>电力零售新规则：剑指无序竞争，储能大分化、大出清时代来临！</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534455&amp;idx=3&amp;sn=e4bf26baafde9834dcd2a298b52ccc98</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534455&amp;idx=3&amp;sn=e4bf26baafde9834dcd2a298b52ccc98" rel="alternate" />
-    <atom:updated>2026-12-11T06:47:22+00:00</atom:updated>
-    <atom:published>2026-12-11T06:47:22+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>推动能力优先，淘汰投机套利主体</atom:summary>
-    <atom:content type="html">&lt;p&gt;推动能力优先，淘汰投机套利主体&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>墨柯2027锂电6大预判（六）：储能明年大洗牌，整合小散乱，订单为王时代到来</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534455&amp;idx=4&amp;sn=5855221a52586d5fcae69b99a096780d</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534455&amp;idx=4&amp;sn=5855221a52586d5fcae69b99a096780d" rel="alternate" />
-    <atom:updated>2026-12-11T06:47:22+00:00</atom:updated>
-    <atom:published>2026-12-11T06:47:22+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>储能明年大洗牌，整合小散乱，订单为王时代到来</atom:summary>
-    <atom:content type="html">&lt;p&gt;储能明年大洗牌，整合小散乱，订单为王时代到来&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>「真锂数链」上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534455&amp;idx=5&amp;sn=44782160cc5303e4909863fdf95b1bef</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkwMTYxMzYwNg%3D%3D&amp;mid=2247534455&amp;idx=5&amp;sn=44782160cc5303e4909863fdf95b1bef" rel="alternate" />
-    <atom:updated>2026-12-11T06:47:22+00:00</atom:updated>
-    <atom:published>2026-12-11T06:47:22+00:00</atom:published>
-    <atom:author>
-      <atom:name>真锂研究</atom:name>
-    </atom:author>
-    <atom:summary>「真锂数链」即将上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据</atom:summary>
-    <atom:content type="html">&lt;p&gt;「真锂数链」即将上线！一站式聚合锂矿/四大材料/电池/新能源车/全部行情数据&lt;/p&gt;</atom:content>
   </atom:entry>
 </atom:feed>

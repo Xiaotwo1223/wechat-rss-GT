@@ -2,10 +2,58 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>电池工业网</atom:title>
   <atom:id>urn:wechat-rss:gh_acf7f673f449</atom:id>
-  <atom:updated>2026-12-25T09:15:35+00:00</atom:updated>
+  <atom:updated>2026-12-28T08:57:59+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzU1MDg3NjY2Mw%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_acf7f673f449.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>钴王拟21.5亿元“吞下”上市锂企！</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247570007&amp;idx=1&amp;sn=cbaa2e87ee83e2dd857b35407ca5e211</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247570007&amp;idx=1&amp;sn=cbaa2e87ee83e2dd857b35407ca5e211" rel="alternate" />
+    <atom:updated>2026-12-28T08:57:59+00:00</atom:updated>
+    <atom:published>2026-12-28T08:57:59+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>工信部点名：锂电池产能要调控</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247570007&amp;idx=2&amp;sn=6aeb6fb9607ff10a6cf9c1035d5a92e5</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247570007&amp;idx=2&amp;sn=6aeb6fb9607ff10a6cf9c1035d5a92e5" rel="alternate" />
+    <atom:updated>2026-12-28T08:57:59+00:00</atom:updated>
+    <atom:published>2026-12-28T08:57:59+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>50GWh！中创新航自贡基地电芯下线</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247570007&amp;idx=3&amp;sn=94f3ff39e3475742fd5c2f0f7447e194</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247570007&amp;idx=3&amp;sn=94f3ff39e3475742fd5c2f0f7447e194" rel="alternate" />
+    <atom:updated>2026-12-28T08:57:59+00:00</atom:updated>
+    <atom:published>2026-12-28T08:57:59+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>清陶能源成都固态电池项目即将投产</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247570007&amp;idx=4&amp;sn=36dbd902c5b81c8f59c848b56748d3cb</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247570007&amp;idx=4&amp;sn=36dbd902c5b81c8f59c848b56748d3cb" rel="alternate" />
+    <atom:updated>2026-12-28T08:57:59+00:00</atom:updated>
+    <atom:published>2026-12-28T08:57:59+00:00</atom:published>
+    <atom:author>
+      <atom:name>电池工业网</atom:name>
+    </atom:author>
+    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
+    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>价值12亿元锂矿并购计划终止！</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569985&amp;idx=1&amp;sn=6f6274e3a0cdc178d710c77440c8b968</atom:id>
@@ -552,54 +600,6 @@
     <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569616&amp;idx=3&amp;sn=67ffae85aaae1e5846af5bfdfa190640" rel="alternate" />
     <atom:updated>2026-12-17T08:43:00+00:00</atom:updated>
     <atom:published>2026-12-17T08:43:00+00:00</atom:published>
-    <atom:author>
-      <atom:name>电池工业网</atom:name>
-    </atom:author>
-    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
-    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>宁德时代签约GWh级储能大单</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569616&amp;idx=4&amp;sn=49c0f9d91120c89e9a83eccc2934553d</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569616&amp;idx=4&amp;sn=49c0f9d91120c89e9a83eccc2934553d" rel="alternate" />
-    <atom:updated>2026-12-17T08:43:00+00:00</atom:updated>
-    <atom:published>2026-12-17T08:43:00+00:00</atom:published>
-    <atom:author>
-      <atom:name>电池工业网</atom:name>
-    </atom:author>
-    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
-    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>贵州新增年产20万吨磷酸铁项目</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569599&amp;idx=1&amp;sn=46e33701dfa6a4795285535bbc3d35c0</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569599&amp;idx=1&amp;sn=46e33701dfa6a4795285535bbc3d35c0" rel="alternate" />
-    <atom:updated>2026-12-16T08:20:14+00:00</atom:updated>
-    <atom:published>2026-12-16T08:20:14+00:00</atom:published>
-    <atom:author>
-      <atom:name>电池工业网</atom:name>
-    </atom:author>
-    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
-    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>艾科新材 | 邀您共赴第三届固态电池技术发展与产业链对接大会</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569599&amp;idx=2&amp;sn=adcf391a5f826382c1d32417ea0a3fed</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569599&amp;idx=2&amp;sn=adcf391a5f826382c1d32417ea0a3fed" rel="alternate" />
-    <atom:updated>2026-12-16T08:20:14+00:00</atom:updated>
-    <atom:published>2026-12-16T08:20:14+00:00</atom:published>
-    <atom:author>
-      <atom:name>电池工业网</atom:name>
-    </atom:author>
-    <atom:summary>更多行业新闻请关注电池工业网。</atom:summary>
-    <atom:content type="html">&lt;p&gt;更多行业新闻请关注电池工业网。&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>第三届固态电池技术发展大会暨高能量密度富锂锰基正极材料论坛-长沙报到通知</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569599&amp;idx=3&amp;sn=fb202cd81d00c3bb017f8134fb6e3795</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzU1MDg3NjY2Mw%3D%3D&amp;mid=2247569599&amp;idx=3&amp;sn=fb202cd81d00c3bb017f8134fb6e3795" rel="alternate" />
-    <atom:updated>2026-12-16T08:20:14+00:00</atom:updated>
-    <atom:published>2026-12-16T08:20:14+00:00</atom:published>
     <atom:author>
       <atom:name>电池工业网</atom:name>
     </atom:author>

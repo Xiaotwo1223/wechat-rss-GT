@@ -2,10 +2,70 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>维科网锂电</atom:title>
   <atom:id>urn:wechat-rss:gh_73b8415581a0</atom:id>
-  <atom:updated>2026-12-26T05:12:19+00:00</atom:updated>
+  <atom:updated>2026-12-28T10:08:05+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MjM5ODkyNzYxNw%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_73b8415581a0.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>又一电池企业破产！</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248121&amp;idx=1&amp;sn=92a0a9c720d079568c7209f0140c9f34</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248121&amp;idx=1&amp;sn=92a0a9c720d079568c7209f0140c9f34" rel="alternate" />
+    <atom:updated>2026-12-28T10:08:05+00:00</atom:updated>
+    <atom:published>2026-12-28T10:08:05+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>曾计划2022年科创板上市</atom:summary>
+    <atom:content type="html">&lt;p&gt;曾计划2022年科创板上市&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>入选国内首台（套）！中科雷舜超声空化装备攻破锂电制浆难题</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248121&amp;idx=2&amp;sn=a3fb510edfa7f0a6a91adee2291b8b76</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248121&amp;idx=2&amp;sn=a3fb510edfa7f0a6a91adee2291b8b76" rel="alternate" />
+    <atom:updated>2026-12-28T10:08:05+00:00</atom:updated>
+    <atom:published>2026-12-28T10:08:05+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>宁波市经济和信息化局公布了2026年度宁波市首台（套）装备名单。</atom:summary>
+    <atom:content type="html">&lt;p&gt;宁波市经济和信息化局公布了2026年度宁波市首台（套）装备名单。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>锂电设备企业一审败诉！</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248121&amp;idx=3&amp;sn=7f8d2832347293d64105c4dcbb6d4138</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248121&amp;idx=3&amp;sn=7f8d2832347293d64105c4dcbb6d4138" rel="alternate" />
+    <atom:updated>2026-12-28T10:08:05+00:00</atom:updated>
+    <atom:published>2026-12-28T10:08:05+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>两台涂布机内部换热器上残留大量金属磁杂质。</atom:summary>
+    <atom:content type="html">&lt;p&gt;两台涂布机内部换热器上残留大量金属磁杂质。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>50GWh！中创新航又一电池基地投产</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248121&amp;idx=4&amp;sn=1807268d0b23471e325582165e70e103</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248121&amp;idx=4&amp;sn=1807268d0b23471e325582165e70e103" rel="alternate" />
+    <atom:updated>2026-12-28T10:08:05+00:00</atom:updated>
+    <atom:published>2026-12-28T10:08:05+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>总投资50亿元。</atom:summary>
+    <atom:content type="html">&lt;p&gt;总投资50亿元。&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>20亿元！固态电池独角兽完成Pre-IPO轮融资</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248121&amp;idx=5&amp;sn=46882a4baed214249a033cd6e22f1ecd</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248121&amp;idx=5&amp;sn=46882a4baed214249a033cd6e22f1ecd" rel="alternate" />
+    <atom:updated>2026-12-28T10:08:05+00:00</atom:updated>
+    <atom:published>2026-12-28T10:08:05+00:00</atom:published>
+    <atom:author>
+      <atom:name>维科网锂电</atom:name>
+    </atom:author>
+    <atom:summary>本轮投前估值约200亿元</atom:summary>
+    <atom:content type="html">&lt;p&gt;本轮投前估值约200亿元&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>国轩高科美国首条LFP电芯产线正式通电调试！</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692248094&amp;idx=1&amp;sn=d575bb161f945110d55191488391dbc7</atom:id>
@@ -542,17 +602,5 @@
     </atom:author>
     <atom:summary>估算总投资约62.4亿元。</atom:summary>
     <atom:content type="html">&lt;p&gt;估算总投资约62.4亿元。&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>知名车企官宣：自愿离职，可获奖励36万！</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692247907&amp;idx=3&amp;sn=f8cb2085cd468ed00e884bb568ec5df7</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MjM5ODkyNzYxNw%3D%3D&amp;mid=2692247907&amp;idx=3&amp;sn=f8cb2085cd468ed00e884bb568ec5df7" rel="alternate" />
-    <atom:updated>2026-12-12T08:41:35+00:00</atom:updated>
-    <atom:published>2026-12-12T08:41:35+00:00</atom:published>
-    <atom:author>
-      <atom:name>维科网锂电</atom:name>
-    </atom:author>
-    <atom:summary>冲刺激励计划将于2027年6月30日结束</atom:summary>
-    <atom:content type="html">&lt;p&gt;冲刺激励计划将于2027年6月30日结束&lt;/p&gt;</atom:content>
   </atom:entry>
 </atom:feed>
