@@ -2,10 +2,21 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>起点锂电</atom:title>
   <atom:id>urn:wechat-rss:gh_5c3a98100529</atom:id>
-  <atom:updated>2026-12-28T10:32:45+00:00</atom:updated>
+  <atom:updated>2026-12-29T01:29:21+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzI1MjEyODg2Mg%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_5c3a98100529.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>锂电九点半丨天赐材料与宁德时代签单225万吨；长虹能源获赔3967万元；金川瑞翔IPO提速；中国锂电池出口总额首次突破千亿美元</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802694&amp;idx=1&amp;sn=b1b86d4a14ecb6a71611de2258e3d27c</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802694&amp;idx=1&amp;sn=b1b86d4a14ecb6a71611de2258e3d27c" rel="alternate" />
+    <atom:updated>2026-12-29T01:29:21+00:00</atom:updated>
+    <atom:published>2026-12-29T01:29:21+00:00</atom:published>
+    <atom:author>
+      <atom:name>起点锂电</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;amp;mid=2649802694&amp;amp;idx=1&amp;amp;sn=b1b86d4a14ecb6a71611de2258e3d27c"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>三元正极材料龙头冲刺IPO，38亿加码磷酸铁锂</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802693&amp;idx=1&amp;sn=c4bbb1e410d680d9023d6e1848e13118</atom:id>
@@ -551,16 +562,5 @@
       <atom:name>起点锂电</atom:name>
     </atom:author>
     <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;amp;mid=2649802393&amp;amp;idx=1&amp;amp;sn=212ecfa4a4239e44b25b4838205ed43a"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
-  </atom:entry>
-  <atom:entry>
-    <atom:title>阳光新能源/远东股份战略入股江苏企业！</atom:title>
-    <atom:id>https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802393&amp;idx=2&amp;sn=6312521ef988ff8979bb4044c4b2a9b7</atom:id>
-    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802393&amp;idx=2&amp;sn=6312521ef988ff8979bb4044c4b2a9b7" rel="alternate" />
-    <atom:updated>2026-12-20T09:15:04+00:00</atom:updated>
-    <atom:published>2026-12-20T09:15:04+00:00</atom:published>
-    <atom:author>
-      <atom:name>起点锂电</atom:name>
-    </atom:author>
-    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;amp;mid=2649802393&amp;amp;idx=2&amp;amp;sn=6312521ef988ff8979bb4044c4b2a9b7"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
   </atom:entry>
 </atom:feed>

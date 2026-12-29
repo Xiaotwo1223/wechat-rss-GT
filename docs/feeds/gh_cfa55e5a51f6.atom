@@ -2,10 +2,22 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>智锂魔方</atom:title>
   <atom:id>urn:wechat-rss:gh_cfa55e5a51f6</atom:id>
-  <atom:updated>2026-12-28T08:27:32+00:00</atom:updated>
+  <atom:updated>2026-12-29T00:23:33+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=Mzk4ODU2ODU5OA%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_cfa55e5a51f6.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>德国耶拿大学团队开发锂金属电池专用TPE电解液可实现1C循环120圈保持率在96%以上</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503595&amp;idx=1&amp;sn=e7d437df6418f7833ce946c007ac4e56</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503595&amp;idx=1&amp;sn=e7d437df6418f7833ce946c007ac4e56" rel="alternate" />
+    <atom:updated>2026-12-29T00:23:33+00:00</atom:updated>
+    <atom:published>2026-12-29T00:23:33+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>德国耶拿大学团队开发锂金属电池专用TPE电解液可实现1C循环120圈保持率在96%以上</atom:summary>
+    <atom:content type="html">&lt;p&gt;德国耶拿大学团队开发锂金属电池专用TPE电解液可实现1C循环120圈保持率在96%以上&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>南京林大何水剑老师详解硅负极用导电网络的材料、结构与失效机制</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503594&amp;idx=1&amp;sn=393429cf36468a3e01837b094391a542</atom:id>
