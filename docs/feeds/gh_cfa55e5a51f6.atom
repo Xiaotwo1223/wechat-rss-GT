@@ -2,10 +2,34 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>智锂魔方</atom:title>
   <atom:id>urn:wechat-rss:gh_cfa55e5a51f6</atom:id>
-  <atom:updated>2026-12-29T00:23:33+00:00</atom:updated>
+  <atom:updated>2026-12-29T08:05:58+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=Mzk4ODU2ODU5OA%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_cfa55e5a51f6.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>北理工赵永杰老师通过定制富氟SEI膜让电池-20℃低温下5C都可循环2000次</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503597&amp;idx=1&amp;sn=64060b34bf1b9f458d7b2c5c24807915</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503597&amp;idx=1&amp;sn=64060b34bf1b9f458d7b2c5c24807915" rel="alternate" />
+    <atom:updated>2026-12-29T08:05:58+00:00</atom:updated>
+    <atom:published>2026-12-29T08:05:58+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>北理工赵永杰老师通过定制富氟SEI膜让电池-20℃低温下5C都可循环2000次</atom:summary>
+    <atom:content type="html">&lt;p&gt;北理工赵永杰老师通过定制富氟SEI膜让电池-20℃低温下5C都可循环2000次&lt;/p&gt;</atom:content>
+  </atom:entry>
+  <atom:entry>
+    <atom:title>预测误差率只有5%！得克萨斯大学余桂华老师耦合电化学+实际场景让电池寿命预测准确率大幅提升</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503596&amp;idx=1&amp;sn=b6666bbf41224c9c079f33fae01bc321</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503596&amp;idx=1&amp;sn=b6666bbf41224c9c079f33fae01bc321" rel="alternate" />
+    <atom:updated>2026-12-29T04:58:07+00:00</atom:updated>
+    <atom:published>2026-12-29T04:58:07+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>预测误差率只有5%！得克萨斯大学余桂华老师耦合电化学+实际场景让电池寿命预测准确率大幅提升</atom:summary>
+    <atom:content type="html">&lt;p&gt;预测误差率只有5%！得克萨斯大学余桂华老师耦合电化学+实际场景让电池寿命预测准确率大幅提升&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>德国耶拿大学团队开发锂金属电池专用TPE电解液可实现1C循环120圈保持率在96%以上</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503595&amp;idx=1&amp;sn=e7d437df6418f7833ce946c007ac4e56</atom:id>
