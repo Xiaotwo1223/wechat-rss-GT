@@ -2,10 +2,21 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>公众号合集</atom:title>
   <atom:id>urn:wechat-rss:all</atom:id>
-  <atom:updated>2026-12-29T10:21:39+00:00</atom:updated>
+  <atom:updated>2026-12-30T00:44:24+00:00</atom:updated>
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/all.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>锂电池注液后，为什么要在45℃下静置？时间越长越好吗？</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503343&amp;idx=1&amp;sn=699d19e5179d10b5de1d0c0cfaa4858d</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;mid=2247503343&amp;idx=1&amp;sn=699d19e5179d10b5de1d0c0cfaa4858d" rel="alternate" />
+    <atom:updated>2026-12-30T00:44:24+00:00</atom:updated>
+    <atom:published>2026-12-30T00:44:24+00:00</atom:published>
+    <atom:author>
+      <atom:name>与锂时光</atom:name>
+    </atom:author>
+    <atom:content type="html">&lt;p&gt;&lt;a href="https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&amp;amp;mid=2247503343&amp;amp;idx=1&amp;amp;sn=699d19e5179d10b5de1d0c0cfaa4858d"&gt;阅读原文&lt;/a&gt;&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>宁德时代锁单天赐材料“背后”</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=MzI1MjEyODg2Mg%3D%3D&amp;mid=2649802741&amp;idx=1&amp;sn=c3079bc3c3ec424d601b30d72d161caa</atom:id>
