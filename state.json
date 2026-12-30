@@ -102,7 +102,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTYxNTk3NQ%3D%3D&mid=2650193818&idx=1&sn=7a061fc61a8a4cbba7b25cb9dfad7eae"
     }
    ],
-   "checked_at": "2026-12-30T01:09:43+00:00",
+   "checked_at": "2026-12-30T13:04:29+00:00",
    "id": "gh_5030481dc807",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzAwNTYxNTk3NQ%3D%3D"
   },
@@ -728,7 +728,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzYxOTY4Mg%3D%3D&mid=2247503187&idx=1&sn=eae89acf92235c348bc4f9130c7d9cce"
     }
    ],
-   "checked_at": "2026-12-30T01:09:43+00:00",
+   "checked_at": "2026-12-30T13:04:29+00:00",
    "id": "gh_9bb32cc85f35",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzkyMzYxOTY4Mg%3D%3D"
   },
@@ -1098,6 +1098,15 @@
    "articles": [
     {
      "account_name": "智锂魔方",
+     "id": "d6ee7f0cdeca1357d10d28cab79ff33c",
+     "key": "d6ee7f0cdeca1357d10d28cab79ff33c",
+     "published_at": "2026-12-30T03:52:52.000Z",
+     "text": "电子科大通过化学沉积生成梯度杂化的人工SEI膜，抑制枝晶生长，提升电池循环稳定性能",
+     "title": "电子科大通过化学沉积生成梯度杂化的人工SEI膜，抑制枝晶生长，提升电池循环稳定性能",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503598&idx=1&sn=d6ee7f0cdeca1357d10d28cab79ff33c"
+    },
+    {
+     "account_name": "智锂魔方",
      "id": "64060b34bf1b9f458d7b2c5c24807915",
      "key": "64060b34bf1b9f458d7b2c5c24807915",
      "published_at": "2026-12-29T08:05:58.000Z",
@@ -1376,7 +1385,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&mid=2247503177&idx=1&sn=47d843ebb070da06590d756ba3a69a43"
     }
    ],
-   "checked_at": "2026-12-30T01:09:43+00:00",
+   "checked_at": "2026-12-30T13:04:29+00:00",
    "id": "gh_cfa55e5a51f6",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk4ODU2ODU5OA%3D%3D"
   },
@@ -4527,6 +4536,69 @@
    "articles": [
     {
      "account_name": "锂电派",
+     "id": "3fd4894fc16e71ef2c02fc3130f09ad2",
+     "key": "3fd4894fc16e71ef2c02fc3130f09ad2",
+     "published_at": "2026-12-30T08:00:30.000Z",
+     "text": "12月30日午后，A股主要指数集体上涨，沪指涨0.13%，深成指涨0.08%，创业板指涨0.46%；小金属、电",
+     "title": "400亿锂电龙头涨停！宁德时代 重回万亿市值",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700922&idx=1&sn=3fd4894fc16e71ef2c02fc3130f09ad2"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "f887409f296ad4c22e6a0caa92059a36",
+     "key": "f887409f296ad4c22e6a0caa92059a36",
+     "published_at": "2026-12-30T08:00:30.000Z",
+     "text": "",
+     "title": "锂电2027年年度策略-100+页全",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700922&idx=2&sn=f887409f296ad4c22e6a0caa92059a36"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "dc4e8734a601cb41ce385e5ea822e5f7",
+     "key": "dc4e8734a601cb41ce385e5ea822e5f7",
+     "published_at": "2026-12-30T08:00:30.000Z",
+     "text": "",
+     "title": "电池护照来了！新能安、亿纬锂能、昱能科技、华宝新能、欣旺达、晶澳储能、飞毛腿、正浩领跑！",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700922&idx=3&sn=dc4e8734a601cb41ce385e5ea822e5f7"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "6070dcc5ae82e4b267cc7c8d6f354b71",
+     "key": "6070dcc5ae82e4b267cc7c8d6f354b71",
+     "published_at": "2026-12-30T08:00:30.000Z",
+     "text": "",
+     "title": "涂布工艺员面试 30 问",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700922&idx=4&sn=6070dcc5ae82e4b267cc7c8d6f354b71"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "8c1671a69c2e8935f93c0194c26e7f84",
+     "key": "8c1671a69c2e8935f93c0194c26e7f84",
+     "published_at": "2026-12-30T08:00:30.000Z",
+     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
+     "title": "国轩高科向零跑汽车交付第1亿颗电芯",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700922&idx=5&sn=8c1671a69c2e8935f93c0194c26e7f84"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "a7993792494395c351d3a0ac1646543d",
+     "key": "a7993792494395c351d3a0ac1646543d",
+     "published_at": "2026-12-30T08:00:30.000Z",
+     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
+     "title": "【超赞】PDCA工作法",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700922&idx=6&sn=a7993792494395c351d3a0ac1646543d"
+    },
+    {
+     "account_name": "锂电派",
+     "id": "3adec9cf7d9950b59dad6730cd7beb71",
+     "key": "3adec9cf7d9950b59dad6730cd7beb71",
+     "published_at": "2026-12-30T08:00:30.000Z",
+     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
+     "title": "20亿，龙蟠科技12万吨磷酸铁锂项目正式投产",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700922&idx=7&sn=3adec9cf7d9950b59dad6730cd7beb71"
+    },
+    {
+     "account_name": "锂电派",
      "id": "70b0fb6a6573ea8539f64060b4a289ef",
      "key": "70b0fb6a6573ea8539f64060b4a289ef",
      "published_at": "2026-12-29T08:44:43.000Z",
@@ -4911,72 +4983,9 @@
      "text": "790Ah大电芯加持！二连浩特800MWh构网型“混合”储能电站一次通过“三充三放”",
      "title": "极寒风沙之地的800MWh新样本：远景790Ah大电芯助力二连浩特储能电站并网",
      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=1&sn=a92d2dd78849411f05977e38859a6a3e"
-    },
-    {
-     "account_name": "锂电派",
-     "id": "01a6947194e5fe6b3820f0d8ed80419e",
-     "key": "01a6947194e5fe6b3820f0d8ed80419e",
-     "published_at": "2026-12-21T14:06:58.000Z",
-     "text": "",
-     "title": "22页PPT，看懂固态电池产业链",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=2&sn=01a6947194e5fe6b3820f0d8ed80419e"
-    },
-    {
-     "account_name": "锂电派",
-     "id": "97344cf9863e4929f1147869e42e4ce8",
-     "key": "97344cf9863e4929f1147869e42e4ce8",
-     "published_at": "2026-12-21T14:06:58.000Z",
-     "text": "",
-     "title": "保时捷旗下电池大厂，要被卖了！",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=3&sn=97344cf9863e4929f1147869e42e4ce8"
-    },
-    {
-     "account_name": "锂电派",
-     "id": "8b81ab01378fca7c51b4dfd28b8c9b04",
-     "key": "8b81ab01378fca7c51b4dfd28b8c9b04",
-     "published_at": "2026-12-21T14:06:58.000Z",
-     "text": "第四届全国能源电子产业创新大赛暨第五届先进储能技术创新挑战赛颁奖仪式在溧圆满收官",
-     "title": "第四届全国能源电子产业创新大赛暨第五届先进储能技术创新挑战赛颁奖仪式在溧圆满收官",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=4&sn=8b81ab01378fca7c51b4dfd28b8c9b04"
-    },
-    {
-     "account_name": "锂电派",
-     "id": "17ddcb5d3807002bbdc397da3f30be51",
-     "key": "17ddcb5d3807002bbdc397da3f30be51",
-     "published_at": "2026-12-21T14:06:58.000Z",
-     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
-     "title": "比亚迪钠电开始供货了",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=5&sn=17ddcb5d3807002bbdc397da3f30be51"
-    },
-    {
-     "account_name": "锂电派",
-     "id": "7b13d10f99aa4ad8072e05841a89ccc3",
-     "key": "7b13d10f99aa4ad8072e05841a89ccc3",
-     "published_at": "2026-12-21T14:06:58.000Z",
-     "text": "",
-     "title": "三年一场空，上市企业清仓储能",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=6&sn=7b13d10f99aa4ad8072e05841a89ccc3"
-    },
-    {
-     "account_name": "锂电派",
-     "id": "cab29e9872d36beb1db5cef93f3ec254",
-     "key": "cab29e9872d36beb1db5cef93f3ec254",
-     "published_at": "2026-12-21T14:06:58.000Z",
-     "text": "【锂电派】官方加入渠道扫描上图二维码解锁锂电知识宝库，下载10000+资料！",
-     "title": "锂电材料企业预计月底上市！",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700732&idx=7&sn=cab29e9872d36beb1db5cef93f3ec254"
-    },
-    {
-     "account_name": "锂电派",
-     "id": "9ce98be649d8abf4651c3beae9f71267",
-     "key": "9ce98be649d8abf4651c3beae9f71267",
-     "published_at": "2026-12-20T06:12:02.000Z",
-     "text": "",
-     "title": "2.61 亿！宁德时代 250MWh 新型电池项目落地",
-     "url": "https://mp.weixin.qq.com/s?__biz=MzI4MTc4MzY2NA%3D%3D&mid=2247700708&idx=1&sn=9ce98be649d8abf4651c3beae9f71267"
     }
    ],
-   "checked_at": "2026-12-30T01:09:43+00:00",
+   "checked_at": "2026-12-30T13:04:29+00:00",
    "id": "gh_e125dfd9884b",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI4MTc4MzY2NA%3D%3D"
   },
@@ -5143,7 +5152,7 @@
      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0ODc0NzMyMg%3D%3D&mid=2247492437&idx=1&sn=07b2f06d637208af588a0eb072b004fd"
     }
    ],
-   "checked_at": "2026-12-30T01:09:43+00:00",
+   "checked_at": "2026-12-30T13:04:29+00:00",
    "id": "gh_6b8dd3f7fb00",
    "profile_url": "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzk0ODc0NzMyMg%3D%3D"
   },

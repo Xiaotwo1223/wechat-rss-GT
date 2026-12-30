@@ -2,10 +2,22 @@
 <atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
   <atom:title>智锂魔方</atom:title>
   <atom:id>urn:wechat-rss:gh_cfa55e5a51f6</atom:id>
-  <atom:updated>2026-12-29T08:05:58+00:00</atom:updated>
+  <atom:updated>2026-12-30T03:52:52+00:00</atom:updated>
   <atom:link href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=Mzk4ODU2ODU5OA%3D%3D" rel="alternate" />
   <atom:link href="https://Xiaotwo1223.github.io/wechat-rss-GT/feeds/gh_cfa55e5a51f6.atom" rel="self" />
   <atom:generator>wechat-rss (okdata) https://okdata.online/zh/?src=gh-wechat-rss</atom:generator>
+  <atom:entry>
+    <atom:title>电子科大通过化学沉积生成梯度杂化的人工SEI膜，抑制枝晶生长，提升电池循环稳定性能</atom:title>
+    <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503598&amp;idx=1&amp;sn=d6ee7f0cdeca1357d10d28cab79ff33c</atom:id>
+    <atom:link href="https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503598&amp;idx=1&amp;sn=d6ee7f0cdeca1357d10d28cab79ff33c" rel="alternate" />
+    <atom:updated>2026-12-30T03:52:52+00:00</atom:updated>
+    <atom:published>2026-12-30T03:52:52+00:00</atom:published>
+    <atom:author>
+      <atom:name>智锂魔方</atom:name>
+    </atom:author>
+    <atom:summary>电子科大通过化学沉积生成梯度杂化的人工SEI膜，抑制枝晶生长，提升电池循环稳定性能</atom:summary>
+    <atom:content type="html">&lt;p&gt;电子科大通过化学沉积生成梯度杂化的人工SEI膜，抑制枝晶生长，提升电池循环稳定性能&lt;/p&gt;</atom:content>
+  </atom:entry>
   <atom:entry>
     <atom:title>北理工赵永杰老师通过定制富氟SEI膜让电池-20℃低温下5C都可循环2000次</atom:title>
     <atom:id>https://mp.weixin.qq.com/s?__biz=Mzk4ODU2ODU5OA%3D%3D&amp;mid=2247503597&amp;idx=1&amp;sn=64060b34bf1b9f458d7b2c5c24807915</atom:id>
